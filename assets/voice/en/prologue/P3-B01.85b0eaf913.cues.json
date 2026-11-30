@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "P3-B01.85b0eaf913.mp3",
+  "duration": 1.045
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.08,
+   "value": "A"
+  },
+  {
+   "start": 0.08,
+   "end": 0.26,
+   "value": "C"
+  },
+  {
+   "start": 0.26,
+   "end": 0.96,
+   "value": "B"
+  },
+  {
+   "start": 0.96,
+   "end": 1.01,
+   "value": "X"
+  }
+ ]
+}

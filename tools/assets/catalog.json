@@ -2363,6 +2363,15 @@
    "dir": "props",
    "notes": ""
   },
+  "reward.cipher-poster.en": {
+   "master": "props/cipher-poster-en.png",
+   "pack": "en-case02",
+   "kind": "minigame",
+   "size": 1200,
+   "dir": "props",
+   "file": "cipher-poster.en",
+   "notes": "English letters (content/i18n/en/cipher.ts); replaces reward.cipher-poster in English (assets/manifest.json locales)."
+  },
   "decor.geranium": {
    "master": "props/decor-geranium.png",
    "pack": "cozy",

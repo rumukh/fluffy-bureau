@@ -1,0 +1,992 @@
+{
+ "format": "fluffy-content-pack",
+ "schema": 1,
+ "id": "cozy",
+ "kind": "cozy",
+ "title": null,
+ "case": null,
+ "requires": [
+  "shared"
+ ],
+ "start": null,
+ "lines": [
+  {
+   "id": "CZ-pudding-INV",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Tea party? I love them! I'll bring some seeds.",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "CZ-pudding-S1-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Do you know why my cheeks are so big?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-pudding-S1-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Hamsters carry food in their cheeks. It's so handy!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-pudding-S1-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Once, I carried a whole handful of sunflower seeds.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-pudding-S1-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Then I sneezed, and the seeds flew everywhere!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-pudding-S1-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Now, sunflowers grow all over the square!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-tyopa-INV",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "Coming! I'll bring a piece of blueberry soap as a gift.",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "CZ-tyopa-S1-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "I've been making soap since I was little. Grandma taught me.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-tyopa-S1-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "At first, I only made bubbles.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-tyopa-S1-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "The bubbles would float right into my neighbours' windows.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-tyopa-S1-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "The neighbours weren't cross. They said, \"It smells like a party!\"",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-fitilyok-INV",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "fitilyok",
+   "text": "Tea this evening? I'll light up the table!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "CZ-fitilyok-S1-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "fitilyok",
+   "text": "I light the lanterns on Pie Street.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-fitilyok-S1-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "fitilyok",
+   "text": "Every evening, I visit every single one.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-fitilyok-S1-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "fitilyok",
+   "text": "One lantern always goes out first.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-fitilyok-S1-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "fitilyok",
+   "text": "I call him Sonny. He just goes to bed early.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-kartofan-INV",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "Coming! I'll bring some fresh carrots for tea.",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "CZ-kartofan-S1-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "I plant my garden by touch and smell.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-kartofan-S1-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "Carrots smell sweet, and dill smells fresh.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-kartofan-S1-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "Once, I planted tulips instead of onions.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-kartofan-S1-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "In spring, the whole garden bloomed. It was lovely!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-stella-INV",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "stella",
+   "text": "Tea? I'm flying! I'll grab a fresh newspaper too.",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "CZ-stella-S1-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "stella",
+   "text": "I know every postbox in Fluffington.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-stella-S1-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "stella",
+   "text": "The trickiest letter arrived without an address.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-stella-S1-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "stella",
+   "text": "The envelope only had a drawing. It was a house with a red roof.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-stella-S1-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "stella",
+   "text": "I flew all over town and found that house!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-mouse-INV",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "mouse",
+   "text": "Can we join you for tea? We'll be very quiet!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "CZ-mouse-S1-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "mouse",
+   "text": "There are so many mice in my family.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-mouse-S1-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "mouse",
+   "text": "We sleep in one big bed.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-mouse-S1-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "mouse",
+   "text": "Whoever tosses and turns tells a story.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-mouse-S1-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "mouse",
+   "text": "That's why we have stories every night!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-damka-INV",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "damka",
+   "text": "I'd love to! But first, I must check the lighthouse.",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "CZ-damka-S1-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "damka",
+   "text": "My great-grandmother built the Honey Lighthouse.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-damka-S1-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "damka",
+   "text": "Beavers can build with twigs and mud.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-damka-S1-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "damka",
+   "text": "And I learned how to fix lanterns, too.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-damka-S1-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "damka",
+   "text": "The lighthouse light can be seen from the far shore.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-pukhlik-INV",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "Tea? Only in the evening. I sleep during the day.",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "CZ-pukhlik-S1-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "I'm learning the night shift, like a real detective.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-pukhlik-S1-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "The town is quiet at night. The stars are bright.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-pukhlik-S1-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "I count the lights in the windows. It keeps me awake.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-pukhlik-S1-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "When a light goes out, I whisper: goodnight.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "SHOP-hat-acorn",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Acorn hat",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-hat-flower",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Flower hat",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-hat-beret",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Artist beret",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-hat-detective",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Detective hat",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-scarf-stripes",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Striped scarf",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-scarf-dots",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Polka-dot scarf",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-scarf-hearts",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Heart scarf",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-scarf-stars",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Starry scarf",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-decor-geranium",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Geranium pot",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-decor-firefly-lamp",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Firefly lamp",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-decor-rug",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Daisy rug",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SHOP-decor-trophy-shelf",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Trophy shelf",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "DS-shelf",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "On the shelf",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "DS-window",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "On the window",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "DS-table",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "On the table",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "DS-floor",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "On the floor",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "DS-wall",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "On the wall",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RANK-intern",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Trainee",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RANK-intern-MSG",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Every detective starts as a trainee.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "RANK-helper",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Detective's Assistant",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RANK-helper-MSG",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Detective's Assistant! You can read Button Codes now.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "RW-c2-title-helper",
+   "rev": 1,
+   "kind": "reward",
+   "speaker": "narrator",
+   "text": "Rank: Detective’s Assistant",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RANK-junior",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Junior Detective",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RANK-junior-MSG",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Junior Detective! You're even checking adults fairly.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "RW-c4-title-junior",
+   "rev": 1,
+   "kind": "reward",
+   "speaker": "narrator",
+   "text": "Rank: Junior Detective",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "CZ-INTRO",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "“Cosy Day”! Shall we relax and decorate the Bureau?",
+   "tts": "Cosy Day! Shall we relax and decorate the Bureau?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-BOUGHT",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Great choice! I've noted it down.",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "CZ-RETURNED",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Returned. Everything is back in the piggy bank.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-NOT-ENOUGH",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Not enough yet. Shall we solve another case?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "CZ-TEA-THANKS",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Lovely tea! Thanks for the company.",
+   "voiced": true,
+   "delivery": "warm"
+  }
+ ],
+ "speakers": [],
+ "skills": [],
+ "scenes": [],
+ "logic": null,
+ "deduction": null,
+ "notebookHelp": null,
+ "hints": null,
+ "minigames": [],
+ "facts": [],
+ "glossary": [],
+ "rewards": [],
+ "collections": [],
+ "activities": [],
+ "comfort": [],
+ "cutscenes": [],
+ "plannedCutscenes": [],
+ "notebookPages": [],
+ "cozy": {
+  "residents": [
+   {
+    "speaker": "pudding",
+    "unlockAfter": 1,
+    "invite": "CZ-pudding-INV",
+    "stories": [
+     [
+      "CZ-pudding-S1-01",
+      "CZ-pudding-S1-02",
+      "CZ-pudding-S1-03",
+      "CZ-pudding-S1-04",
+      "CZ-pudding-S1-05"
+     ]
+    ],
+    "teaPrice": 2
+   },
+   {
+    "speaker": "tyopa",
+    "unlockAfter": 1,
+    "invite": "CZ-tyopa-INV",
+    "stories": [
+     [
+      "CZ-tyopa-S1-01",
+      "CZ-tyopa-S1-02",
+      "CZ-tyopa-S1-03",
+      "CZ-tyopa-S1-04"
+     ]
+    ],
+    "teaPrice": 2
+   },
+   {
+    "speaker": "fitilyok",
+    "unlockAfter": 1,
+    "invite": "CZ-fitilyok-INV",
+    "stories": [
+     [
+      "CZ-fitilyok-S1-01",
+      "CZ-fitilyok-S1-02",
+      "CZ-fitilyok-S1-03",
+      "CZ-fitilyok-S1-04"
+     ]
+    ],
+    "teaPrice": 2
+   },
+   {
+    "speaker": "kartofan",
+    "unlockAfter": 1,
+    "invite": "CZ-kartofan-INV",
+    "stories": [
+     [
+      "CZ-kartofan-S1-01",
+      "CZ-kartofan-S1-02",
+      "CZ-kartofan-S1-03",
+      "CZ-kartofan-S1-04"
+     ]
+    ],
+    "teaPrice": 2
+   },
+   {
+    "speaker": "stella",
+    "unlockAfter": 2,
+    "invite": "CZ-stella-INV",
+    "stories": [
+     [
+      "CZ-stella-S1-01",
+      "CZ-stella-S1-02",
+      "CZ-stella-S1-03",
+      "CZ-stella-S1-04"
+     ]
+    ],
+    "teaPrice": 2
+   },
+   {
+    "speaker": "mouse",
+    "unlockAfter": 2,
+    "invite": "CZ-mouse-INV",
+    "stories": [
+     [
+      "CZ-mouse-S1-01",
+      "CZ-mouse-S1-02",
+      "CZ-mouse-S1-03",
+      "CZ-mouse-S1-04"
+     ]
+    ],
+    "teaPrice": 2
+   },
+   {
+    "speaker": "damka",
+    "unlockAfter": 3,
+    "invite": "CZ-damka-INV",
+    "stories": [
+     [
+      "CZ-damka-S1-01",
+      "CZ-damka-S1-02",
+      "CZ-damka-S1-03",
+      "CZ-damka-S1-04"
+     ]
+    ],
+    "teaPrice": 2
+   },
+   {
+    "speaker": "pukhlik",
+    "unlockAfter": 3,
+    "invite": "CZ-pukhlik-INV",
+    "stories": [
+     [
+      "CZ-pukhlik-S1-01",
+      "CZ-pukhlik-S1-02",
+      "CZ-pukhlik-S1-03",
+      "CZ-pukhlik-S1-04"
+     ]
+    ],
+    "teaPrice": 2
+   }
+  ],
+  "shop": [
+   {
+    "id": "hat-acorn",
+    "kind": "hat",
+    "label": "SHOP-hat-acorn",
+    "asset": "acc.hat.acorn",
+    "price": {
+     "currency": "buttons",
+     "amount": 8
+    },
+    "unlockAfter": 0
+   },
+   {
+    "id": "hat-flower",
+    "kind": "hat",
+    "label": "SHOP-hat-flower",
+    "asset": "acc.hat.flower",
+    "price": {
+     "currency": "buttons",
+     "amount": 10
+    },
+    "unlockAfter": 1
+   },
+   {
+    "id": "hat-beret",
+    "kind": "hat",
+    "label": "SHOP-hat-beret",
+    "asset": "acc.hat.beret",
+    "price": {
+     "currency": "buttons",
+     "amount": 12
+    },
+    "unlockAfter": 2
+   },
+   {
+    "id": "hat-detective",
+    "kind": "hat",
+    "label": "SHOP-hat-detective",
+    "asset": "acc.hat.detective",
+    "price": {
+     "currency": "buttons",
+     "amount": 20
+    },
+    "unlockAfter": 4
+   },
+   {
+    "id": "scarf-stripes",
+    "kind": "scarf-pattern",
+    "label": "SHOP-scarf-stripes",
+    "asset": "scarf.pattern.stripes",
+    "price": {
+     "currency": "buttons",
+     "amount": 8
+    },
+    "unlockAfter": 0
+   },
+   {
+    "id": "scarf-dots",
+    "kind": "scarf-pattern",
+    "label": "SHOP-scarf-dots",
+    "asset": "scarf.pattern.dots",
+    "price": {
+     "currency": "buttons",
+     "amount": 9
+    },
+    "unlockAfter": 1
+   },
+   {
+    "id": "scarf-hearts",
+    "kind": "scarf-pattern",
+    "label": "SHOP-scarf-hearts",
+    "asset": "scarf.pattern.hearts",
+    "price": {
+     "currency": "buttons",
+     "amount": 10
+    },
+    "unlockAfter": 2
+   },
+   {
+    "id": "scarf-stars",
+    "kind": "scarf-pattern",
+    "label": "SHOP-scarf-stars",
+    "asset": "scarf.pattern.stars",
+    "price": {
+     "currency": "buttons",
+     "amount": 13
+    },
+    "unlockAfter": 3
+   },
+   {
+    "id": "decor-geranium",
+    "kind": "decor",
+    "label": "SHOP-decor-geranium",
+    "asset": "decor.geranium",
+    "price": {
+     "currency": "hearts",
+     "amount": 3
+    },
+    "unlockAfter": 1
+   },
+   {
+    "id": "decor-firefly-lamp",
+    "kind": "decor",
+    "label": "SHOP-decor-firefly-lamp",
+    "asset": "decor.firefly-lamp",
+    "price": {
+     "currency": "hearts",
+     "amount": 3
+    },
+    "unlockAfter": 1
+   },
+   {
+    "id": "decor-rug",
+    "kind": "decor",
+    "label": "SHOP-decor-rug",
+    "asset": "decor.rug-daisy",
+    "price": {
+     "currency": "hearts",
+     "amount": 4
+    },
+    "unlockAfter": 2
+   },
+   {
+    "id": "decor-trophy-shelf",
+    "kind": "decor",
+    "label": "SHOP-decor-trophy-shelf",
+    "asset": "decor.trophy-shelf",
+    "price": {
+     "currency": "hearts",
+     "amount": 5
+    },
+    "unlockAfter": 4
+   }
+  ],
+  "decorSlots": [
+   {
+    "id": "shelf",
+    "label": "DS-shelf"
+   },
+   {
+    "id": "window",
+    "label": "DS-window"
+   },
+   {
+    "id": "table",
+    "label": "DS-table"
+   },
+   {
+    "id": "floor",
+    "label": "DS-floor"
+   },
+   {
+    "id": "wall",
+    "label": "DS-wall"
+   }
+  ],
+  "ranks": [
+   {
+    "id": "intern",
+    "label": "RANK-intern",
+    "afterCase": 0,
+    "message": [
+     "RANK-intern-MSG"
+    ],
+    "reward": "rw-prologue-title"
+   },
+   {
+    "id": "helper",
+    "label": "RANK-helper",
+    "afterCase": 2,
+    "message": [
+     "RANK-helper-MSG"
+    ],
+    "reward": "rw-c2-title-helper"
+   },
+   {
+    "id": "junior",
+    "label": "RANK-junior",
+    "afterCase": 4,
+    "message": [
+     "RANK-junior-MSG"
+    ],
+    "reward": "rw-c4-title-junior"
+   }
+  ],
+  "lines": {
+   "intro": [
+    "CZ-INTRO"
+   ],
+   "bought": [
+    "CZ-BOUGHT"
+   ],
+   "returned": [
+    "CZ-RETURNED"
+   ],
+   "notEnough": [
+    "CZ-NOT-ENOUGH"
+   ],
+   "teaThanks": [
+    "CZ-TEA-THANKS"
+   ]
+  }
+ },
+ "reserved": [],
+ "revision": "763d1a99ead194256ca6e216a308c7a8b5885d16b55068ba75aab89a84988906"
+}

@@ -2,6 +2,7 @@ import { glyphArt, glyphDescription } from './glyph.js';
 import type { LineView, RunView, StepView } from '@fluffy/game-core';
 import type { App } from './app.js';
 import { append, button, h } from './dom.js';
+import { displayName, msg, type TextKey } from './i18n/index.js';
 
 type Json = Record<string, unknown>;
 type MinigameStep = Extract<StepView, { kind: 'minigame' }>;
@@ -31,7 +32,7 @@ function lineFrom(app: App, id: string | null): LineView | null {
       id: line.id,
       speaker: line.speaker,
       speakerName: '',
-      text: line.text.replaceAll('{имя}', app.view()?.avatar.name ?? ''),
+      text: line.text.replaceAll('{имя}', displayName(app.view()?.avatar.name ?? '')),
       voiced: line.voiced,
       kind: line.kind,
     };
@@ -77,7 +78,7 @@ function glyphNode(app: App, glyph: Glyph, revealed = true): HTMLElement {
 }
 
 function patternText(pattern: readonly unknown[]): string {
-  return pattern.map((s) => (s === 'dash' ? 'тире' : 'точка')).join(', ');
+  return pattern.map((s) => msg(s === 'dash' ? 'signal.dash' : 'signal.dot')).join(', ');
 }
 
 function patternNode(pattern: readonly unknown[]): HTMLElement {
@@ -257,7 +258,7 @@ function renderPostman(
     h('p', { class: 'line-text' }, text(app, current.label)),
     h(
       'div',
-      { class: 'post-buttons', 'aria-label': 'Пуговицы на письме' },
+      { class: 'post-buttons', 'aria-label': msg('postman.buttons') },
       ...current.buttons.map((id) => {
         const glyph = byId.get(id);
         return glyph ? glyphNode(app, glyph, true) : h('span', { class: 'glyph' }, id);
@@ -314,10 +315,8 @@ function renderPostman(
   void step;
 }
 
-const LOUD = { quiet: 'тихо', medium: 'средне', loud: 'громко' } as const;
-const PITCH = { low: 'низко', middle: 'средне', high: 'высоко' } as const;
-const LENGTH = { short: 'коротко', long: 'долго' } as const;
-const RHYTHM = { steady: 'ровно', uneven: 'неровно', continuous: 'без перерыва' } as const;
+const trait = (kind: 'loud' | 'pitch' | 'length' | 'rhythm', value: string) =>
+  msg(`sound.${kind}.${value}` as TextKey);
 
 /**
  * A sound card (Q31). Listening and choosing are separate buttons, so the child can listen as often
@@ -343,15 +342,15 @@ function soundCard(
   };
   const traits = clue?.icons
     ? [
-        icon(`sound-${clue.icons.loud}`, LOUD[clue.icons.loud]),
-        icon(`pitch-${clue.icons.pitch}`, PITCH[clue.icons.pitch]),
-        icon(`length-${clue.icons.length}`, LENGTH[clue.icons.length]),
-        clue.rhythm ? icon(`rhythm-${clue.rhythm}`, RHYTHM[clue.rhythm]) : null,
+        icon(`sound-${clue.icons.loud}`, trait('loud', clue.icons.loud)),
+        icon(`pitch-${clue.icons.pitch}`, trait('pitch', clue.icons.pitch)),
+        icon(`length-${clue.icons.length}`, trait('length', clue.icons.length)),
+        clue.rhythm ? icon(`rhythm-${clue.rhythm}`, trait('rhythm', clue.rhythm)) : null,
       ]
-    : [h('span', { class: 'sound-trait' }, 'Звуковая карточка')];
+    : [h('span', { class: 'sound-trait' }, msg('sound.card'))];
   const listen = button(
     {
-      label: label ? `Послушать: ${label}` : 'Послушать ночной звук',
+      label: label ? msg('sound.listen', { label }) : msg('sound.listenNight'),
       key: `listen-${key}`,
       icon: '👂',
       class: 'listen',
@@ -359,7 +358,15 @@ function soundCard(
     () => app.voice.effect(`clue.${sample}`),
   );
   const pick = choose
-    ? button({ label: `Это он: ${label ?? ''}`.trim(), key, class: 'choice', icon: '✔' }, choose)
+    ? button(
+        {
+          label: label ? msg('sound.pick', { label }) : msg('sound.pickBare'),
+          key,
+          class: 'choice',
+          icon: '✔',
+        },
+        choose,
+      )
     : null;
   return h(
     'div',
@@ -408,24 +415,33 @@ function renderLightSignals(app: App, v: Json, container: HTMLElement): void {
   const current = v.current as { id: string; label: string; patternLength: number } | null;
   append(
     container,
-    h('p', { class: 'progress' }, current ? text(app, current.label) : 'Свой сигнал'),
+    h('p', { class: 'progress' }, current ? text(app, current.label) : msg('signal.own')),
     h(
       'div',
       { class: 'lantern static', 'aria-hidden': 'true' },
       input.at(-1) === 'dash' ? '🔦' : '💡',
     ),
-    h('p', { class: 'line-text' }, input.length ? patternText(input) : 'Собери сигнал.'),
+    h('p', { class: 'line-text' }, input.length ? patternText(input) : msg('signal.build')),
     patternNode(input),
     h(
       'div',
       { class: 'signal-controls' },
-      button({ label: 'Точка', key: 'signal-dot', icon: '●' }, () => move(app, { symbol: 'dot' })),
-      button({ label: 'Тире', key: 'signal-dash', icon: '▬' }, () => move(app, { symbol: 'dash' })),
+      button({ label: msg('signal.dotButton'), key: 'signal-dot', icon: '●' }, () =>
+        move(app, { symbol: 'dot' }),
+      ),
+      button({ label: msg('signal.dashButton'), key: 'signal-dash', icon: '▬' }, () =>
+        move(app, { symbol: 'dash' }),
+      ),
       button(
-        { label: 'Стереть', key: 'signal-erase', icon: '⌫', disabled: input.length === 0 },
+        {
+          label: msg('signal.erase'),
+          key: 'signal-erase',
+          icon: '⌫',
+          disabled: input.length === 0,
+        },
         () => move(app, { erase: true }),
       ),
-      button({ label: 'Отправить', key: 'signal-send', class: 'primary', icon: '✉' }, () =>
+      button({ label: msg('signal.send'), key: 'signal-send', class: 'primary', icon: '✉' }, () =>
         move(app, { send: true }),
       ),
     ),
@@ -435,7 +451,7 @@ function renderLightSignals(app: App, v: Json, container: HTMLElement): void {
 function renderReadBlink(app: App, v: Json, container: HTMLElement): void {
   append(
     container,
-    h('p', { class: 'line-text' }, 'Сравни рисунок с уроком.'),
+    h('p', { class: 'line-text' }, msg('blink.compare')),
     h('div', { class: 'blink-drawing' }, patternNode(v.drawing as unknown[])),
     renderChoices(app, 'read-blink-page', v.lessons as Choice[], (option) => move(app, { option })),
   );
@@ -733,7 +749,7 @@ function renderDreamFamily(app: App, v: Json, container: HTMLElement): void {
 }
 
 function playerName(app: App, id: string): string {
-  if (id === 'child') return app.view()?.avatar.name ?? 'Стажёр';
+  if (id === 'child') return displayName(app.view()?.avatar.name ?? '') || msg('name.default');
   const pack = currentPack(app, app.view()?.run ?? null);
   const game = pack?.minigames.find((m) => m.config.kind === 'dream-keeper');
   if (game?.config.kind !== 'dream-keeper') return id;
@@ -747,7 +763,11 @@ function renderEqualShare(app: App, v: Json, container: HTMLElement): void {
   append(
     container,
     v.prompt ? h('p', { class: 'line-text' }, text(app, v.prompt)) : null,
-    h('p', { class: 'progress' }, `Осталось: ${Number(v.pool)} · запас: ${Number(v.reserve)}`),
+    h(
+      'p',
+      { class: 'progress' },
+      msg('share.left', { pool: Number(v.pool), reserve: Number(v.reserve) }),
+    ),
     h(
       'div',
       { class: 'share-groups' },
@@ -762,7 +782,7 @@ function renderEqualShare(app: App, v: Json, container: HTMLElement): void {
             { class: 'row' },
             button(
               {
-                label: `Добавить в группу ${index + 1}`,
+                label: msg('share.add', { n: index + 1 }),
                 key: `share-add-${index}`,
                 disabled: Number(v.pool) <= 0,
               },
@@ -770,7 +790,7 @@ function renderEqualShare(app: App, v: Json, container: HTMLElement): void {
             ),
             button(
               {
-                label: `Убрать из группы ${index + 1}`,
+                label: msg('share.remove', { n: index + 1 }),
                 key: `share-remove-${index}`,
                 disabled: count <= 0,
               },
@@ -780,7 +800,7 @@ function renderEqualShare(app: App, v: Json, container: HTMLElement): void {
         ),
       ),
     ),
-    button({ label: 'Проверить', key: 'share-check', class: 'primary' }, () =>
+    button({ label: msg('share.check'), key: 'share-check', class: 'primary' }, () =>
       move(app, { check: true }),
     ),
   );

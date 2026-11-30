@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "C4-8-GROUP-guest.f6280a9794.mp3",
+  "duration": 0.653
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.29,
+   "value": "C"
+  },
+  {
+   "start": 0.29,
+   "end": 0.57,
+   "value": "B"
+  },
+  {
+   "start": 0.57,
+   "end": 0.62,
+   "value": "X"
+  }
+ ]
+}

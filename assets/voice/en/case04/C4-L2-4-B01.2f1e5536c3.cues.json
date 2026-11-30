@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "C4-L2-4-B01.2f1e5536c3.mp3",
+  "duration": 1.071
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.51,
+   "value": "B"
+  },
+  {
+   "start": 0.51,
+   "end": 0.72,
+   "value": "C"
+  },
+  {
+   "start": 0.72,
+   "end": 0.86,
+   "value": "E"
+  },
+  {
+   "start": 0.86,
+   "end": 1.0,
+   "value": "B"
+  },
+  {
+   "start": 1.0,
+   "end": 1.04,
+   "value": "X"
+  }
+ ]
+}

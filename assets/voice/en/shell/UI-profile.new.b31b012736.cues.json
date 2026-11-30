@@ -1,0 +1,43 @@
+{
+ "metadata": {
+  "soundFile": "UI-profile.new.b31b012736.mp3",
+  "duration": 0.862
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.08,
+   "value": "F"
+  },
+  {
+   "start": 0.08,
+   "end": 0.27,
+   "value": "B"
+  },
+  {
+   "start": 0.27,
+   "end": 0.41,
+   "value": "C"
+  },
+  {
+   "start": 0.41,
+   "end": 0.69,
+   "value": "B"
+  },
+  {
+   "start": 0.69,
+   "end": 0.76,
+   "value": "G"
+  },
+  {
+   "start": 0.76,
+   "end": 0.81,
+   "value": "X"
+  }
+ ]
+}

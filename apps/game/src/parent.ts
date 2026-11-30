@@ -3,7 +3,9 @@ import { importBackup, type BreakMinutes } from '@fluffy/game-session';
 import type { App } from './app.js';
 import { downloadText } from './app.js';
 import { button, h } from './dom.js';
-import { CREDITS } from './credits.js';
+import { credits } from './credits.js';
+import { displayName, LANG_TAG, LOCALES, msg, NATIVE_NAME } from './i18n/index.js';
+import { packLocale } from './offline.js';
 
 const HOLD_MS = 3000;
 
@@ -24,7 +26,7 @@ export function renderParentGate(app: App, close: () => HTMLElement): HTMLElemen
         app.ui.gate = undefined;
         await app.setOverlay('parent');
       } else {
-        error.textContent = 'Неверно. Попробуйте ещё раз.';
+        error.textContent = msg('parent.gate.wrong');
         input.value = '';
         input.focus();
       }
@@ -36,11 +38,11 @@ export function renderParentGate(app: App, close: () => HTMLElement): HTMLElemen
       'div',
       { class: 'parent-gate' },
       close(),
-      h('h2', null, 'Для взрослых'),
-      h('label', { for: 'gate-answer' }, `Сколько будет ${gate.a} × ${gate.b}?`),
+      h('h2', null, app.labels('parent.enter').text),
+      h('label', { for: 'gate-answer' }, msg('parent.gate.question', { a: gate.a, b: gate.b })),
       input,
       error,
-      button({ label: 'Войти', key: 'gate-ok', class: 'primary' }, check),
+      button({ label: msg('parent.gate.enter'), key: 'gate-ok', class: 'primary' }, check),
     );
   }
   const hold = h(
@@ -82,20 +84,22 @@ export function renderParentGate(app: App, close: () => HTMLElement): HTMLElemen
     { class: 'parent-gate' },
     close(),
     h('h2', null, app.labels('parent.enter').text),
-    h('p', null, 'Нажмите и удерживайте кнопку 3 секунды.'),
+    h('p', null, msg('parent.gate.hold')),
     hold,
   );
 }
 
-const PACK_NAMES: Record<string, string> = {
-  shell: 'Основа игры',
-  prologue: 'Пролог',
-  case01: 'Дело 1',
-  case02: 'Дело 2',
-  case03: 'Дело 3',
-  case04: 'Дело 4',
-  cozy: 'Уютный денёк',
-};
+/** Offline pack names for parents; a translation's narration pack is named after its shared pack. */
+function packName(id: string): string {
+  const own = packLocale(id);
+  if (own) return msg('parent.pack.voices', { pack: packName(id.slice(own.length + 1)) });
+  const caseNo = /^case0*(\d+)$/.exec(id)?.[1];
+  if (caseNo) return msg('parent.pack.case', { n: caseNo });
+  if (id === 'shell') return msg('parent.pack.shell');
+  if (id === 'prologue') return msg('parent.pack.prologue');
+  if (id === 'cozy') return msg('parent.pack.cozy');
+  return id;
+}
 
 export function renderParentCorner(app: App, close: () => HTMLElement): HTMLElement {
   const device = app.device;
@@ -136,7 +140,7 @@ export function renderParentCorner(app: App, close: () => HTMLElement): HTMLElem
     'data-key': 'backup-file',
   });
   const profiles = device.profiles.map((profile) => {
-    const name = profile.name || 'Без имени';
+    const name = profile.name ? displayName(profile.name) : msg('parent.profile.noName');
     return h(
       'li',
       { class: 'parent-profile' },
@@ -151,35 +155,35 @@ export function renderParentCorner(app: App, close: () => HTMLElement): HTMLElem
         { class: 'row' },
         button(
           {
-            label: `Сохранить копию: ${name}`,
+            label: msg('parent.profile.exportLabel', { name }),
             key: `pc-export-${profile.id}`,
-            content: 'Сохранить копию',
+            content: msg('parent.profile.export'),
           },
           async () => {
             const text = await exportProfile(app, profile.id);
             if (text) {
               downloadText(`fluffy-bureau-${name}.json`, text);
-              say(`Копия профиля «${name}» сохранена в файл.`);
-            } else say('У этого профиля ещё нет сохранений.');
+              say(msg('parent.profile.exported', { name }));
+            } else say(msg('parent.profile.noSave'));
           },
         ),
         button(
           {
-            label: `Загрузить копию в профиль ${name}`,
+            label: msg('parent.profile.importLabel', { name }),
             key: `pc-import-${profile.id}`,
-            content: 'Загрузить копию',
+            content: msg('parent.profile.import'),
           },
           async () => {
             const file = fileInput.files?.[0];
             if (!file) {
-              say('Сначала выберите файл копии ниже.');
+              say(msg('parent.profile.chooseFile'));
               return;
             }
             if (file.size > 4 * 1024 * 1024) {
-              say('Файл слишком большой.');
+              say(msg('parent.profile.tooBig'));
               return;
             }
-            if (!confirm(`Заменить прогресс профиля «${name}» данными из файла?`)) return;
+            if (!confirm(msg('parent.profile.importConfirm', { name }))) return;
             if (app.session?.profileId === profile.id) await app.closeSession();
             try {
               await importBackup(
@@ -191,10 +195,12 @@ export function renderParentCorner(app: App, close: () => HTMLElement): HTMLElem
                 },
                 await file.text(),
               );
-              say(`Копия загружена в профиль «${name}».`);
+              say(msg('parent.profile.imported', { name }));
             } catch (error) {
               say(
-                `Не удалось загрузить копию: ${error instanceof Error ? error.message : String(error)}`,
+                msg('parent.profile.importFailed', {
+                  error: error instanceof Error ? error.message : String(error),
+                }),
               );
             }
             app.render();
@@ -202,27 +208,26 @@ export function renderParentCorner(app: App, close: () => HTMLElement): HTMLElem
         ),
         button(
           {
-            label: `Сбросить прогресс: ${name}`,
+            label: msg('parent.profile.resetLabel', { name }),
             key: `pc-reset-${profile.id}`,
-            content: 'Сбросить прогресс',
+            content: msg('parent.profile.reset'),
           },
           async () => {
-            if (!confirm(`Сбросить весь прогресс профиля «${name}»? Другие профили не изменятся.`))
-              return;
+            if (!confirm(msg('parent.profile.resetConfirm', { name }))) return;
             await app.resetProfile(profile.id);
-            say(`Прогресс профиля «${name}» сброшен.`);
+            say(msg('parent.profile.resetDone', { name }));
           },
         ),
         button(
           {
-            label: `Удалить профиль: ${name}`,
+            label: msg('parent.profile.deleteLabel', { name }),
             key: `pc-delete-${profile.id}`,
-            content: 'Удалить профиль',
+            content: msg('parent.profile.delete'),
           },
           async () => {
-            if (!confirm(`Удалить профиль «${name}» и его прогресс?`)) return;
+            if (!confirm(msg('parent.profile.deleteConfirm', { name }))) return;
             await app.deleteProfile(profile.id);
-            say(`Профиль «${name}» удалён.`);
+            say(msg('parent.profile.deleted', { name }));
           },
         ),
       ),
@@ -232,46 +237,63 @@ export function renderParentCorner(app: App, close: () => HTMLElement): HTMLElem
   const offlineText =
     offline.state === 'ready'
       ? offline.update === 'installed-next-launch'
-        ? 'Новая версия скачана. Она включится при следующем запуске игры.'
+        ? msg('parent.offline.update')
         : offline.background
-          ? 'Пролог и первое дело работают без интернета. Остальные дела докачиваются.'
-          : 'Игра установлена и работает без интернета.'
+          ? msg('parent.offline.background')
+          : msg('parent.offline.ready')
       : offline.state === 'installing'
-        ? `Устанавливаем… (${offline.done} из ${offline.total})`
+        ? msg('parent.offline.installing', { done: offline.done, total: offline.total })
         : offline.state === 'unsupported'
-          ? `Установка недоступна: ${offline.reason}`
+          ? msg('parent.offline.unsupported', { reason: offline.reason })
           : offline.state === 'failed'
-            ? `Установка не удалась: ${offline.reason}`
+            ? msg('parent.offline.failed', { reason: offline.reason })
             : offline.state === 'missing'
-              ? 'Игра ещё не установлена для работы без интернета.'
-              : 'Проверяем…';
+              ? msg('parent.offline.missing')
+              : msg('parent.offline.checking');
   void loadProgress(app);
   return h(
     'div',
     { class: 'parent-corner' },
     close(),
-    h('h2', null, 'Родительский уголок'),
+    h('h2', null, msg('parent.title')),
     status,
     section(
-      'Громкость',
-      volume('narration', 'Голос'),
-      volume('music', 'Музыка'),
-      volume('effects', 'Звуки'),
-    ),
-    section(
-      'Напоминание о перерыве',
-      h(
-        'p',
-        null,
-        'Мягкое напоминание в безопасный момент, после сохранения. Без обратного отсчёта.',
-      ),
+      msg('parent.language.title'),
       h(
         'div',
-        { class: 'segmented', role: 'group', 'aria-label': 'Интервал' },
+        { class: 'segmented', role: 'group', 'aria-label': msg('parent.language.title') },
+        ...LOCALES.map((locale) =>
+          button(
+            {
+              label: NATIVE_NAME[locale],
+              key: `pc-lang-${locale}`,
+              pressed: app.locale === locale,
+              lang: LANG_TAG[locale],
+            },
+            () => app.setLanguage(locale),
+          ),
+        ),
+      ),
+      h('p', { class: 'note' }, msg('parent.language.note')),
+    ),
+    section(
+      msg('parent.volume.title'),
+      volume('narration', msg('parent.volume.voice')),
+      volume('music', msg('parent.volume.music')),
+      volume('effects', msg('parent.volume.effects')),
+    ),
+    section(
+      msg('parent.break.title'),
+      h('p', null, msg('parent.break.body')),
+      h(
+        'div',
+        { class: 'segmented', role: 'group', 'aria-label': msg('parent.break.interval') },
         ...breaks.map((minutes) =>
           button(
             {
-              label: minutes ? `${minutes} минут` : 'Выключено',
+              label: minutes
+                ? msg('parent.break.minutes', { n: minutes })
+                : msg('parent.break.off'),
               key: `pc-break-${minutes}`,
               pressed: device.breakMinutes === minutes,
             },
@@ -281,18 +303,14 @@ export function renderParentCorner(app: App, close: () => HTMLElement): HTMLElem
       ),
     ),
     section(
-      'Профили и прогресс',
+      msg('parent.profiles.title'),
       h('ul', { class: 'parent-profiles' }, ...profiles),
-      h('label', { for: 'backup-file' }, 'Файл копии для загрузки: '),
+      h('label', { for: 'backup-file' }, msg('parent.profiles.file')),
       fileInput,
-      h(
-        'p',
-        { class: 'note' },
-        'Копия — это файл на этом устройстве, а не облако. Данные никуда не отправляются.',
-      ),
+      h('p', { class: 'note' }, msg('parent.profiles.note')),
     ),
     section(
-      'Работа без интернета',
+      msg('parent.offline.title'),
       h('p', { dataset: { testid: 'offline-status' } }, offlineText),
       app.offline.packs.length
         ? h(
@@ -309,35 +327,44 @@ export function renderParentCorner(app: App, close: () => HTMLElement): HTMLElem
                     state: stored ? 'stored' : downloading ? 'downloading' : 'waiting',
                   },
                 },
-                `${PACK_NAMES[pack.id] ?? pack.id} (${Math.max(1, Math.round(pack.bytes / 2 ** 20))} МБ): `,
-                stored ? 'без интернета ✔' : downloading ? 'скачивается…' : 'ждёт интернета',
+                msg('parent.offline.pack', {
+                  pack: packName(pack.id),
+                  mb: Math.max(1, Math.round(pack.bytes / 2 ** 20)),
+                }),
+                stored
+                  ? msg('parent.offline.stored')
+                  : downloading
+                    ? msg('parent.offline.downloading')
+                    : msg('parent.offline.waiting'),
               );
             }),
           )
         : null,
-      button({ label: 'Установить или проверить обновление', key: 'pc-install' }, async () => {
-        say('Проверяем установку…');
+      button({ label: msg('parent.offline.install'), key: 'pc-install' }, async () => {
+        say(msg('parent.offline.checkingInstall'));
         try {
           await app.offline.install();
-          say('Готово.');
+          say(msg('parent.offline.done'));
         } catch (error) {
-          say(`Не удалось: ${error instanceof Error ? error.message : String(error)}`);
+          say(
+            msg('parent.offline.error', {
+              error: error instanceof Error ? error.message : String(error),
+            }),
+          );
         }
         app.render();
       }),
     ),
     section(
-      'Благодарности и лицензии',
+      msg('parent.credits.title'),
       h(
         'ul',
         { class: 'credits' },
-        ...CREDITS.map((item) => h('li', null, h('strong', null, item.name), ` — ${item.detail}`)),
+        ...credits().map((item) =>
+          h('li', null, h('strong', null, item.name), ` — ${item.detail}`),
+        ),
       ),
-      h(
-        'p',
-        { class: 'note' },
-        'Игра не собирает данные, не показывает рекламу и не содержит внешних ссылок.',
-      ),
+      h('p', { class: 'note' }, msg('parent.credits.privacy')),
     ),
   );
 }
@@ -362,7 +389,7 @@ function progressText(_app: App, profileId: string): string {
 async function loadProgress(app: App): Promise<void> {
   for (const profile of app.device.profiles) {
     const history = await app.storage.read({ gameId: 'fluffy-bureau', profileId: profile.id });
-    let text = 'Ещё не играл(а).';
+    let text = msg('parent.progress.none');
     if (history.current) {
       try {
         const envelope = JSON.parse(history.current.payload) as {
@@ -377,12 +404,14 @@ async function loadProgress(app: App): Promise<void> {
         };
         const state = envelope.state.world.resources['aegis.runtime.state'];
         const done = state?.completed ?? [];
-        const names = done.map((id) =>
-          id === 'prologue' ? 'пролог' : id.replace(/^case0(\d)-l(\d)$/, 'дело №$1, сложность $2'),
-        );
-        text = `${names.length ? `Пройдено: ${names.join(', ')}.` : 'Начато, пока ничего не пройдено.'} Пуговки: ${state?.buttons ?? 0}, сердечки: ${state?.hearts ?? 0}.`;
+        const names = done.map((id) => {
+          if (id === 'prologue') return msg('parent.progress.prologue');
+          const match = /^case0*(\d+)-l(\d)$/.exec(id);
+          return match ? msg('parent.progress.case', { n: match[1]!, level: match[2]! }) : id;
+        });
+        text = `${names.length ? msg('parent.progress.done', { list: names.join(', ') }) : msg('parent.progress.started')} ${msg('parent.progress.wallet', { buttons: state?.buttons ?? 0, hearts: state?.hearts ?? 0 })}`;
       } catch {
-        text = 'Сохранение не читается — откройте профиль для восстановления.';
+        text = msg('parent.progress.unreadable');
       }
     }
     if (progressCache.get(profile.id) !== text) {

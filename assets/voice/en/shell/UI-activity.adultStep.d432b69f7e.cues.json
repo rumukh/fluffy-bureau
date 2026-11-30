@@ -1,0 +1,53 @@
+{
+ "metadata": {
+  "soundFile": "UI-activity.adultStep.d432b69f7e.mp3",
+  "duration": 1.593
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.22,
+   "value": "C"
+  },
+  {
+   "start": 0.22,
+   "end": 0.29,
+   "value": "B"
+  },
+  {
+   "start": 0.29,
+   "end": 0.43,
+   "value": "C"
+  },
+  {
+   "start": 0.43,
+   "end": 0.5,
+   "value": "H"
+  },
+  {
+   "start": 0.5,
+   "end": 0.69,
+   "value": "B"
+  },
+  {
+   "start": 0.69,
+   "end": 0.97,
+   "value": "F"
+  },
+  {
+   "start": 0.97,
+   "end": 1.46,
+   "value": "B"
+  },
+  {
+   "start": 1.46,
+   "end": 1.55,
+   "value": "X"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "metadata": {
+  "soundFile": "C2-8-L12.e06819031c.mp3",
+  "duration": 2.011
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.09,
+   "value": "A"
+  },
+  {
+   "start": 0.09,
+   "end": 0.3,
+   "value": "C"
+  },
+  {
+   "start": 0.3,
+   "end": 1.04,
+   "value": "B"
+  },
+  {
+   "start": 1.04,
+   "end": 1.24,
+   "value": "C"
+  },
+  {
+   "start": 1.24,
+   "end": 1.45,
+   "value": "B"
+  },
+  {
+   "start": 1.45,
+   "end": 1.59,
+   "value": "C"
+  },
+  {
+   "start": 1.59,
+   "end": 1.94,
+   "value": "B"
+  },
+  {
+   "start": 1.94,
+   "end": 1.96,
+   "value": "X"
+  }
+ ]
+}

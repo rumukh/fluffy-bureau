@@ -1,0 +1,58 @@
+{
+ "metadata": {
+  "soundFile": "ACT-C4-01.e4784fa852.mp3",
+  "duration": 2.116
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "B"
+  },
+  {
+   "start": 0.06,
+   "end": 0.18,
+   "value": "C"
+  },
+  {
+   "start": 0.18,
+   "end": 0.25,
+   "value": "B"
+  },
+  {
+   "start": 0.25,
+   "end": 0.67,
+   "value": "F"
+  },
+  {
+   "start": 0.67,
+   "end": 1.09,
+   "value": "B"
+  },
+  {
+   "start": 1.09,
+   "end": 1.24,
+   "value": "F"
+  },
+  {
+   "start": 1.24,
+   "end": 1.31,
+   "value": "A"
+  },
+  {
+   "start": 1.31,
+   "end": 1.58,
+   "value": "C"
+  },
+  {
+   "start": 1.58,
+   "end": 1.93,
+   "value": "B"
+  },
+  {
+   "start": 1.93,
+   "end": 2.08,
+   "value": "X"
+  }
+ ]
+}

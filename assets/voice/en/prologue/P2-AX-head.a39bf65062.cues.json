@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "P2-AX-head.a39bf65062.mp3",
+  "duration": 1.149
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.16,
+   "value": "F"
+  },
+  {
+   "start": 0.16,
+   "end": 0.64,
+   "value": "B"
+  },
+  {
+   "start": 0.64,
+   "end": 0.85,
+   "value": "C"
+  },
+  {
+   "start": 0.85,
+   "end": 1.06,
+   "value": "B"
+  },
+  {
+   "start": 1.06,
+   "end": 1.11,
+   "value": "X"
+  }
+ ]
+}

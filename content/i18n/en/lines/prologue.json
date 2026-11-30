@@ -1,0 +1,218 @@
+{
+ "P0-01": {
+  "rev": 2,
+  "text": "Oh, we have a new arrival! I'll write it down."
+ },
+ "P0-02": {
+  "rev": 1,
+  "text": "Who are you? Choose your character."
+ },
+ "P0-03": {
+  "rev": 1,
+  "text": "What is your name?"
+ },
+ "P0-04": {
+  "rev": 1,
+  "text": "What colour is your scarf?"
+ },
+ "P0-05": {
+  "rev": 1,
+  "text": "Got it, {имя}! I won't forget... I think."
+ },
+ "P1-01": {
+  "rev": 1,
+  "text": "Welcome to the Fluffy Bureau, {имя}!"
+ },
+ "P1-02": {
+  "rev": 1,
+  "text": "I am Sherlock Tails. I blow bubbles when I think."
+ },
+ "P1-03": {
+  "rev": 1,
+  "text": "A detective notices the little things. Let's practice!"
+ },
+ "P1-04": {
+  "rev": 1,
+  "text": "Tap on the glowing things."
+ },
+ "P1-09": {
+  "rev": 1,
+  "text": "And this is the Courage Lamp."
+ },
+ "P1-10": {
+  "rev": 1,
+  "text": "If you feel uneasy, tap it."
+ },
+ "P1-11": {
+  "rev": 1,
+  "text": "It will be bright, warm, and cosy."
+ },
+ "P1-12": {
+  "rev": 1,
+  "text": "See? The lamp is always with you."
+ },
+ "P2-01": {
+  "rev": 1,
+  "text": "Oh dear! Where are my glasses? I can't see a thing!"
+ },
+ "P2-02": {
+  "rev": 1,
+  "text": "Your first case, {имя}. Let's find those glasses!"
+ },
+ "P2-03": {
+  "rev": 1,
+  "text": "There are three spots in the Notebook. Where are they?"
+ },
+ "P2-04": {
+  "rev": 1,
+  "text": "A cross means definitely not. A tick means definitely yes."
+ },
+ "P2-05": {
+  "rev": 1,
+  "text": "A question mark means not sure yet. That's okay too."
+ },
+ "P2-AX-shelf": {
+  "rev": 1,
+  "text": "Shelf"
+ },
+ "P2-AX-teapot": {
+  "rev": 1,
+  "text": "Teapot"
+ },
+ "P2-B03": {
+  "rev": 1,
+  "text": "Mirror"
+ },
+ "P2-06": {
+  "rev": 1,
+  "text": "There are only books on the shelf. No glasses."
+ },
+ "P2-07": {
+  "rev": 1,
+  "text": "Put a cross by the shelf."
+ },
+ "P2-08": {
+  "rev": 1,
+  "text": "There is warm tea in the teapot. No glasses."
+ },
+ "P2-09": {
+  "rev": 1,
+  "text": "Watsony is in the mirror. Something is shiny on her head!"
+ },
+ "P2-10": {
+  "rev": 1,
+  "text": "All checked? Tell Watsony your guess."
+ },
+ "P2-11": {
+  "rev": 1,
+  "text": "On her head? Oh... you're right! Here they are!"
+ },
+ "P2-12": {
+  "rev": 1,
+  "text": "Thank you, {имя}! I'd have searched until evening."
+ },
+ "P2-13": {
+  "rev": 1,
+  "text": "Elementary, little fluff!"
+ },
+ "P3-01": {
+  "rev": 1,
+  "text": "Here is your Shell Phone."
+ },
+ "P3-02": {
+  "rev": 1,
+  "text": "If it's hard, call Watsony. She'll help."
+ },
+ "P3-03": {
+  "rev": 1,
+  "text": "I'll help! If I don't forget..."
+ },
+ "P3-04": {
+  "rev": 1,
+  "text": "Need a break? Press pause. We'll remember everything."
+ },
+ "P3-05": {
+  "rev": 1,
+  "text": "A letter from Mayor Pudding. Let me read..."
+ },
+ "P3-06": {
+  "rev": 1,
+  "text": "It's urgent! A blueberry pie is missing!"
+ },
+ "P3-07": {
+  "rev": 1,
+  "text": "A real case, {имя}! Here is your trainee paw badge."
+ },
+ "P3-08": {
+  "rev": 1,
+  "text": "Tap Pie Street. Let's go!"
+ },
+ "P3-B01": {
+  "rev": 1,
+  "text": "Pie Street"
+ },
+ "P-TITLE": {
+  "rev": 1,
+  "text": "The Trainee's First Day"
+ },
+ "P2-AX-where": {
+  "rev": 1,
+  "text": "Where?"
+ },
+ "P2-AX-head": {
+  "rev": 1,
+  "text": "Watsony's head"
+ },
+ "P2-CL-shelf": {
+  "rev": 1,
+  "text": "Shelf: no glasses"
+ },
+ "P2-CL-teapot": {
+  "rev": 1,
+  "text": "Teapot: no glasses"
+ },
+ "P2-CL-mirror": {
+  "rev": 1,
+  "text": "Mirror: something shiny on her head"
+ },
+ "P2-14": {
+  "rev": 1,
+  "text": "Great try! Let's write it down and think."
+ },
+ "P2-15": {
+  "rev": 1,
+  "text": "We haven't looked in the mirror yet."
+ },
+ "P2-16": {
+  "rev": 1,
+  "text": "What was that shiny thing in the mirror?"
+ },
+ "P1-B01": {
+  "rev": 1,
+  "text": "Magnifying Glass"
+ },
+ "P1-05": {
+  "rev": 1,
+  "text": "This is a magnifying glass. It makes small things look big."
+ },
+ "P1-B02": {
+  "rev": 1,
+  "text": "Notebook"
+ },
+ "P1-06": {
+  "rev": 1,
+  "text": "This is the Notebook. Our guesses live inside."
+ },
+ "P1-B03": {
+  "rev": 1,
+  "text": "Mail Beetle"
+ },
+ "P1-07": {
+  "rev": 1,
+  "text": "A wind-up Mail Beetle. It carries letters."
+ },
+ "P1-08": {
+  "rev": 1,
+  "text": "Can't hear it? Tap the ear. I'll repeat it."
+ }
+}

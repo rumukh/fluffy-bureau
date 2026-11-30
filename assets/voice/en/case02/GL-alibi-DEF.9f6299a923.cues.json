@@ -1,0 +1,123 @@
+{
+ "metadata": {
+  "soundFile": "GL-alibi-DEF.9f6299a923.mp3",
+  "duration": 3.5
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.1,
+   "value": "X"
+  },
+  {
+   "start": 0.1,
+   "end": 0.26,
+   "value": "C"
+  },
+  {
+   "start": 0.26,
+   "end": 0.47,
+   "value": "B"
+  },
+  {
+   "start": 0.47,
+   "end": 0.54,
+   "value": "H"
+  },
+  {
+   "start": 0.54,
+   "end": 0.62,
+   "value": "A"
+  },
+  {
+   "start": 0.62,
+   "end": 0.93,
+   "value": "D"
+  },
+  {
+   "start": 0.93,
+   "end": 1.07,
+   "value": "B"
+  },
+  {
+   "start": 1.07,
+   "end": 1.37,
+   "value": "X"
+  },
+  {
+   "start": 1.37,
+   "end": 1.53,
+   "value": "B"
+  },
+  {
+   "start": 1.53,
+   "end": 1.6,
+   "value": "F"
+  },
+  {
+   "start": 1.6,
+   "end": 1.67,
+   "value": "C"
+  },
+  {
+   "start": 1.67,
+   "end": 1.74,
+   "value": "B"
+  },
+  {
+   "start": 1.74,
+   "end": 1.95,
+   "value": "F"
+  },
+  {
+   "start": 1.95,
+   "end": 2.03,
+   "value": "A"
+  },
+  {
+   "start": 2.03,
+   "end": 2.14,
+   "value": "H"
+  },
+  {
+   "start": 2.14,
+   "end": 2.52,
+   "value": "C"
+  },
+  {
+   "start": 2.52,
+   "end": 2.57,
+   "value": "F"
+  },
+  {
+   "start": 2.57,
+   "end": 2.75,
+   "value": "B"
+  },
+  {
+   "start": 2.75,
+   "end": 2.89,
+   "value": "C"
+  },
+  {
+   "start": 2.89,
+   "end": 2.97,
+   "value": "A"
+  },
+  {
+   "start": 2.97,
+   "end": 3.21,
+   "value": "C"
+  },
+  {
+   "start": 3.21,
+   "end": 3.42,
+   "value": "B"
+  },
+  {
+   "start": 3.42,
+   "end": 3.46,
+   "value": "X"
+  }
+ ]
+}

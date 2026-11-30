@@ -1,0 +1,58 @@
+{
+ "metadata": {
+  "soundFile": "UI-settings.readChoices.053c64d045.mp3",
+  "duration": 2.064
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.73,
+   "value": "B"
+  },
+  {
+   "start": 0.73,
+   "end": 0.8,
+   "value": "E"
+  },
+  {
+   "start": 0.8,
+   "end": 1.33,
+   "value": "B"
+  },
+  {
+   "start": 1.33,
+   "end": 1.41,
+   "value": "C"
+  },
+  {
+   "start": 1.41,
+   "end": 1.55,
+   "value": "H"
+  },
+  {
+   "start": 1.55,
+   "end": 1.74,
+   "value": "D"
+  },
+  {
+   "start": 1.74,
+   "end": 1.79,
+   "value": "C"
+  },
+  {
+   "start": 1.79,
+   "end": 1.97,
+   "value": "B"
+  },
+  {
+   "start": 1.97,
+   "end": 2.02,
+   "value": "X"
+  }
+ ]
+}

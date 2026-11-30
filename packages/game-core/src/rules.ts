@@ -188,9 +188,14 @@ export interface GameRules {
   shared(index: ContentIndex): PackIndex | undefined;
   /** The «Уютный денёк» pack (Stage 2), if this build carries it. */
   cozy(index: ContentIndex): PackIndex | undefined;
+  /** How the view shows a player who kept the default name (DEFAULT_NAME), in the content's language. */
+  defaultName: string;
 }
 
-export function createRules(library: PackLibrary): GameRules {
+export function createRules(
+  library: PackLibrary,
+  options: { defaultName?: string } = {},
+): GameRules {
   const registry = createFluffyMinigames();
   const refSchema = schema.object({ id, revision: schema.string({ maxLength: 128 }) });
   const registration: ContentRegistration<ContentIndex> = {
@@ -219,6 +224,7 @@ export function createRules(library: PackLibrary): GameRules {
       index.packs.some((p) => p.id === SHARED_PACK) ? find(index, SHARED_PACK) : undefined,
     cozy: (index) =>
       index.packs.some((p) => p.id === COZY_PACK) ? find(index, COZY_PACK) : undefined,
+    defaultName: options.defaultName ?? DEFAULT_NAME,
   };
 }
 

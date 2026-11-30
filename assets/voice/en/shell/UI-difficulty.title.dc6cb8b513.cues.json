@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "UI-difficulty.title.dc6cb8b513.mp3",
+  "duration": 1.254
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.4,
+   "value": "F"
+  },
+  {
+   "start": 0.4,
+   "end": 0.61,
+   "value": "B"
+  },
+  {
+   "start": 0.61,
+   "end": 0.68,
+   "value": "G"
+  },
+  {
+   "start": 0.68,
+   "end": 1.17,
+   "value": "B"
+  },
+  {
+   "start": 1.17,
+   "end": 1.22,
+   "value": "X"
+  }
+ ]
+}

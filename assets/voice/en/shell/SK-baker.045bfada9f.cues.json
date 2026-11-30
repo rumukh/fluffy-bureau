@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "SK-baker.045bfada9f.mp3",
+  "duration": 0.627
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.08,
+   "value": "A"
+  },
+  {
+   "start": 0.08,
+   "end": 0.19,
+   "value": "C"
+  },
+  {
+   "start": 0.19,
+   "end": 0.54,
+   "value": "E"
+  },
+  {
+   "start": 0.54,
+   "end": 0.58,
+   "value": "X"
+  }
+ ]
+}

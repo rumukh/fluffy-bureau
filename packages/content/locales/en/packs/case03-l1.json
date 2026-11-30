@@ -1,0 +1,4547 @@
+{
+ "format": "fluffy-content-pack",
+ "schema": 1,
+ "id": "case03-l1",
+ "kind": "case",
+ "title": "C3-TITLE",
+ "case": {
+  "number": 3,
+  "level": 1
+ },
+ "requires": [
+  "shared"
+ ],
+ "start": "C3-0",
+ "lines": [
+  {
+   "id": "C3-TITLE",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "A Shadow in the Honey Lighthouse",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-0-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "It's evening. Our night trainee will wake up soon.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-0-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "That's Fluffkin, the owlet. He sleeps by day and works at night.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-0-03",
+   "rev": 2,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "You haven't met him yet, {имя}.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-0-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "mouse",
+   "text": "Someone is wandering near the Honey Lighthouse!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-0-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "mouse",
+   "text": "A light is flashing up there. And something is rustling.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-0-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "mouse",
+   "text": "Everyone says it's a ghost!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-0-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "A ghost? I've been a detective for years. I've never met a ghost.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-0-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "But I've met many mysteries. Let's go check!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-0-09",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Let's take our torches. And the Courage Lamp, just in case.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Look! It's flashing again. Right at the very top!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-1-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "It flashes every night. And it rustles!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-1-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "They say Flicker the firefly is playing. He does glow, after all.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "damka",
+   "text": "I saw a magpie by the pond. Her wings were rustling!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-1-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Let's not jump to conclusions. We need to find clues first.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "If you feel scared, remember the Courage Lamp?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Who is flashing? Where? What happened here?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Maybe the lantern broke. Or someone is practising.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-09",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Or maybe it's a ghost!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-1-10",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Then we'll note that down too. We'll check everything fairly.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-B01",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Listen to night sounds",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-B02",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Go to the lighthouse door",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-B03",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Ask about Flicker",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-B04",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Go upstairs",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-1-B05",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Check the stairs",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-sound-diff",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Hear the Difference",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "The Shell Phone heard the night. Let's listen!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-2-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Compare the night sound to the samples. Which one matches?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "I don't hear any wing flaps. Not at all.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Someone is flying very, very quietly. How interesting...",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C3-2-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "And no books are being flipped. Not a single one.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-09",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "A new clue! I've noted it down in a whisper.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-3-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "damka",
+   "text": "I'll open it now. I have the key; I'm the keeper.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-3-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "damka",
+   "text": "Oh! My oar. It was broken yesterday.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-3-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "damka",
+   "text": "And now it's fixed! And there's a daisy tied to it.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-3-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Someone fixed the oar during the night. And they didn't say a word.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-3-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "It's the Grey Shadow! They fix things at night.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-3-06",
+   "rev": 2,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Who it is remains a secret. A kind secret for our town.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-3-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Smell the daisy, {имя}. What does it smell like?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-3-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "The scent of daisies. Write that in your Secret Notes.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-secret-notes",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Secret Notes",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-3-09",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "We'll solve the Shadow's mystery later. First, let's check the lighthouse.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-4-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Mr Mayor, where was Flicker last night?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-4-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "On Pie Street. He lit the lanterns until morning.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-4-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "I saw him myself. Oh... so it wasn't him?",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C3-4-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Noted! Flicker was on the street all night.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-5-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "That's why the light is blinking. Use a magnifying glass!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-5-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "damka",
+   "text": "The lantern is working fine. I checked it myself.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-5-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Someone is learning to send light signals here.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-5-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "A clue! Noted... from the very first lesson.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-6-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "There are tracks in the dust! Compare them with the cards.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-6-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "An owl... Quiet flight, night work...",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C3-6-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "A clue! Noted... and I've had a yawn.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-7-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "The clues are gathered. Now, deduction!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-7-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Deduction is finding the truth, step by step, using clues.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-7-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Choose: who, where, and what happened.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Fluffkin? Come out, we aren't angry.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "It was me blinking. And rustling.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "I'm learning Light Signals. At night.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "I wanted to learn them and surprise you.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "I didn't think everyone would be scared. Sorry!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-8-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Learning is a good thing, Fluffkin.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "But it's better to tell friends about secret lessons.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "I'll tell everyone. Right now!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-8-09",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Let's look at our false clues.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-10",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Flicker glows. But he was lighting lanterns all night.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-11",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Stella rustles her wings. But these were rustling pages.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-12",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "And a ghost is a rustle and a blink. No ghost.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-13",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Your deduction worked, {имя}! The theory is correct.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-8-14",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Elementary, little fluff! The case is closed!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-8-15",
+   "rev": 2,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "Are you from the Bureau? Hello, {имя}!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-8-16",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "I work the night shift. You work the day!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-9-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "Let's say hello to the town together!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-9-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "A short light is a dot. A long light is a dash.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-9-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "Repeat after me. Pull the string!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "SK-light-code",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Light Signals",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-9-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "We did it! The town is waving back!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-9-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "So that's our \"ghost\"! It's not scary at all.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-9-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "mouse",
+   "text": "Fluffkin, will you teach us to blink too?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-9-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "Of course! Come by this evening. Just be quiet.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-10-01",
+   "rev": 1,
+   "kind": "fact",
+   "speaker": "narrator",
+   "text": "Fireflies glow with a cold light. It's almost not warm.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-10-02",
+   "rev": 2,
+   "kind": "fact",
+   "speaker": "narrator",
+   "text": "Many bats \"see\" with their ears. They listen to the echo of a squeak.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-10-03",
+   "rev": 1,
+   "kind": "fact",
+   "speaker": "narrator",
+   "text": "Owls fly almost silently. Their soft feathers help them.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-10-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "I've noted that in the Encyclopedia. Very, very quiet.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-11-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "The third case is solved, {имя}!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-11-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Here is your “Lighthouse Light” paw badge.",
+   "tts": "Here is your Lighthouse Light paw badge.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-11-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "And Bev's oar... Who is the Grey Shadow?",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C3-11-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Everything in its own time, little fluff. The note is recorded.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-who",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Who?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-pukhlik",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Fluffkin the owlet",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-fitilyok",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Flicker the firefly",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-stella",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Stella the magpie",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-where",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Where is the light blinking?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-top",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "At the top of the lighthouse",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-shed",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "The boat shed",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-reeds",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Reeds by the shore",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-what",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "What happened?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-training",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Signal training",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-broken",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "The lantern broke",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-AX-ghost",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "A ghost is wandering",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-CL-sounds",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Nighttime rustles",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-CL-room",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Lantern room",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-CL-tracks",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Owlet tracks",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-CL-fitilyok",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Flicker outside",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-COL-secret-note",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Secret Note: chamomile scent",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-7-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "That theory didn't work! But let's remember something.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-7-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "A firefly leaves pollen. But there are tracks on the stairs.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-7-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "A magpie has three toes pointing forward. But here, there are two.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-7-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "It's blinking at the very top. The shed is down below.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-7-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "A latch drawstring is up high, in the lantern room.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-7-09",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Bev checked: the lantern is working. They are blinking at it.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-7-10",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Ghosts don't flip through books. But someone did here.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-7-11",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "A grand effort! Let's write it down and think.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-NB-01",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "The owlet tracks point to Fluffkin.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-NB-02",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "It's not Flicker: there are tracks on the stairs.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-NB-03",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "It's not Stella: there are only two toes.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-NB-04",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "The light is coming from the top of the lighthouse.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-NB-05",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "The drawstring is up high, so it's not the shed.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-NB-06",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "The room is at the top, not the reeds.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-NB-07",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "The book and the drawstring look like practice.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-NB-08",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "The lantern is working. It's not a breakdown.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-NB-09",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "Ghosts don't flip through books.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-H-01",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "khvosts",
+   "text": "Start with the Shell Phone. What did it hear?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-H-02",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "khvosts",
+   "text": "Bev will open the lighthouse. Go to the door.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-H-03",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "khvosts",
+   "text": "The light is blinking at the top. Go up there.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-H-04",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "khvosts",
+   "text": "The stairs are dusty. Maybe there are tracks?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-H-05",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "khvosts",
+   "text": "Read your Notebook again. Where is the question?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-R-01",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "watsony",
+   "text": "Compare the sounds. Is the rustle like pages?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-R-02",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "watsony",
+   "text": "There is a drawstring up high. Pull it and see!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-R-03",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "watsony",
+   "text": "Count the finger marks on the tracks. How many forward?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-2-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "The rustle of pages! Someone is flipping through a book.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Click — the lantern shutter! Someone is blocking the light.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Listen again. Is the rustle steady or in bursts?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-B01",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Rustling pages",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-B02",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Rustling reeds",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-B03",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Flapping wings",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-B04",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Shutter click",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-B05",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Door creak",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-2-B06",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Woodpecker tap",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-5-B01",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Shutter drawstring",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-5-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Pull the drawstring, and the shutter will block the light.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-5-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "That means the lantern isn't blinking on its own. Someone is blinking it!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C3-5-B02",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Book with a bookmark",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-5-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "The “Light Signals” book. A bookmark is on lesson one.",
+   "tts": "The Light Signals book. A bookmark is on lesson one.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-5-B03",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Wax drops",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-5-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Wax drops. Someone was reading here by candlelight.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-6-B01",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Magpie track",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-6-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "A magpie has three toes pointing forward. But here, there are only two.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-6-B02",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Firefly track",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-6-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "A firefly leaves pollen, not tracks.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-6-B03",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Owl track",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-6-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Two forward, two back! That is how an owl walks.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-9-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pukhlik",
+   "text": "Almost! Look at the stripe again.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-L3-7-B01",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Hello",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-L3-7-B02",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Friends",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-9-B03",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Goodnight",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "GL-deduction-DEF",
+   "rev": 1,
+   "kind": "glossary",
+   "speaker": "narrator",
+   "text": "Deduction is when you find the truth, clue by clue.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "GL-deduction",
+   "rev": 1,
+   "kind": "glossary",
+   "speaker": "narrator",
+   "text": "Deduction",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "RW-c3-secret-note",
+   "rev": 1,
+   "kind": "reward",
+   "speaker": "narrator",
+   "text": "“Secret Notes” page",
+   "tts": "Secret Notes page",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-c3-badge",
+   "rev": 1,
+   "kind": "reward",
+   "speaker": "narrator",
+   "text": "“Lighthouse Sparkle” paw badge",
+   "tts": "Lighthouse Sparkle paw badge",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-c3-sticker-1",
+   "rev": 1,
+   "kind": "reward",
+   "speaker": "narrator",
+   "text": "“Lighthouse Sparkle” sticker, one star",
+   "tts": "Lighthouse Sparkle sticker, one star",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-c3-decor-lamp",
+   "rev": 1,
+   "kind": "reward",
+   "speaker": "narrator",
+   "text": "Firefly lantern for the Bureau",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-c3-activity",
+   "rev": 1,
+   "kind": "reward",
+   "speaker": "narrator",
+   "text": "“Smell and Guess” card",
+   "tts": "Smell and Guess card",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-COL-secret-note-L",
+   "rev": 1,
+   "kind": "glossary",
+   "speaker": "narrator",
+   "text": "Bev's oar smells like chamomile.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "ACT-C3-TITLE",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Smell and Guess",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C3-01",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Ask an adult to prepare three cups.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C3-02",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Put chamomile in one.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C3-03",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Put mint in the second.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C3-04",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Put cinnamon in the third.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C3-05",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Close your eyes and smell carefully.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C3-06",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Name the scent and check the card.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C3-S01",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Don't taste the herbs.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C3-S02",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "If a scent is unpleasant, move the cup away.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C3-S03",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "An adult must check for allergies.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C3-L-01",
+   "rev": 1,
+   "kind": "comfort",
+   "speaker": "watsony",
+   "text": "Look, it's just a quiet evening by the pond. Everyone is a friend.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C3-L-02",
+   "rev": 1,
+   "kind": "comfort",
+   "speaker": "watsony",
+   "text": "It's warm and bright here. Do you see the city lights?",
+   "voiced": true,
+   "delivery": "warm"
+  }
+ ],
+ "speakers": [],
+ "skills": [
+  {
+   "id": "sound-diff",
+   "title": "SK-sound-diff"
+  },
+  {
+   "id": "secret-notes",
+   "title": "SK-secret-notes"
+  },
+  {
+   "id": "light-code",
+   "title": "SK-light-code"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "C3-0",
+   "title": "Контора: вечерний гость",
+   "location": "office-evening",
+   "cast": [
+    "khvosts",
+    "watsony",
+    "mouse"
+   ],
+   "presentation": "cutscene",
+   "props": {
+    "mapPoint": "prop.map-honey-lighthouse"
+   },
+   "steps": [
+    {
+     "t": "cutscene",
+     "cutscene": "c3.intro.l1"
+    },
+    {
+     "t": "skill",
+     "skill": "map",
+     "first": [
+      {
+       "t": "dir",
+       "id": "C3-0-D03",
+       "text": "На карте открывается точка «Медовый пруд и маяк».",
+       "actions": [
+        {
+         "op": "enter",
+         "actor": "mapPoint",
+         "from": {
+          "x": 1280,
+          "y": 820
+         },
+         "to": {
+          "x": 1280,
+          "y": 820
+         },
+         "duration": 0.1,
+         "walk": false
+        },
+        {
+         "op": "sfx",
+         "asset": "sfx.page-turn",
+         "gain": 0.45
+        },
+        {
+         "op": "effect",
+         "effect": "glow",
+         "at": {
+          "x": 1280,
+          "y": 820
+         },
+         "duration": 1.2
+        }
+       ]
+      }
+     ],
+     "known": [
+      {
+       "t": "dir",
+       "id": "C3-0-D03",
+       "text": "На карте открывается точка «Медовый пруд и маяк».",
+       "actions": [
+        {
+         "op": "enter",
+         "actor": "mapPoint",
+         "from": {
+          "x": 1280,
+          "y": 820
+         },
+         "to": {
+          "x": 1280,
+          "y": 820
+         },
+         "duration": 0.1,
+         "walk": false
+        },
+        {
+         "op": "sfx",
+         "asset": "sfx.page-turn",
+         "gain": 0.45
+        },
+        {
+         "op": "effect",
+         "effect": "glow",
+         "at": {
+          "x": 1280,
+          "y": 820
+         },
+         "duration": 1.2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "goto",
+     "scene": "C3-1"
+    }
+   ]
+  },
+  {
+   "id": "C3-1",
+   "title": "Берег Медового пруда",
+   "location": "honey-pond",
+   "cast": [
+    "pudding",
+    "damka",
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "dialogue",
+   "steps": [
+    {
+     "t": "dir",
+     "id": "C3-1-D01",
+     "text": "Сумерки с тёплыми фонарями; наверху маяка мигает огонёк.",
+     "actions": [
+      {
+       "op": "effect",
+       "effect": "glow",
+       "at": {
+        "x": 1680,
+        "y": 520
+       },
+       "duration": 1.5
+      },
+      {
+       "op": "pose",
+       "actor": "pudding",
+       "expression": "worried",
+       "clip": "look-around"
+      },
+      {
+       "op": "pose",
+       "actor": "damka",
+       "expression": "worried",
+       "face": "left"
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "line": "C3-1-01"
+    },
+    {
+     "t": "line",
+     "line": "C3-1-02"
+    },
+    {
+     "t": "line",
+     "line": "C3-1-03"
+    },
+    {
+     "t": "line",
+     "line": "C3-1-04"
+    },
+    {
+     "t": "line",
+     "line": "C3-1-05"
+    },
+    {
+     "t": "skill",
+     "skill": "lamp",
+     "first": [
+      {
+       "t": "line",
+       "line": "C3-1-06"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C3-1-06"
+      }
+     ]
+    },
+    {
+     "t": "skill",
+     "skill": "notebook",
+     "first": [
+      {
+       "t": "line",
+       "line": "C3-1-07"
+      },
+      {
+       "t": "line",
+       "line": "C3-1-08"
+      },
+      {
+       "t": "line",
+       "line": "C3-1-09"
+      },
+      {
+       "t": "line",
+       "line": "C3-1-10"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C3-1-07"
+      },
+      {
+       "t": "line",
+       "line": "C3-1-08"
+      },
+      {
+       "t": "line",
+       "line": "C3-1-09"
+      },
+      {
+       "t": "line",
+       "line": "C3-1-10"
+      }
+     ]
+    },
+    {
+     "t": "goto",
+     "scene": "C3-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C3-HUB",
+   "title": "Медовый пруд: выбор",
+   "location": "honey-pond",
+   "cast": [
+    "khvosts",
+    "watsony",
+    "pudding",
+    "damka"
+   ],
+   "presentation": "hub",
+   "steps": [
+    {
+     "t": "if",
+     "when": {
+      "all": [
+       {
+        "clue": "c3-sounds"
+       },
+       {
+        "clue": "c3-room"
+       },
+       {
+        "clue": "c3-tracks"
+       },
+       {
+        "not": {
+         "visited": "C3-7"
+        }
+       }
+      ]
+     },
+     "then": [
+      {
+       "t": "goto",
+       "scene": "C3-7"
+      }
+     ],
+     "else": []
+    },
+    {
+     "t": "menu",
+     "id": "C3-M",
+     "prompt": null,
+     "pageSize": 3,
+     "options": [
+      {
+       "id": "sounds",
+       "label": "C3-1-B01",
+       "to": "C3-2",
+       "when": null,
+       "hideWhen": {
+        "clue": "c3-sounds"
+       },
+       "optional": false
+      },
+      {
+       "id": "door",
+       "label": "C3-1-B02",
+       "to": "C3-3",
+       "when": null,
+       "hideWhen": {
+        "visited": "C3-3"
+       },
+       "optional": false
+      },
+      {
+       "id": "fitilyok",
+       "label": "C3-1-B03",
+       "to": "C3-4",
+       "when": null,
+       "hideWhen": {
+        "any": [
+         {
+          "visited": "C3-4"
+         },
+         {
+          "visited": "C3-3"
+         }
+        ]
+       },
+       "optional": true
+      },
+      {
+       "id": "room",
+       "label": "C3-1-B04",
+       "to": "C3-5",
+       "when": {
+        "visited": "C3-3"
+       },
+       "hideWhen": {
+        "clue": "c3-room"
+       },
+       "optional": false
+      },
+      {
+       "id": "tracks",
+       "label": "C3-1-B05",
+       "to": "C3-6",
+       "when": {
+        "visited": "C3-3"
+       },
+       "hideWhen": {
+        "clue": "c3-tracks"
+       },
+       "optional": false
+      }
+     ],
+     "back": null
+    }
+   ]
+  },
+  {
+   "id": "C3-2",
+   "title": "Услышь разницу",
+   "location": "pond-bank",
+   "cast": [
+    "khvosts",
+    "watsony",
+    "mouse"
+   ],
+   "presentation": "minigame",
+   "steps": [
+    {
+     "t": "skill",
+     "skill": "sound-diff",
+     "first": [
+      {
+       "t": "line",
+       "line": "C3-2-01"
+      },
+      {
+       "t": "line",
+       "line": "C3-2-02"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C3-2-01"
+      },
+      {
+       "t": "line",
+       "line": "C3-2-02"
+      }
+     ]
+    },
+    {
+     "t": "minigame",
+     "minigame": "c3l1-sound"
+    },
+    {
+     "t": "line",
+     "line": "C3-2-06"
+    },
+    {
+     "t": "line",
+     "line": "C3-2-07"
+    },
+    {
+     "t": "line",
+     "line": "C3-2-08"
+    },
+    {
+     "t": "line",
+     "line": "C3-2-09"
+    },
+    {
+     "t": "clue",
+     "clue": "c3-sounds"
+    },
+    {
+     "t": "goto",
+     "scene": "C3-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C3-3",
+   "title": "Дверь маяка и Тайная заметка",
+   "location": "lighthouse-door",
+   "cast": [
+    "damka",
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "dialogue",
+   "props": {
+    "notebook": "prop.notebook-secret-notes",
+    "chamomile": "prop.chamomile-note"
+   },
+   "steps": [
+    {
+     "t": "cutscene",
+     "cutscene": "c3.note.l1"
+    },
+    {
+     "t": "skill",
+     "skill": "secret-notes",
+     "first": [
+      {
+       "t": "dir",
+       "id": "C3-3-D01",
+       "text": "В Блокноте открывается страница «Тайные заметки».",
+       "actions": [
+        {
+         "op": "enter",
+         "actor": "notebook",
+         "from": {
+          "x": 1280,
+          "y": 900
+         },
+         "to": {
+          "x": 1280,
+          "y": 900
+         },
+         "duration": 0.1,
+         "walk": false
+        },
+        {
+         "op": "enter",
+         "actor": "chamomile",
+         "from": {
+          "x": 1510,
+          "y": 880
+         },
+         "to": {
+          "x": 1510,
+          "y": 880
+         },
+         "duration": 0.1,
+         "walk": false
+        },
+        {
+         "op": "sfx",
+         "asset": "sfx.page-turn",
+         "gain": 0.5
+        },
+        {
+         "op": "effect",
+         "effect": "sparkles",
+         "at": {
+          "x": 1510,
+          "y": 880
+         },
+         "duration": 1.2
+        }
+       ]
+      }
+     ],
+     "known": [
+      {
+       "t": "dir",
+       "id": "C3-3-D01",
+       "text": "В Блокноте открывается страница «Тайные заметки».",
+       "actions": [
+        {
+         "op": "enter",
+         "actor": "notebook",
+         "from": {
+          "x": 1280,
+          "y": 900
+         },
+         "to": {
+          "x": 1280,
+          "y": 900
+         },
+         "duration": 0.1,
+         "walk": false
+        },
+        {
+         "op": "enter",
+         "actor": "chamomile",
+         "from": {
+          "x": 1510,
+          "y": 880
+         },
+         "to": {
+          "x": 1510,
+          "y": 880
+         },
+         "duration": 0.1,
+         "walk": false
+        },
+        {
+         "op": "sfx",
+         "asset": "sfx.page-turn",
+         "gain": 0.5
+        },
+        {
+         "op": "effect",
+         "effect": "sparkles",
+         "at": {
+          "x": 1510,
+          "y": 880
+         },
+         "duration": 1.2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c3-secret-note"
+    },
+    {
+     "t": "clue",
+     "clue": "c3-secret-note"
+    },
+    {
+     "t": "line",
+     "line": "C3-3-09"
+    },
+    {
+     "t": "goto",
+     "scene": "C3-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C3-4",
+   "title": "Про Фитилька",
+   "location": "pond-bank",
+   "cast": [
+    "pudding",
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "dialogue",
+   "steps": [
+    {
+     "t": "line",
+     "line": "C3-4-01"
+    },
+    {
+     "t": "line",
+     "line": "C3-4-02"
+    },
+    {
+     "t": "line",
+     "line": "C3-4-03"
+    },
+    {
+     "t": "line",
+     "line": "C3-4-04"
+    },
+    {
+     "t": "clue",
+     "clue": "c3-fitilyok"
+    },
+    {
+     "t": "goto",
+     "scene": "C3-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C3-5",
+   "title": "Фонарная комната: Лупа",
+   "location": "lighthouse-room",
+   "cast": [
+    "khvosts",
+    "watsony",
+    "damka"
+   ],
+   "presentation": "minigame",
+   "steps": [
+    {
+     "t": "skill",
+     "skill": "magnifier",
+     "first": [
+      {
+       "t": "line",
+       "line": "C3-5-01"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C3-5-01"
+      }
+     ]
+    },
+    {
+     "t": "minigame",
+     "minigame": "c3l1-magnifier"
+    },
+    {
+     "t": "line",
+     "line": "C3-5-06"
+    },
+    {
+     "t": "line",
+     "line": "C3-5-07"
+    },
+    {
+     "t": "line",
+     "line": "C3-5-08"
+    },
+    {
+     "t": "clue",
+     "clue": "c3-room"
+    },
+    {
+     "t": "goto",
+     "scene": "C3-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C3-6",
+   "title": "Лестница: Кто наследил?",
+   "location": "lighthouse-stairs",
+   "cast": [
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "minigame",
+   "steps": [
+    {
+     "t": "skill",
+     "skill": "tracks",
+     "first": [
+      {
+       "t": "line",
+       "line": "C3-6-01"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C3-6-01"
+      }
+     ]
+    },
+    {
+     "t": "minigame",
+     "minigame": "c3l1-tracks"
+    },
+    {
+     "t": "line",
+     "line": "C3-6-05"
+    },
+    {
+     "t": "line",
+     "line": "C3-6-06"
+    },
+    {
+     "t": "clue",
+     "clue": "c3-tracks"
+    },
+    {
+     "t": "goto",
+     "scene": "C3-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C3-7",
+   "title": "Версия: «Приглашу на разговор»",
+   "location": "lighthouse-room",
+   "cast": [
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "dialogue",
+   "steps": [
+    {
+     "t": "skill",
+     "skill": "version",
+     "first": [
+      {
+       "t": "line",
+       "line": "C3-7-01"
+      },
+      {
+       "t": "line",
+       "line": "C3-7-02"
+      },
+      {
+       "t": "line",
+       "line": "C3-7-03"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C3-7-01"
+      },
+      {
+       "t": "line",
+       "line": "C3-7-02"
+      },
+      {
+       "t": "line",
+       "line": "C3-7-03"
+      }
+     ]
+    },
+    {
+     "t": "goto",
+     "scene": "C3-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C3-8",
+   "title": "Доброе разрешение",
+   "location": "lighthouse-room",
+   "cast": [
+    "khvosts",
+    "watsony",
+    "pukhlik",
+    "damka"
+   ],
+   "presentation": "cutscene",
+   "steps": [
+    {
+     "t": "cutscene",
+     "cutscene": "c3.reveal.l1"
+    },
+    {
+     "t": "goto",
+     "scene": "C3-9"
+    }
+   ]
+  },
+  {
+   "id": "C3-9",
+   "title": "Азбука огоньков",
+   "location": "lighthouse-room",
+   "cast": [
+    "pukhlik",
+    "pudding",
+    "mouse"
+   ],
+   "presentation": "minigame",
+   "props": {
+    "signalStrip": "prop.light-signal-strip"
+   },
+   "steps": [
+    {
+     "t": "line",
+     "line": "C3-9-01"
+    },
+    {
+     "t": "line",
+     "line": "C3-9-02"
+    },
+    {
+     "t": "line",
+     "line": "C3-9-03"
+    },
+    {
+     "t": "skill",
+     "skill": "light-code",
+     "first": [
+      {
+       "t": "dir",
+       "id": "C3-9-D01",
+       "text": "Пухлик показывает игровой ритм точками и чёрточками.",
+       "actions": [
+        {
+         "op": "enter",
+         "actor": "signalStrip",
+         "from": {
+          "x": 1280,
+          "y": 520
+         },
+         "to": {
+          "x": 1280,
+          "y": 520
+         },
+         "duration": 0.1,
+         "walk": false
+        },
+        {
+         "op": "pose",
+         "actor": "pukhlik",
+         "clip": "present",
+         "expression": "happy"
+        },
+        {
+         "op": "effect",
+         "effect": "glow",
+         "at": {
+          "x": 1280,
+          "y": 520
+         },
+         "duration": 1.4
+        }
+       ]
+      }
+     ],
+     "known": [
+      {
+       "t": "dir",
+       "id": "C3-9-D01",
+       "text": "Пухлик показывает игровой ритм точками и чёрточками.",
+       "actions": [
+        {
+         "op": "enter",
+         "actor": "signalStrip",
+         "from": {
+          "x": 1280,
+          "y": 520
+         },
+         "to": {
+          "x": 1280,
+          "y": 520
+         },
+         "duration": 0.1,
+         "walk": false
+        },
+        {
+         "op": "pose",
+         "actor": "pukhlik",
+         "clip": "present",
+         "expression": "happy"
+        },
+        {
+         "op": "effect",
+         "effect": "glow",
+         "at": {
+          "x": 1280,
+          "y": 520
+         },
+         "duration": 1.4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "minigame",
+     "minigame": "c3l1-light"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c3-heart-finale-l1"
+    },
+    {
+     "t": "line",
+     "line": "C3-9-05"
+    },
+    {
+     "t": "line",
+     "line": "C3-9-06"
+    },
+    {
+     "t": "line",
+     "line": "C3-9-07"
+    },
+    {
+     "t": "line",
+     "line": "C3-9-08"
+    },
+    {
+     "t": "goto",
+     "scene": "C3-10"
+    }
+   ]
+  },
+  {
+   "id": "C3-10",
+   "title": "«А ты знал?»",
+   "location": "lighthouse-room",
+   "cast": [
+    "watsony"
+   ],
+   "presentation": "dialogue",
+   "props": {
+    "factCards": "prop.fact-cards-c3"
+   },
+   "steps": [
+    {
+     "t": "skill",
+     "skill": "encyclopedia",
+     "first": [
+      {
+       "t": "dir",
+       "id": "C3-10-D01",
+       "text": "Карточки фактов складываются в Энциклопедию.",
+       "actions": [
+        {
+         "op": "enter",
+         "actor": "factCards",
+         "from": {
+          "x": 1280,
+          "y": 900
+         },
+         "to": {
+          "x": 1280,
+          "y": 900
+         },
+         "duration": 0.1,
+         "walk": false
+        },
+        {
+         "op": "sfx",
+         "asset": "sfx.page-turn",
+         "gain": 0.45
+        },
+        {
+         "op": "effect",
+         "effect": "sparkles",
+         "at": {
+          "x": 1280,
+          "y": 900
+         },
+         "duration": 1.2
+        }
+       ]
+      }
+     ],
+     "known": [
+      {
+       "t": "dir",
+       "id": "C3-10-D01",
+       "text": "Карточки фактов складываются в Энциклопедию.",
+       "actions": [
+        {
+         "op": "enter",
+         "actor": "factCards",
+         "from": {
+          "x": 1280,
+          "y": 900
+         },
+         "to": {
+          "x": 1280,
+          "y": 900
+         },
+         "duration": 0.1,
+         "walk": false
+        },
+        {
+         "op": "sfx",
+         "asset": "sfx.page-turn",
+         "gain": 0.45
+        },
+        {
+         "op": "effect",
+         "effect": "sparkles",
+         "at": {
+          "x": 1280,
+          "y": 900
+         },
+         "duration": 1.2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "line": "C3-10-01"
+    },
+    {
+     "t": "line",
+     "line": "C3-10-02"
+    },
+    {
+     "t": "line",
+     "line": "C3-10-03"
+    },
+    {
+     "t": "line",
+     "line": "C3-10-04"
+    },
+    {
+     "t": "goto",
+     "scene": "C3-11"
+    }
+   ]
+  },
+  {
+   "id": "C3-11",
+   "title": "Награда",
+   "location": "office",
+   "cast": [
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "cutscene",
+   "steps": [
+    {
+     "t": "cutscene",
+     "cutscene": "c3.reward.l1"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c3-badge"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c3-buttons-l1"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c3-sticker-l1"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c3-decor-lamp"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c3-activity"
+    },
+    {
+     "t": "await",
+     "action": "office.place"
+    },
+    {
+     "t": "end"
+    }
+   ]
+  }
+ ],
+ "logic": {
+  "axes": [
+   {
+    "id": "who",
+    "title": "C3-AX-who",
+    "values": [
+     {
+      "id": "pukhlik",
+      "label": "C3-AX-pukhlik"
+     },
+     {
+      "id": "fitilyok",
+      "label": "C3-AX-fitilyok"
+     },
+     {
+      "id": "stella",
+      "label": "C3-AX-stella"
+     }
+    ]
+   },
+   {
+    "id": "where",
+    "title": "C3-AX-where",
+    "values": [
+     {
+      "id": "top",
+      "label": "C3-AX-top"
+     },
+     {
+      "id": "shed",
+      "label": "C3-AX-shed"
+     },
+     {
+      "id": "reeds",
+      "label": "C3-AX-reeds"
+     }
+    ]
+   },
+   {
+    "id": "what",
+    "title": "C3-AX-what",
+    "values": [
+     {
+      "id": "training",
+      "label": "C3-AX-training"
+     },
+     {
+      "id": "broken",
+      "label": "C3-AX-broken"
+     },
+     {
+      "id": "ghost",
+      "label": "C3-AX-ghost"
+     }
+    ]
+   }
+  ],
+  "intended": {
+   "who": "pukhlik",
+   "where": "top",
+   "what": "training"
+  },
+  "clues": [
+   {
+    "id": "c3-sounds",
+    "title": "C3-CL-sounds",
+    "required": true,
+    "predicate": {
+     "op": "ne",
+     "axis": "what",
+     "value": "ghost"
+    },
+    "requires": [],
+    "source": "C3-2",
+    "summary": "Запись слышит страницы и заслонку; призрак не объясняет книгу."
+   },
+   {
+    "id": "c3-room",
+    "title": "C3-CL-room",
+    "required": true,
+    "predicate": {
+     "op": "and",
+     "terms": [
+      {
+       "op": "eq",
+       "axis": "where",
+       "value": "top"
+      },
+      {
+       "op": "eq",
+       "axis": "what",
+       "value": "training"
+      },
+      {
+       "op": "ne",
+       "axis": "what",
+       "value": "broken"
+      }
+     ]
+    },
+    "requires": [
+     "c3-secret-note"
+    ],
+    "source": "C3-5",
+    "summary": "Шнурок, книга и исправный фонарь показывают верх маяка и тренировку сигналов."
+   },
+   {
+    "id": "c3-tracks",
+    "title": "C3-CL-tracks",
+    "required": true,
+    "predicate": {
+     "op": "eq",
+     "axis": "who",
+     "value": "pukhlik"
+    },
+    "requires": [
+     "c3-secret-note"
+    ],
+    "source": "C3-6",
+    "summary": "Два пальца вперёд и два назад — совиный след."
+   },
+   {
+    "id": "c3-fitilyok",
+    "title": "C3-CL-fitilyok",
+    "required": false,
+    "predicate": {
+     "op": "ne",
+     "axis": "who",
+     "value": "fitilyok"
+    },
+    "requires": [],
+    "source": "C3-4",
+    "summary": "Фитилёк всю ночь зажигал фонари на улице."
+   },
+   {
+    "id": "c3-secret-note",
+    "title": "C3-COL-secret-note",
+    "required": false,
+    "predicate": {
+     "op": "in",
+     "axis": "what",
+     "values": [
+      "training",
+      "broken",
+      "ghost"
+     ]
+    },
+    "requires": [],
+    "source": "C3-3",
+    "summary": "Первая Тайная заметка: запах ромашки у весла Дамки."
+   }
+  ],
+  "version": {
+   "button": "UI-hud.version",
+   "available": {
+    "visited": "C3-7"
+   },
+   "onSolved": "C3-8"
+  },
+  "wrongVersion": {
+   "intro": [
+    {
+     "line": "C3-7-04",
+     "when": null
+    }
+   ],
+   "byValue": [
+    {
+     "axis": "who",
+     "value": "fitilyok",
+     "clues": [
+      "c3-tracks"
+     ],
+     "lines": [
+      {
+       "line": "C3-7-05",
+       "when": null
+      }
+     ]
+    },
+    {
+     "axis": "who",
+     "value": "stella",
+     "clues": [
+      "c3-tracks"
+     ],
+     "lines": [
+      {
+       "line": "C3-7-06",
+       "when": null
+      }
+     ]
+    },
+    {
+     "axis": "where",
+     "value": "shed",
+     "clues": [
+      "c3-room"
+     ],
+     "lines": [
+      {
+       "line": "C3-7-07",
+       "when": null
+      }
+     ]
+    },
+    {
+     "axis": "where",
+     "value": "reeds",
+     "clues": [
+      "c3-room"
+     ],
+     "lines": [
+      {
+       "line": "C3-7-08",
+       "when": null
+      }
+     ]
+    },
+    {
+     "axis": "what",
+     "value": "broken",
+     "clues": [
+      "c3-room"
+     ],
+     "lines": [
+      {
+       "line": "C3-7-09",
+       "when": null
+      }
+     ]
+    },
+    {
+     "axis": "what",
+     "value": "ghost",
+     "clues": [
+      "c3-sounds"
+     ],
+     "lines": [
+      {
+       "line": "C3-7-10",
+       "when": null
+      }
+     ]
+    }
+   ],
+   "outro": [
+    {
+     "line": "C3-7-11",
+     "when": null
+    }
+   ]
+  },
+  "redHerrings": [
+   {
+    "id": "rh-c3-ghost",
+    "summary": "Жители назвали шорох и мигание призраком.",
+    "presentedBy": [
+     "C3-0-06",
+     "C3-1-09"
+    ],
+    "explainedBy": [
+     "C3-8-12",
+     "C3-9-06"
+    ]
+   },
+   {
+    "id": "rh-c3-fitilyok",
+    "summary": "Фитилёк светится, но зажигал фонари на улице.",
+    "presentedBy": [
+     "C3-1-03"
+    ],
+    "explainedBy": [
+     "C3-8-10"
+    ]
+   },
+   {
+    "id": "rh-c3-stella",
+    "summary": "Стелла шуршит крыльями, но ночью шуршали страницы.",
+    "presentedBy": [
+     "C3-1-04"
+    ],
+    "explainedBy": [
+     "C3-8-11"
+    ]
+   }
+  ]
+ },
+ "deduction": {
+  "schema": 1,
+  "id": "case03-l1",
+  "axes": [
+   {
+    "id": "who",
+    "values": [
+     "pukhlik",
+     "fitilyok",
+     "stella"
+    ]
+   },
+   {
+    "id": "where",
+    "values": [
+     "top",
+     "shed",
+     "reeds"
+    ]
+   },
+   {
+    "id": "what",
+    "values": [
+     "training",
+     "broken",
+     "ghost"
+    ]
+   }
+  ],
+  "compatibility": null,
+  "intended": {
+   "who": "pukhlik",
+   "where": "top",
+   "what": "training"
+  },
+  "clues": [
+   {
+    "id": "c3-sounds",
+    "predicate": {
+     "op": "ne",
+     "axis": "what",
+     "value": "ghost"
+    },
+    "requires": [],
+    "requiresAnswer": false,
+    "explanationKey": "C3-CL-sounds"
+   },
+   {
+    "id": "c3-room",
+    "predicate": {
+     "op": "and",
+     "terms": [
+      {
+       "op": "eq",
+       "axis": "where",
+       "value": "top"
+      },
+      {
+       "op": "eq",
+       "axis": "what",
+       "value": "training"
+      },
+      {
+       "op": "ne",
+       "axis": "what",
+       "value": "broken"
+      }
+     ]
+    },
+    "requires": [],
+    "requiresAnswer": false,
+    "explanationKey": "C3-CL-room"
+   },
+   {
+    "id": "c3-tracks",
+    "predicate": {
+     "op": "eq",
+     "axis": "who",
+     "value": "pukhlik"
+    },
+    "requires": [],
+    "requiresAnswer": false,
+    "explanationKey": "C3-CL-tracks"
+   }
+  ],
+  "redHerrings": [
+   {
+    "id": "rh-c3-ghost",
+    "explanationKey": "C3-8-12"
+   },
+   {
+    "id": "rh-c3-fitilyok",
+    "explanationKey": "C3-8-10"
+   },
+   {
+    "id": "rh-c3-stella",
+    "explanationKey": "C3-8-11"
+   }
+  ],
+  "maxCandidates": 27
+ },
+ "notebookHelp": {
+  "mode": "suggest",
+  "marks": [
+   {
+    "axis": "who",
+    "value": "pukhlik",
+    "mark": "confirmed",
+    "clues": [
+     "c3-tracks"
+    ],
+    "line": "C3-NB-01"
+   },
+   {
+    "axis": "who",
+    "value": "fitilyok",
+    "mark": "excluded",
+    "clues": [
+     "c3-tracks"
+    ],
+    "line": "C3-NB-02"
+   },
+   {
+    "axis": "who",
+    "value": "stella",
+    "mark": "excluded",
+    "clues": [
+     "c3-tracks"
+    ],
+    "line": "C3-NB-03"
+   },
+   {
+    "axis": "where",
+    "value": "top",
+    "mark": "confirmed",
+    "clues": [
+     "c3-room"
+    ],
+    "line": "C3-NB-04"
+   },
+   {
+    "axis": "where",
+    "value": "shed",
+    "mark": "excluded",
+    "clues": [
+     "c3-room"
+    ],
+    "line": "C3-NB-05"
+   },
+   {
+    "axis": "where",
+    "value": "reeds",
+    "mark": "excluded",
+    "clues": [
+     "c3-room"
+    ],
+    "line": "C3-NB-06"
+   },
+   {
+    "axis": "what",
+    "value": "training",
+    "mark": "confirmed",
+    "clues": [
+     "c3-room"
+    ],
+    "line": "C3-NB-07"
+   },
+   {
+    "axis": "what",
+    "value": "broken",
+    "mark": "excluded",
+    "clues": [
+     "c3-room"
+    ],
+    "line": "C3-NB-08"
+   },
+   {
+    "axis": "what",
+    "value": "ghost",
+    "mark": "excluded",
+    "clues": [
+     "c3-sounds"
+    ],
+    "line": "C3-NB-09"
+   }
+  ],
+  "pointers": [],
+  "nothing": "UI-notebook.nothing"
+ },
+ "hints": {
+  "klubok": {
+   "speaker": "khvosts",
+   "precision": "exact",
+   "allowance": 3,
+   "rules": [
+    {
+     "id": "C3-H-01",
+     "when": {
+      "not": {
+       "clue": "c3-sounds"
+      }
+     },
+     "cites": []
+    },
+    {
+     "id": "C3-H-02",
+     "when": {
+      "not": {
+       "visited": "C3-3"
+      }
+     },
+     "cites": []
+    },
+    {
+     "id": "C3-H-03",
+     "when": {
+      "not": {
+       "clue": "c3-room"
+      }
+     },
+     "cites": []
+    },
+    {
+     "id": "C3-H-04",
+     "when": {
+      "not": {
+       "clue": "c3-tracks"
+      }
+     },
+     "cites": []
+    }
+   ],
+   "review": "C3-H-05",
+   "exhausted": "UI-hint.klubokEmptyShell"
+  },
+  "shell": {
+   "speaker": "watsony",
+   "precision": "exact",
+   "allowance": null,
+   "rules": [
+    {
+     "id": "C3-R-01",
+     "when": {
+      "not": {
+       "clue": "c3-sounds"
+      }
+     },
+     "cites": []
+    },
+    {
+     "id": "C3-R-02",
+     "when": {
+      "not": {
+       "clue": "c3-room"
+      }
+     },
+     "cites": []
+    },
+    {
+     "id": "C3-R-03",
+     "when": {
+      "not": {
+       "clue": "c3-tracks"
+      }
+     },
+     "cites": []
+    }
+   ],
+   "review": "C3-H-05",
+   "exhausted": null
+  }
+ },
+ "minigames": [
+  {
+   "id": "c3l1-sound",
+   "skill": "sound-diff",
+   "config": {
+    "kind": "sound-match",
+    "intro": [],
+    "rounds": [
+     {
+      "id": "rustle",
+      "target": "night-rustle",
+      "options": [
+       {
+        "id": "pages",
+        "label": "C3-2-B01",
+        "correct": true,
+        "reply": [
+         "C3-2-03"
+        ],
+        "sample": "pages"
+       },
+       {
+        "id": "reeds",
+        "label": "C3-2-B02",
+        "correct": false,
+        "reply": [],
+        "sample": "wind-reeds"
+       },
+       {
+        "id": "wings",
+        "label": "C3-2-B03",
+        "correct": false,
+        "reply": [],
+        "sample": "magpie-wings"
+       }
+      ],
+      "wrong": [
+       "C3-2-04"
+      ]
+     },
+     {
+      "id": "click",
+      "target": "night-click",
+      "options": [
+       {
+        "id": "shutter",
+        "label": "C3-2-B04",
+        "correct": true,
+        "reply": [
+         "C3-2-05"
+        ],
+        "sample": "lamp-shutter"
+       },
+       {
+        "id": "door",
+        "label": "C3-2-B05",
+        "correct": false,
+        "reply": [],
+        "sample": "door-creak"
+       },
+       {
+        "id": "woodpecker",
+        "label": "C3-2-B06",
+        "correct": false,
+        "reply": [],
+        "sample": "woodpecker"
+       }
+      ],
+      "wrong": [
+       "C3-2-04"
+      ]
+     }
+    ],
+    "after": []
+   }
+  },
+  {
+   "id": "c3l1-magnifier",
+   "skill": "magnifier",
+   "config": {
+    "kind": "magnifier",
+    "targets": [
+     {
+      "id": "cord",
+      "label": "C3-5-B01",
+      "required": true,
+      "reply": [
+       "C3-5-02",
+       "C3-5-03"
+      ]
+     },
+     {
+      "id": "book",
+      "label": "C3-5-B02",
+      "required": true,
+      "reply": [
+       "C3-5-04"
+      ]
+     },
+     {
+      "id": "wax",
+      "label": "C3-5-B03",
+      "required": true,
+      "reply": [
+       "C3-5-05"
+      ]
+     }
+    ],
+    "afterFirst": [],
+    "afterFirstSkill": null,
+    "assistAfterMisses": 3
+   }
+  },
+  {
+   "id": "c3l1-tracks",
+   "skill": "tracks",
+   "config": {
+    "kind": "tracks",
+    "steps": [
+     {
+      "id": "owl",
+      "prompt": null,
+      "pageSize": 3,
+      "options": [
+       {
+        "id": "magpie",
+        "label": "C3-6-B01",
+        "correct": false,
+        "reply": [
+         "C3-6-02"
+        ]
+       },
+       {
+        "id": "firefly",
+        "label": "C3-6-B02",
+        "correct": false,
+        "reply": [
+         "C3-6-03"
+        ]
+       },
+       {
+        "id": "owl",
+        "label": "C3-6-B03",
+        "correct": true,
+        "reply": [
+         "C3-6-04"
+        ]
+       }
+      ]
+     }
+    ],
+    "question": null
+   }
+  },
+  {
+   "id": "c3l1-light",
+   "skill": "light-code",
+   "config": {
+    "kind": "light-signals",
+    "intro": [],
+    "signals": [
+     {
+      "id": "hello",
+      "label": "C3-L3-7-B01",
+      "pattern": [
+       "dot",
+       "dot",
+       "dash"
+      ],
+      "correct": []
+     },
+     {
+      "id": "friends",
+      "label": "C3-L3-7-B02",
+      "pattern": [
+       "dash",
+       "dot",
+       "dash"
+      ],
+      "correct": []
+     },
+     {
+      "id": "night",
+      "label": "C3-9-B03",
+      "pattern": [
+       "dash",
+       "dash",
+       "dot",
+       "dot"
+      ],
+      "correct": []
+     }
+    ],
+    "wrong": [
+     "C3-9-04"
+    ],
+    "own": null
+   }
+  }
+ ],
+ "facts": [
+  {
+   "id": "fact-c3-fireflies",
+   "line": "C3-10-01"
+  },
+  {
+   "id": "fact-c3-bats",
+   "line": "C3-10-02"
+  },
+  {
+   "id": "fact-c3-owls",
+   "line": "C3-10-03"
+  }
+ ],
+ "glossary": [
+  {
+   "id": "deduction",
+   "word": "deduction",
+   "definition": "GL-deduction-DEF",
+   "label": "GL-deduction",
+   "forms": [
+    "deduction",
+    "deductions"
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "id": "rw-c3-secret-note",
+   "kind": "decor",
+   "label": "RW-c3-secret-note",
+   "amount": 1,
+   "claimKey": "case03:secret-notes"
+  },
+  {
+   "id": "rw-c3-badge",
+   "kind": "badge",
+   "label": "RW-c3-badge",
+   "amount": 1,
+   "claimKey": "case03:badge"
+  },
+  {
+   "id": "rw-c3-buttons-l1",
+   "kind": "buttons",
+   "label": "RW-buttons-10",
+   "amount": 10,
+   "claimKey": "case03:l1:buttons"
+  },
+  {
+   "id": "rw-c3-sticker-l1",
+   "kind": "sticker",
+   "label": "RW-c3-sticker-1",
+   "amount": 1,
+   "claimKey": "case03:l1:sticker"
+  },
+  {
+   "id": "rw-c3-decor-lamp",
+   "kind": "decor",
+   "label": "RW-c3-decor-lamp",
+   "amount": 1,
+   "claimKey": "case03:decor:lamp"
+  },
+  {
+   "id": "rw-c3-activity",
+   "kind": "activity",
+   "label": "RW-c3-activity",
+   "amount": 1,
+   "claimKey": "case03:activity:smells"
+  },
+  {
+   "id": "rw-c3-heart-finale-l1",
+   "kind": "hearts",
+   "label": "RW-heart",
+   "amount": 1,
+   "claimKey": "case03:l1:heart:finale"
+  }
+ ],
+ "collections": [
+  {
+   "id": "c3-chamomile-note",
+   "collection": "secret-notes",
+   "label": "C3-COL-secret-note",
+   "line": "C3-COL-secret-note-L"
+  }
+ ],
+ "activities": [
+  {
+   "id": "act-c3-smells",
+   "title": "ACT-C3-TITLE",
+   "steps": [
+    {
+     "line": "ACT-C3-01",
+     "adultOnly": true
+    },
+    {
+     "line": "ACT-C3-02",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C3-03",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C3-04",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C3-05",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C3-06",
+     "adultOnly": false
+    }
+   ],
+   "safety": [
+    "ACT-C3-S01",
+    "ACT-C3-S02",
+    "ACT-C3-S03"
+   ],
+   "allergens": [
+    "camomile",
+    "mint",
+    "cinnamon"
+   ]
+  }
+ ],
+ "comfort": [
+  {
+   "scene": "C3-1",
+   "line": "C3-L-01"
+  },
+  {
+   "scene": "C3-5",
+   "line": "C3-L-02"
+  },
+  {
+   "scene": "C3-L2-4",
+   "line": "C3-L-02"
+  },
+  {
+   "scene": "C3-L3-5",
+   "line": "C3-L-02"
+  }
+ ],
+ "cutscenes": [
+  {
+   "id": "c3.intro.l1",
+   "scene": "C3-0",
+   "summary": "Вечером в Конторе мышата рассказывают о мигании на маяке; команда берёт фонари и идёт к Медовому пруду.",
+   "document": {
+    "format": "aegis-cutscene/1",
+    "id": "c3.intro.l1",
+    "revision": "1",
+    "advance": "input",
+    "cast": {
+     "khvosts": {
+      "rig": "khvosts"
+     },
+     "watsony": {
+      "rig": "watsony"
+     },
+     "mouse": {
+      "rig": "mouse"
+     },
+     "player": {
+      "role": "avatar"
+     },
+     "lantern": {
+      "rig": "prop.firefly-lantern"
+     }
+    },
+    "steps": [
+     {
+      "op": "background",
+      "asset": "bg.office-evening",
+      "transition": {
+       "type": "cut"
+      }
+     },
+     {
+      "op": "music",
+      "asset": "music.title-office",
+      "fade": 1.2,
+      "comfort": {
+       "asset": "music.title-office-warm"
+      }
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "cut": true
+     },
+     {
+      "op": "enter",
+      "actor": "lantern",
+      "from": {
+       "x": 2050,
+       "y": 760
+      },
+      "to": {
+       "x": 2050,
+       "y": 760
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "lantern",
+      "clip": "present"
+     },
+     {
+      "op": "enter",
+      "actor": "watsony",
+      "from": "left",
+      "to": {
+       "x": 560,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "player",
+      "from": "left",
+      "to": {
+       "x": 860,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "khvosts",
+      "from": "right",
+      "to": {
+       "x": 1700,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "join"
+     },
+     {
+      "op": "marker",
+      "id": "intro.office"
+     },
+     {
+      "op": "effect",
+      "effect": "glow",
+      "at": {
+       "x": 2050,
+       "y": 760
+      },
+      "duration": 1.2,
+      "wait": false
+     },
+     {
+      "op": "line",
+      "actor": "watsony",
+      "line": "C3-0-01"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-0-02"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-0-03"
+     },
+     {
+      "op": "marker",
+      "id": "intro.mice"
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.footsteps",
+      "gain": 0.45
+     },
+     {
+      "op": "enter",
+      "actor": "mouse",
+      "from": "left",
+      "to": {
+       "x": 360,
+       "y": 1450
+      },
+      "duration": 0.8,
+      "wait": false
+     },
+     {
+      "op": "pose",
+      "actor": "mouse",
+      "expression": "worried"
+     },
+     {
+      "op": "line",
+      "actor": "mouse",
+      "line": "C3-0-04"
+     },
+     {
+      "op": "line",
+      "actor": "mouse",
+      "line": "C3-0-05"
+     },
+     {
+      "op": "line",
+      "actor": "mouse",
+      "line": "C3-0-06"
+     },
+     {
+      "op": "marker",
+      "id": "intro.answer"
+     },
+     {
+      "op": "effect",
+      "effect": "bubbles",
+      "at": {
+       "x": 1550,
+       "y": 760
+      },
+      "duration": 1.4,
+      "wait": false
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-0-07"
+     },
+     {
+      "op": "pose",
+      "actor": "khvosts",
+      "expression": "happy"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-0-08"
+     },
+     {
+      "op": "pose",
+      "actor": "watsony",
+      "expression": "happy"
+     },
+     {
+      "op": "line",
+      "actor": "watsony",
+      "line": "C3-0-09"
+     },
+     {
+      "op": "marker",
+      "id": "intro.to.C3-1"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c3.note.l1",
+   "scene": "C3-3",
+   "summary": "У двери маяка Дамка находит починенное весло с ромашкой; Ватсони называет первую Тайную заметку.",
+   "document": {
+    "format": "aegis-cutscene/1",
+    "id": "c3.note.l1",
+    "revision": "1",
+    "advance": "input",
+    "cast": {
+     "damka": {
+      "rig": "damka"
+     },
+     "khvosts": {
+      "rig": "khvosts"
+     },
+     "watsony": {
+      "rig": "watsony"
+     },
+     "player": {
+      "role": "avatar"
+     },
+     "paddle": {
+      "rig": "prop.paddle-repaired"
+     },
+     "chamomile": {
+      "rig": "prop.chamomile-note"
+     }
+    },
+    "steps": [
+     {
+      "op": "background",
+      "asset": "bg.lighthouse-door",
+      "transition": {
+       "type": "cut"
+      }
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "cut": true
+     },
+     {
+      "op": "enter",
+      "actor": "paddle",
+      "from": {
+       "x": 1500,
+       "y": 1350
+      },
+      "to": {
+       "x": 1500,
+       "y": 1350
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "paddle",
+      "clip": "present"
+     },
+     {
+      "op": "enter",
+      "actor": "chamomile",
+      "from": {
+       "x": 1540,
+       "y": 1180
+      },
+      "to": {
+       "x": 1540,
+       "y": 1180
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "chamomile",
+      "clip": "present"
+     },
+     {
+      "op": "enter",
+      "actor": "damka",
+      "from": "right",
+      "to": {
+       "x": 1780,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "khvosts",
+      "from": "left",
+      "to": {
+       "x": 760,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "watsony",
+      "from": "left",
+      "to": {
+       "x": 520,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "player",
+      "from": "left",
+      "to": {
+       "x": 1040,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "join"
+     },
+     {
+      "op": "marker",
+      "id": "note.door"
+     },
+     {
+      "op": "line",
+      "actor": "damka",
+      "line": "C3-3-01"
+     },
+     {
+      "op": "pose",
+      "actor": "damka",
+      "expression": "surprised"
+     },
+     {
+      "op": "camera",
+      "preset": "close-right",
+      "duration": 1,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "line",
+      "actor": "damka",
+      "line": "C3-3-02"
+     },
+     {
+      "op": "line",
+      "actor": "damka",
+      "line": "C3-3-03"
+     },
+     {
+      "op": "marker",
+      "id": "note.shadow"
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "duration": 1,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "pose",
+      "actor": "khvosts",
+      "face": "right"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-3-04"
+     },
+     {
+      "op": "pose",
+      "actor": "watsony",
+      "expression": "surprised"
+     },
+     {
+      "op": "line",
+      "actor": "watsony",
+      "line": "C3-3-05"
+     },
+     {
+      "op": "line",
+      "actor": "watsony",
+      "line": "C3-3-06"
+     },
+     {
+      "op": "marker",
+      "id": "note.smell"
+     },
+     {
+      "op": "camera",
+      "preset": "close-center",
+      "duration": 1,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "effect",
+      "effect": "sparkles",
+      "at": {
+       "x": 1540,
+       "y": 1180
+      },
+      "duration": 1.2,
+      "wait": false
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-3-07"
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.page-turn",
+      "gain": 0.5
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-3-08"
+     },
+     {
+      "op": "marker",
+      "id": "note.end"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c3.reveal.l1",
+   "scene": "C3-8",
+   "summary": "Пухлик выходит в фонарной комнате, признаётся в тренировке огоньков, а Хвостс разбирает ложные следы.",
+   "document": {
+    "format": "aegis-cutscene/1",
+    "id": "c3.reveal.l1",
+    "revision": "1",
+    "advance": "input",
+    "cast": {
+     "khvosts": {
+      "rig": "khvosts"
+     },
+     "watsony": {
+      "rig": "watsony"
+     },
+     "pukhlik": {
+      "rig": "pukhlik"
+     },
+     "damka": {
+      "rig": "damka"
+     },
+     "player": {
+      "role": "avatar"
+     },
+     "book": {
+      "rig": "prop.light-code-book"
+     }
+    },
+    "steps": [
+     {
+      "op": "background",
+      "asset": "bg.lighthouse-room",
+      "transition": {
+       "type": "cut"
+      }
+     },
+     {
+      "op": "music",
+      "asset": "music.heartfelt",
+      "fade": 1.2,
+      "comfort": {
+       "asset": "music.heartfelt-warm"
+      }
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "cut": true
+     },
+     {
+      "op": "enter",
+      "actor": "book",
+      "from": {
+       "x": 1430,
+       "y": 1250
+      },
+      "to": {
+       "x": 1430,
+       "y": 1250
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "book",
+      "clip": "present"
+     },
+     {
+      "op": "enter",
+      "actor": "khvosts",
+      "from": "left",
+      "to": {
+       "x": 730,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "watsony",
+      "from": "left",
+      "to": {
+       "x": 500,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "player",
+      "from": "left",
+      "to": {
+       "x": 980,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "damka",
+      "from": "right",
+      "to": {
+       "x": 1850,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "join"
+     },
+     {
+      "op": "marker",
+      "id": "reveal.knock"
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.page-turn",
+      "gain": 0.35
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-8-01"
+     },
+     {
+      "op": "enter",
+      "actor": "pukhlik",
+      "from": {
+       "x": 1500,
+       "y": 1040
+      },
+      "to": {
+       "x": 1500,
+       "y": 1040
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "pukhlik",
+      "clip": "shrug-shy",
+      "wait": true
+     },
+     {
+      "op": "pose",
+      "actor": "pukhlik",
+      "expression": "worried"
+     },
+     {
+      "op": "line",
+      "actor": "pukhlik",
+      "line": "C3-8-02"
+     },
+     {
+      "op": "line",
+      "actor": "pukhlik",
+      "line": "C3-8-03"
+     },
+     {
+      "op": "line",
+      "actor": "pukhlik",
+      "line": "C3-8-04"
+     },
+     {
+      "op": "line",
+      "actor": "pukhlik",
+      "line": "C3-8-05"
+     },
+     {
+      "op": "marker",
+      "id": "reveal.kindness"
+     },
+     {
+      "op": "pose",
+      "actor": "khvosts",
+      "expression": "happy"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-8-06"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-8-07"
+     },
+     {
+      "op": "pose",
+      "actor": "pukhlik",
+      "expression": "happy"
+     },
+     {
+      "op": "line",
+      "actor": "pukhlik",
+      "line": "C3-8-08"
+     },
+     {
+      "op": "marker",
+      "id": "reveal.herrings"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-8-09"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-8-10"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-8-11"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-8-12"
+     },
+     {
+      "op": "marker",
+      "id": "reveal.solved"
+     },
+     {
+      "op": "effect",
+      "effect": "confetti",
+      "at": {
+       "x": 1280,
+       "y": 740
+      },
+      "duration": 1.8,
+      "wait": false
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-8-13"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-8-14"
+     },
+     {
+      "op": "line",
+      "actor": "pukhlik",
+      "line": "C3-8-15"
+     },
+     {
+      "op": "line",
+      "actor": "pukhlik",
+      "line": "C3-8-16"
+     },
+     {
+      "op": "emote",
+      "actor": "player",
+      "emote": "joy"
+     },
+     {
+      "op": "marker",
+      "id": "reveal.end"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c3.reward.l1",
+   "scene": "C3-11",
+   "summary": "В Конторе Хвостс вручает значок «Огонёк маяка», а Ватсони напоминает о тайне Серой Тени.",
+   "document": {
+    "format": "aegis-cutscene/1",
+    "id": "c3.reward.l1",
+    "revision": "1",
+    "advance": "input",
+    "cast": {
+     "khvosts": {
+      "rig": "khvosts"
+     },
+     "watsony": {
+      "rig": "watsony"
+     },
+     "player": {
+      "role": "avatar"
+     },
+     "badge": {
+      "rig": "prop.badge-beacon"
+     },
+     "sticker": {
+      "rig": "prop.sticker-beacon-1"
+     },
+     "lamp": {
+      "rig": "prop.firefly-lamp"
+     }
+    },
+    "steps": [
+     {
+      "op": "background",
+      "asset": "bg.office",
+      "transition": {
+       "type": "cut"
+      }
+     },
+     {
+      "op": "music",
+      "asset": "music.celebration-baking",
+      "fade": 1.2,
+      "comfort": {
+       "asset": "music.celebration-baking-warm"
+      }
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "cut": true
+     },
+     {
+      "op": "enter",
+      "actor": "watsony",
+      "from": "left",
+      "to": {
+       "x": 560,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "player",
+      "from": "left",
+      "to": {
+       "x": 900,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "khvosts",
+      "from": "right",
+      "to": {
+       "x": 1800,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "join"
+     },
+     {
+      "op": "marker",
+      "id": "reward.case"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-11-01"
+     },
+     {
+      "op": "camera",
+      "preset": "close-center",
+      "duration": 1,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "enter",
+      "actor": "badge",
+      "from": {
+       "x": 1080,
+       "y": 860
+      },
+      "to": {
+       "x": 1080,
+       "y": 860
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "badge",
+      "clip": "present"
+     },
+     {
+      "op": "enter",
+      "actor": "sticker",
+      "from": {
+       "x": 1480,
+       "y": 860
+      },
+      "to": {
+       "x": 1480,
+       "y": 860
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "sticker",
+      "clip": "present"
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.reward",
+      "gain": 0.8
+     },
+     {
+      "op": "effect",
+      "effect": "sparkles",
+      "at": {
+       "x": 1280,
+       "y": 860
+      },
+      "duration": 1.5,
+      "wait": false
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-11-02"
+     },
+     {
+      "op": "exit",
+      "actor": "badge",
+      "to": {
+       "x": 1080,
+       "y": 860
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "exit",
+      "actor": "sticker",
+      "to": {
+       "x": 1480,
+       "y": 860
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "enter",
+      "actor": "lamp",
+      "from": {
+       "x": 1180,
+       "y": 1450
+      },
+      "to": {
+       "x": 1180,
+       "y": 1450
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "lamp",
+      "clip": "present"
+     },
+     {
+      "op": "marker",
+      "id": "reward.shadow"
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "duration": 1,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "pose",
+      "actor": "watsony",
+      "expression": "worried"
+     },
+     {
+      "op": "line",
+      "actor": "watsony",
+      "line": "C3-11-03"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C3-11-04"
+     },
+     {
+      "op": "emote",
+      "actor": "player",
+      "emote": "joy"
+     },
+     {
+      "op": "marker",
+      "id": "reward.end"
+     }
+    ]
+   }
+  }
+ ],
+ "plannedCutscenes": [],
+ "notebookPages": [
+  {
+   "id": "secret-notes",
+   "kind": "secret-notes",
+   "title": "UI-notebook.secretNotes",
+   "unlock": "rw-c3-secret-note",
+   "cipher": null
+  }
+ ],
+ "cozy": null,
+ "reserved": [],
+ "revision": "3b73c92a920d65a3a999ca45f1009521fea1152c6a654043514abcec350ec931"
+}

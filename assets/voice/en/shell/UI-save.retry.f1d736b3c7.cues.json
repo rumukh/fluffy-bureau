@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "UI-save.retry.f1d736b3c7.mp3",
+  "duration": 1.149
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.26,
+   "value": "B"
+  },
+  {
+   "start": 0.26,
+   "end": 0.33,
+   "value": "D"
+  },
+  {
+   "start": 0.33,
+   "end": 0.47,
+   "value": "B"
+  },
+  {
+   "start": 0.47,
+   "end": 1.03,
+   "value": "C"
+  },
+  {
+   "start": 1.03,
+   "end": 1.1,
+   "value": "X"
+  }
+ ]
+}

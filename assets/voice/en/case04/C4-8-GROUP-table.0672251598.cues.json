@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "C4-8-GROUP-table.0672251598.mp3",
+  "duration": 0.679
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.1,
+   "value": "B"
+  },
+  {
+   "start": 0.1,
+   "end": 0.28,
+   "value": "C"
+  },
+  {
+   "start": 0.28,
+   "end": 0.39,
+   "value": "A"
+  },
+  {
+   "start": 0.39,
+   "end": 0.59,
+   "value": "B"
+  },
+  {
+   "start": 0.59,
+   "end": 0.64,
+   "value": "X"
+  }
+ ]
+}

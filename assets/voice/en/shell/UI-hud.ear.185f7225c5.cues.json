@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "UI-hud.ear.185f7225c5.mp3",
+  "duration": 0.601
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.24,
+   "value": "B"
+  },
+  {
+   "start": 0.24,
+   "end": 0.52,
+   "value": "C"
+  },
+  {
+   "start": 0.52,
+   "end": 0.57,
+   "value": "X"
+  }
+ ]
+}

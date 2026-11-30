@@ -120,6 +120,7 @@ async function fixturePacks() {
  */
 export async function writeContent(out, { allowFixture, production = false }) {
   let packs;
+  let fixture = false;
   if (existsSync(CONTENT_PACKS_DIR)) {
     // Released packs (PACK_IDS) only, unless `production` adds the stage in production
     // (PRODUCTION_PACK_IDS; T30: unreleased cases never reach the published site). Preview packs never.
@@ -135,6 +136,7 @@ export async function writeContent(out, { allowFixture, production = false }) {
   if (!packs?.length) {
     if (!allowFixture) throw new Error('No content packs in packages/content/packs');
     packs = await fixturePacks();
+    fixture = true;
   }
   const entries = [];
   for (const pack of packs.sort((a, b) => a.id.localeCompare(b.id))) {
@@ -150,6 +152,32 @@ export async function writeContent(out, { allowFixture, production = false }) {
     join(out, 'content', 'index.json'),
     JSON.stringify({ format: 'fluffy-content-index/1', packs: entries }, null, 1) + '\n',
   );
+  // Translations (packages/content/locales/<locale>/packs, built from the same sources) ship the same
+  // pack IDs in content/<locale>/, also in the shell, so a profile opens offline in any language.
+  const localesDir = join(repoRoot, 'packages', 'content', 'locales');
+  const shipped = new Set(entries.map((e) => e.id));
+  if (!fixture && existsSync(localesDir))
+    for (const locale of readdirSync(localesDir)) {
+      const dir = join(localesDir, locale, 'packs');
+      if (!existsSync(dir)) continue;
+      const translated = readdirSync(dir)
+        .filter((name) => shipped.has(name.replace(/\.json$/, '')))
+        .map((name) => JSON.parse(readFileSync(join(dir, name), 'utf8')))
+        .filter((pack) => pack.format === 'fluffy-content-pack')
+        .sort((a, b) => a.id.localeCompare(b.id));
+      const missing = [...shipped].filter((id) => !translated.some((p) => p.id === id));
+      if (missing.length) throw new Error(`${locale} content lacks packs: ${missing.join(', ')}`);
+      const localeEntries = translated.map((pack) => {
+        const path = `content/${locale}/${pack.id}.json`;
+        mkdirSync(dirname(join(out, path)), { recursive: true });
+        writeFileSync(join(out, path), JSON.stringify(pack));
+        return { id: pack.id, revision: pack.revision, url: path, offlinePack: 'shell' };
+      });
+      writeFileSync(
+        join(out, 'content', locale, 'index.json'),
+        JSON.stringify({ format: 'fluffy-content-index/1', packs: localeEntries }, null, 1) + '\n',
+      );
+    }
   return entries;
 }
 
@@ -242,37 +270,58 @@ export function writeAssets(out) {
     // Mouth cues: A ships Rhubarb JSON; E's stage reads `aegis-cues/1`, converted here and bundled
     // per offline pack (one request per pack instead of one per line; the game serves each track
     // to the stage from memory).
-    const bundles = new Map();
-    for (const [id, entry] of Object.entries(manifest.voice ?? {})) {
-      let bundle = null;
-      if (entry.cues) {
-        const cueAsset = index.assets[entry.cues];
-        if (!cueAsset) throw new Error(`cues ${id} refers to unknown asset ${entry.cues}`);
-        const rhubarb = JSON.parse(readFileSync(cueAsset.source, 'utf8'));
-        const track = importRhubarb(rhubarb, {
-          line: id,
-          revision: String(entry.revision ?? 1),
-          duration: (entry.durationMs ?? 0) / 1000 || undefined,
-        });
-        const pack = cueAsset.pack ?? 'shell';
-        bundle =
-          pack === 'shell'
-            ? 'assets/voice/cues.bundle.json'
-            : `packs/${pack}/assets/voice/cues.bundle.json`;
-        if (!bundles.has(bundle)) bundles.set(bundle, {});
-        bundles.get(bundle)[id] = track;
+    const voiceIndex = (entries, bundles) => {
+      const voice = {};
+      for (const [id, entry] of Object.entries(entries ?? {})) {
+        let bundle = null;
+        if (entry.cues) {
+          const cueAsset = index.assets[entry.cues];
+          if (!cueAsset) throw new Error(`cues ${id} refers to unknown asset ${entry.cues}`);
+          const rhubarb = JSON.parse(readFileSync(cueAsset.source, 'utf8'));
+          const track = importRhubarb(rhubarb, {
+            line: id,
+            revision: String(entry.revision ?? 1),
+            duration: (entry.durationMs ?? 0) / 1000 || undefined,
+          });
+          const pack = cueAsset.pack ?? 'shell';
+          bundle =
+            pack === 'shell'
+              ? 'assets/voice/cues.bundle.json'
+              : `packs/${pack}/assets/voice/cues.bundle.json`;
+          if (!bundles.has(bundle)) bundles.set(bundle, {});
+          bundles.get(bundle)[id] = track;
+        }
+        voice[id] = {
+          url: url(entry.asset, `voice ${id}`),
+          cues: bundle,
+          durationMs: entry.durationMs ?? 0,
+        };
       }
-      index.voice[id] = {
-        url: url(entry.asset, `voice ${id}`),
-        cues: bundle,
-        durationMs: entry.durationMs ?? 0,
+      return voice;
+    };
+    const writeBundles = (bundles) => {
+      for (const [path, tracks] of bundles) {
+        mkdirSync(dirname(join(out, path)), { recursive: true });
+        writeFileSync(join(out, path), JSON.stringify({ format: 'fluffy-cue-bundle/1', tracks }));
+      }
+      return [...bundles.keys()].sort();
+    };
+    const bundles = new Map();
+    index.voice = voiceIndex(manifest.voice, bundles);
+    index.cueBundles = writeBundles(bundles);
+    // Translations: their own narration (in their own offline packs, e.g. `en-case01`) and the
+    // art they replace because it carries lettering (by asset ID; atlas images also by file name).
+    index.locales = {};
+    for (const [locale, own] of Object.entries(manifest.locales ?? {})) {
+      const localeBundles = new Map();
+      const voice = voiceIndex(own.voice, localeBundles);
+      index.locales[locale] = {
+        voice,
+        cueBundles: writeBundles(localeBundles),
+        assets: {},
+        files: {},
       };
     }
-    for (const [path, tracks] of bundles) {
-      mkdirSync(dirname(join(out, path)), { recursive: true });
-      writeFileSync(join(out, path), JSON.stringify({ format: 'fluffy-cue-bundle/1', tracks }));
-    }
-    index.cueBundles = [...bundles.keys()].sort();
     // Converted: the Rhubarb sources are not part of the site.
     for (const [id, entry] of Object.entries(index.assets))
       if (entry.kind === 'cues') delete index.assets[id];
@@ -323,6 +372,24 @@ export function writeAssets(out) {
         }),
       );
       index.assets[`fx.${name}.atlas`] = { url: atlasPath, kind: 'atlas' };
+    }
+    // Art a translation replaces (lettering): by asset ID, and atlas images by file name, so
+    // puppets and cutscene props pick up the translated picture too.
+    for (const [locale, own] of Object.entries(manifest.locales ?? {})) {
+      for (const [baseId, localId] of Object.entries(own.assets ?? {})) {
+        const base = index.assets[baseId];
+        const local = index.assets[localId];
+        if (!base || !local)
+          throw new Error(`${locale} replaces ${baseId} with ${localId}: unknown asset`);
+        index.locales[locale].assets[baseId] = {
+          url: local.url,
+          kind: local.kind,
+          width: local.width,
+          height: local.height,
+        };
+        for (const [file, fileUrl] of Object.entries(index.files))
+          if (fileUrl === base.url) index.locales[locale].files[file] = local.url;
+      }
     }
     for (const kind of ['music', 'sfx'])
       for (const [name, id] of Object.entries(manifest[kind] ?? {}))

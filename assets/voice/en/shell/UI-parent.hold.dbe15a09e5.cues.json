@@ -1,0 +1,63 @@
+{
+ "metadata": {
+  "soundFile": "UI-parent.hold.dbe15a09e5.mp3",
+  "duration": 1.332
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.13,
+   "value": "A"
+  },
+  {
+   "start": 0.13,
+   "end": 0.2,
+   "value": "B"
+  },
+  {
+   "start": 0.2,
+   "end": 0.27,
+   "value": "C"
+  },
+  {
+   "start": 0.27,
+   "end": 0.48,
+   "value": "B"
+  },
+  {
+   "start": 0.48,
+   "end": 0.62,
+   "value": "C"
+  },
+  {
+   "start": 0.62,
+   "end": 0.69,
+   "value": "B"
+  },
+  {
+   "start": 0.69,
+   "end": 0.97,
+   "value": "E"
+  },
+  {
+   "start": 0.97,
+   "end": 1.04,
+   "value": "F"
+  },
+  {
+   "start": 1.04,
+   "end": 1.25,
+   "value": "B"
+  },
+  {
+   "start": 1.25,
+   "end": 1.3,
+   "value": "X"
+  }
+ ]
+}

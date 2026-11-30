@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "UI-encyclopedia.true.fed3e20da7.mp3",
+  "duration": 0.784
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.28,
+   "value": "B"
+  },
+  {
+   "start": 0.28,
+   "end": 0.7,
+   "value": "F"
+  },
+  {
+   "start": 0.7,
+   "end": 0.75,
+   "value": "X"
+  }
+ ]
+}

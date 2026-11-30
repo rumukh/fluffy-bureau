@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "C1-AX-who.03d932aad3.mp3",
+  "duration": 0.758
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.2,
+   "value": "B"
+  },
+  {
+   "start": 0.2,
+   "end": 0.62,
+   "value": "F"
+  },
+  {
+   "start": 0.62,
+   "end": 0.71,
+   "value": "X"
+  }
+ ]
+}

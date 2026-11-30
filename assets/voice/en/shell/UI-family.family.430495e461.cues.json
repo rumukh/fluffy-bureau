@@ -1,0 +1,63 @@
+{
+ "metadata": {
+  "soundFile": "UI-family.family.430495e461.mp3",
+  "duration": 1.019
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "A"
+  },
+  {
+   "start": 0.03,
+   "end": 0.09,
+   "value": "H"
+  },
+  {
+   "start": 0.09,
+   "end": 0.14,
+   "value": "C"
+  },
+  {
+   "start": 0.14,
+   "end": 0.28,
+   "value": "B"
+  },
+  {
+   "start": 0.28,
+   "end": 0.35,
+   "value": "F"
+  },
+  {
+   "start": 0.35,
+   "end": 0.42,
+   "value": "B"
+  },
+  {
+   "start": 0.42,
+   "end": 0.49,
+   "value": "G"
+  },
+  {
+   "start": 0.49,
+   "end": 0.63,
+   "value": "C"
+  },
+  {
+   "start": 0.63,
+   "end": 0.71,
+   "value": "A"
+  },
+  {
+   "start": 0.71,
+   "end": 0.91,
+   "value": "B"
+  },
+  {
+   "start": 0.91,
+   "end": 0.97,
+   "value": "X"
+  }
+ ]
+}

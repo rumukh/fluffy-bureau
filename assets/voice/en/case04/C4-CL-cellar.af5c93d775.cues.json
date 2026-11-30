@@ -1,0 +1,68 @@
+{
+ "metadata": {
+  "soundFile": "C4-CL-cellar.af5c93d775.mp3",
+  "duration": 1.489
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.13,
+   "value": "B"
+  },
+  {
+   "start": 0.13,
+   "end": 0.2,
+   "value": "D"
+  },
+  {
+   "start": 0.2,
+   "end": 0.34,
+   "value": "B"
+  },
+  {
+   "start": 0.34,
+   "end": 0.41,
+   "value": "F"
+  },
+  {
+   "start": 0.41,
+   "end": 0.48,
+   "value": "B"
+  },
+  {
+   "start": 0.48,
+   "end": 0.61,
+   "value": "A"
+  },
+  {
+   "start": 0.61,
+   "end": 0.82,
+   "value": "F"
+  },
+  {
+   "start": 0.82,
+   "end": 0.96,
+   "value": "B"
+  },
+  {
+   "start": 0.96,
+   "end": 1.17,
+   "value": "E"
+  },
+  {
+   "start": 1.17,
+   "end": 1.38,
+   "value": "F"
+  },
+  {
+   "start": 1.38,
+   "end": 1.45,
+   "value": "X"
+  }
+ ]
+}

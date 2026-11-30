@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "C2-L2-4-01.202d34de9c.mp3",
+  "duration": 1.045
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.09,
+   "value": "A"
+  },
+  {
+   "start": 0.09,
+   "end": 0.22,
+   "value": "C"
+  },
+  {
+   "start": 0.22,
+   "end": 0.29,
+   "value": "B"
+  },
+  {
+   "start": 0.29,
+   "end": 0.43,
+   "value": "C"
+  },
+  {
+   "start": 0.43,
+   "end": 0.71,
+   "value": "E"
+  },
+  {
+   "start": 0.71,
+   "end": 0.92,
+   "value": "B"
+  },
+  {
+   "start": 0.92,
+   "end": 1.0,
+   "value": "X"
+  }
+ ]
+}

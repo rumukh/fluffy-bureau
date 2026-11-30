@@ -1,0 +1,43 @@
+{
+ "metadata": {
+  "soundFile": "UI-cozy.owned.5432405ade.mp3",
+  "duration": 1.123
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.2,
+   "value": "E"
+  },
+  {
+   "start": 0.2,
+   "end": 0.48,
+   "value": "B"
+  },
+  {
+   "start": 0.48,
+   "end": 0.55,
+   "value": "C"
+  },
+  {
+   "start": 0.55,
+   "end": 0.83,
+   "value": "E"
+  },
+  {
+   "start": 0.83,
+   "end": 0.97,
+   "value": "B"
+  },
+  {
+   "start": 0.97,
+   "end": 1.08,
+   "value": "X"
+  }
+ ]
+}

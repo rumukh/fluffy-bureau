@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "L3-3-08.d2ad649151.mp3",
+  "duration": 1.254
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.19,
+   "value": "C"
+  },
+  {
+   "start": 0.19,
+   "end": 0.54,
+   "value": "B"
+  },
+  {
+   "start": 0.54,
+   "end": 0.64,
+   "value": "A"
+  },
+  {
+   "start": 0.64,
+   "end": 0.95,
+   "value": "B"
+  },
+  {
+   "start": 0.95,
+   "end": 1.09,
+   "value": "E"
+  },
+  {
+   "start": 1.09,
+   "end": 1.16,
+   "value": "F"
+  },
+  {
+   "start": 1.16,
+   "end": 1.22,
+   "value": "X"
+  }
+ ]
+}

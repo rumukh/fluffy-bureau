@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -51,6 +52,13 @@ def gen_provenance(master: Path, notes: str = "") -> dict:
     else:
         raise FileNotFoundError(f"no generation provenance for {master}")
     job = g.get("job", {})
+    if g.get("operation") == "local-edit":
+        # A translated variant: the original master with its lettering redrawn by a local image model.
+        base = gen_provenance(MASTERS / g["base"])
+        return {"tool": f"{base['tool']}; lettering redrawn locally with {g['tool']}",
+                "source": f"master {master.name} sha256:{sha256(master)[:16]}; edited from {base['source']}",
+                "createdAt": g["createdAt"], "licence": f"{base['licence']} Lettering edit: {g['licence']}",
+                "notes": (g.get("notes") or "") + (" " + notes if notes else "")}
     if g.get("operation") == "own-work":
         return {"tool": g["tool"], "source": f"master {master.name} sha256:{sha256(master)[:16]}" +
                 (f"; font {g['font']}" if g.get("font") else ""),
@@ -58,11 +66,9 @@ def gen_provenance(master: Path, notes: str = "") -> dict:
                 "notes": (g.get("notes") or "") + (" " + notes if notes else "")}
     refs = [Path(r["path"]).name if isinstance(r, dict) else Path(r).name for r in g.get("reference_images") or []]
     created = datetime.fromtimestamp(cand.stat().st_mtime, timezone.utc).isoformat(timespec="seconds")
-    prompt = job.get("prompt_file", "")
-    try:
-        prompt = str(Path(prompt).resolve().relative_to(REPO)).replace("\\", "/")
-    except ValueError:
-        prompt = Path(prompt).name
+    # The prompt path as it is in the repository, whichever checkout generated the image.
+    prompt = Path(job.get("prompt_file", "")).as_posix()
+    prompt = prompt[prompt.find("tools/assets/"):] if "tools/assets/" in prompt else Path(prompt).name
     return {"tool": f"Azure OpenAI gpt-image-2.5-sunburst ({g.get('operation')}, quality {g.get('quality')})",
             "source": f"master {master.name} sha256:{sha256(master)[:16]}; prompt {prompt} sha256:{g.get('prompt_sha256', '')[:16]}"
                       + (f"; references {', '.join(refs)}" if refs else ""),
@@ -167,11 +173,18 @@ def build_staging() -> list:
                 master = m0 if m0.exists() else m0.with_name(m0.stem + "-c1.png")
             prov = gen_provenance(master, f"Built by tools/assets/art/staging.py from {', '.join(masters)}.") if master else own
             for f in files:
+                pack, fprov = "shell", prov
+                variant = LOCALE_VARIANT.search(f.name)
+                if variant:
+                    locale = f.name.rsplit(".", 3 if f.name.endswith(".atlas.webp") else 2)[1]
+                    local = src["sources"].get(f"{rid}.{locale}", [])
+                    pack = f"{locale}-shell"
+                    fprov = gen_provenance(MASTERS / local[0], f"Translated ({locale}) by tools/assets/art/staging.py from {', '.join(local)}.")
                 if f.suffix == ".webp":
                     w, h = Image.open(f).size
-                    out.append(entry(f"{rid}:{f.name}" if group != "fx" else f"fx:{f.name}", f, "shell", kind, prov, w, h))
+                    out.append(entry(f"{rid}:{f.name}" if group != "fx" else f"fx:{f.name}", f, pack, kind, fprov, w, h))
                 else:
-                    out.append(entry(f"{rid}:{f.name}" if group != "fx" else f"fx:{f.name}", f, "shell", kind, prov))
+                    out.append(entry(f"{rid}:{f.name}" if group != "fx" else f"fx:{f.name}", f, pack, kind, fprov))
     return out
 
 
@@ -250,7 +263,55 @@ def build_voice() -> list:
         prov.setdefault("licence", LIC_SPEECH)
         for f, kind in ((ASSETS / "voice" / r["file"], "voice"), (ASSETS / "voice" / r["cues"], "cues")):
             out.append(entry(f"{kind}.{lid}", f, r["pack"], kind, prov, dur=r["durationMs"]))
+    return out + build_voice_locales()
+
+
+# Translations (tools/assets/voice/synth_en.py): narration in assets/voice/<locale>/ with its own index,
+# shipped in the language's own offline packs (`en-shell`, `en-prologue`, `en-case01`, …) so a device
+# downloads only the narration of its language.
+LOCALES = ("en",)
+# Art with lettering that a translation replaces: base asset ID -> translated asset ID.
+LOCALE_ART = {
+    "en": {
+        "reward.cipher-poster": "reward.cipher-poster.en",
+        "prop.c2-cipher-poster:prop.c2-cipher-poster.atlas.webp": "prop.c2-cipher-poster:prop.c2-cipher-poster.en.atlas.webp",
+        "prop.title-card:prop.title-card.atlas.webp": "prop.title-card:prop.title-card.en.atlas.webp",
+    },
+}
+LOCALE_VARIANT = re.compile(r"\.(?:" + "|".join(LOCALES) + r")\.(?:atlas\.)?(?:webp|png)$")
+
+
+def locale_index(locale: str) -> dict:
+    idx = ASSETS / "voice" / locale / "index.json"
+    return json.loads(idx.read_text(encoding="utf-8"))["lines"] if idx.exists() else {}
+
+
+def build_voice_locales() -> list:
+    out = []
+    for locale in LOCALES:
+        seen = set()
+        for lid, r in locale_index(locale).items():
+            if r.get("sameAudioAs") or r["file"] in seen:
+                continue
+            seen.add(r["file"])
+            prov = {**r["provenance"], "source": f"line {lid} rev {r['revision']} ttsHash {str(r.get('ttsHash'))[:16]}"}
+            for f, kind in ((ASSETS / "voice" / locale / r["file"], "voice"), (ASSETS / "voice" / locale / r["cues"], "cues")):
+                out.append(entry(f"{kind}.{locale}.{lid}", f, f"{locale}-{r['pack']}", kind, prov, dur=r["durationMs"]))
     return out
+
+
+def locale_sections(ids: set) -> dict:
+    sections = {}
+    for locale in LOCALES:
+        voice = {}
+        for lid, r in locale_index(locale).items():
+            src = r.get("sameAudioAs") or lid
+            voice[lid] = {"asset": f"voice.{locale}.{src}", "cues": f"cues.{locale}.{src}", "durationMs": r["durationMs"],
+                          "revision": r["revision"], "ttsHash": r.get("ttsHash")}
+        art = {base: local for base, local in LOCALE_ART.get(locale, {}).items() if base in ids and local in ids}
+        if voice or art:
+            sections[locale] = {"voice": voice, "assets": art}
+    return sections
 
 
 def check(manifest: dict) -> int:
@@ -277,10 +338,20 @@ def check(manifest: dict) -> int:
             for field, ref in refs.items():
                 if isinstance(ref, str) and field not in ("ttsHash",) and ref not in seen_ids:
                     print("DANGLING", section, key, field, ref); errors += 1
+    for locale, own in manifest.get("locales", {}).items():
+        for key, refs in own.get("voice", {}).items():
+            for field in ("asset", "cues"):
+                if refs[field] not in seen_ids:
+                    print("DANGLING", f"locales.{locale}.voice", key, field, refs[field]); errors += 1
+        for base, local in own.get("assets", {}).items():
+            for ref in (base, local):
+                if ref not in seen_ids:
+                    print("DANGLING", f"locales.{locale}.assets", base, ref); errors += 1
     listed = {a["path"] for a in manifest["assets"]}
+    indexes = {"manifest.json", "voice/index.json", "music/index.json", *(f"voice/{loc}/index.json" for loc in LOCALES)}
     for f in ASSETS.rglob("*"):
         rel = str(f.relative_to(ASSETS)).replace("\\", "/")
-        if f.is_file() and rel not in listed and rel not in ("manifest.json", "voice/index.json", "music/index.json"):
+        if f.is_file() and rel not in listed and rel not in indexes:
             print("UNLISTED", rel); errors += 1
     total = sum(f.stat().st_size for f in ASSETS.rglob("*") if f.is_file())
     print(f"{len(manifest['assets'])} assets, {total / 1e6:.1f} MB, {errors} errors")
@@ -332,6 +403,12 @@ def main() -> None:
         assets += build_vector_kits()
     fresh = {x["id"] for x in assets[len(keep):]}
     assets = [x for x in assets[:len(keep)] if x["id"] not in fresh] + assets[len(keep):]
+    # A rebuilt file that did not change keeps the time it was created.
+    before = {x["id"]: x for x in old["assets"]}
+    for x in assets:
+        prev = before.get(x["id"])
+        if prev and prev.get("sha256") == x.get("sha256") and prev.get("provenance", {}).get("createdAt"):
+            x["provenance"] = {**x["provenance"], "createdAt": prev["provenance"]["createdAt"]}
     assets.sort(key=lambda x: x["id"])
     ids = {x["id"] for x in assets}
     characters = {c: {"base": f"char.{c}.base.webp", "rig": f"char.{c}.{c}.rig.json", "atlas": f"char.{c}.{c}.atlas.json", "atlasImage": f"char.{c}.{c}.atlas.webp"}
@@ -352,6 +429,8 @@ def main() -> None:
     sfx = {x["id"].split(".", 1)[1]: x["id"] for x in assets if x["kind"] == "sfx"}
     staging = {"rigs": {}, "clips": {}, "fx": {}}
     for x in assets:
+        if LOCALE_VARIANT.search(x["path"]):
+            continue  # a translation's art (locales.<locale>.assets), not part of the base rigs
         if x["path"].startswith("staging/clips/"):
             staging["clips"][x["id"].split(".", 1)[1]] = x["id"]
         elif x["path"].startswith(("staging/props/", "staging/acc/")):
@@ -362,7 +441,7 @@ def main() -> None:
             staging["fx"]["atlas" if x["id"].endswith(".json") else "atlasImage"] = x["id"]
     manifest = {"format": "fluffy-asset-manifest", "schema": 1, "assets": assets, "backgrounds": bgs,
                 "characters": characters, "avatar": avatar, "hats": hats, "voice": voice, "music": music, "sfx": sfx,
-                "staging": staging}
+                "staging": staging, "locales": locale_sections(ids)}
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     sys.exit(1 if check(manifest) else 0)
 

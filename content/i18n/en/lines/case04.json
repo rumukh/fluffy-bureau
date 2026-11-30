@@ -1,0 +1,1285 @@
+{
+ "C4-0-01": {
+  "rev": 1,
+  "text": "Disaster! All the jam is gone from the cellar!"
+ },
+ "C4-0-02": {
+  "rev": 1,
+  "text": "Twelve jars. I made them for the anniversary!"
+ },
+ "C4-0-03": {
+  "rev": 1,
+  "text": "Jam? Hmm… That sounds familiar…"
+ },
+ "C4-0-04": {
+  "rev": 1,
+  "text": "No, just a thought. Let's go to the Mayor's cellar!"
+ },
+ "C4-1-01": {
+  "rev": 1,
+  "text": "The jars were right here. Now they're gone!"
+ },
+ "C4-1-02": {
+  "rev": 1,
+  "text": "It must be mice! Mice love sweets!"
+ },
+ "C4-1-03": {
+  "rev": 1,
+  "text": "Oh, Mr Mayor, your paws are sticky."
+ },
+ "C4-1-04": {
+  "rev": 1,
+  "text": "That's… I had honey for breakfast. Honestly!"
+ },
+ "C4-1-05": {
+  "rev": 1,
+  "text": "Let's not rush. We'll check everyone."
+ },
+ "C4-1-06": {
+  "rev": 1,
+  "text": "Even me. A detective must be honest."
+ },
+ "C4-1-07": {
+  "rev": 1,
+  "text": "Write me down too, {имя}. Just to be sure."
+ },
+ "C4-1-08": {
+  "rev": 1,
+  "text": "The jam could be eaten, broken, or hidden away."
+ },
+ "C4-1-09": {
+  "rev": 1,
+  "text": "A suspect is someone we check. But guilt is not proven."
+ },
+ "C4-1-10": {
+  "rev": 1,
+  "text": "So, we have three suspects. And one of them is me!"
+ },
+ "C4-1-N01": {
+  "rev": 1,
+  "text": "Here are three magic yarn balls."
+ },
+ "C4-1-N02": {
+  "rev": 1,
+  "text": "Pull a thread to find the way."
+ },
+ "C4-1-B01": {
+  "rev": 1,
+  "text": "Examine the shelves"
+ },
+ "C4-1-B02": {
+  "rev": 1,
+  "text": "Ask the Mayor"
+ },
+ "C4-2-B04": {
+  "rev": 1,
+  "text": "Compare the tracks"
+ },
+ "C4-1-B03": {
+  "rev": 1,
+  "text": "Call for help"
+ },
+ "C4-2-01": {
+  "rev": 1,
+  "text": "Take the Magnifying Glass. Find three strange things."
+ },
+ "C4-2-05": {
+  "rev": 1,
+  "text": "Nothing to find behind the barrel. The jars were moved."
+ },
+ "C4-2-06": {
+  "rev": 1,
+  "text": "A new clue! I've noted it... I think."
+ },
+ "C4-3-01": {
+  "rev": 1,
+  "text": "Mr Mayor, when were you last here?"
+ },
+ "C4-3-02": {
+  "rev": 1,
+  "text": "Three weeks ago. The stairs are steep. I don't like them."
+ },
+ "C4-3-03": {
+  "rev": 1,
+  "text": "I asked the mice to count the jars then."
+ },
+ "C4-3-04": {
+  "rev": 1,
+  "text": "Noted: the mice were here on business."
+ },
+ "C4-4-01": {
+  "rev": 1,
+  "text": "There are two tracks. One is old, the other is fresh."
+ },
+ "C4-4-02": {
+  "rev": 1,
+  "text": "The old one is covered in dust. Compare both to the cards."
+ },
+ "C4-4-N01": {
+  "rev": 1,
+  "text": "Compare the track to the cards. Whose paw is it?"
+ },
+ "C4-4-07": {
+  "rev": 1,
+  "text": "There is only one badger in Fluffington. That's... me."
+ },
+ "C4-4-08": {
+  "rev": 1,
+  "text": "But I don't remember! How strange..."
+ },
+ "C4-4-09": {
+  "rev": 1,
+  "text": "The mice are not suspects. Their tracks are old."
+ },
+ "C4-4-10": {
+  "rev": 1,
+  "text": "A clue! I've noted it... and I'm surprised!"
+ },
+ "SK-dream-keeper": {
+  "rev": 1,
+  "text": "Dream Keeper"
+ },
+ "C4-5-01": {
+  "rev": 1,
+  "text": "I saw something last night. But it's a secret!"
+ },
+ "C4-5-02": {
+  "rev": 1,
+  "text": "I can't say it directly. But I can show you a dream."
+ },
+ "C4-5-03": {
+  "rev": 1,
+  "text": "Look into the lamp. Guess what the dream is about."
+ },
+ "C4-5-04": {
+  "rev": 1,
+  "text": "If you don't guess it, I'll show you another."
+ },
+ "C4-6-01": {
+  "rev": 1,
+  "text": "The clues are gathered. Even if the theory is about me."
+ },
+ "C4-6-02": {
+  "rev": 1,
+  "text": "Be honest: who, where, and what happened?"
+ },
+ "C4-7-01": {
+  "rev": 1,
+  "text": "Twelve jars... With little bows..."
+ },
+ "C4-7-02": {
+  "rev": 1,
+  "text": "There's a note here. In my own handwriting!"
+ },
+ "C4-7-03": {
+  "rev": 1,
+  "text": "It was me. I moved the jam. And I forgot."
+ },
+ "C4-7-04": {
+  "rev": 1,
+  "text": "I wanted to save it for the holiday. I hid the note here too."
+ },
+ "C4-7-05": {
+  "rev": 1,
+  "text": "Mr Mayor, please forgive me. It was my mistake."
+ },
+ "C4-7-06": {
+  "rev": 1,
+  "text": "Little mice, I am sorry. You were suspects because of me."
+ },
+ "C4-7-07": {
+  "rev": 1,
+  "text": "And forgive me too, {имя}. Even adults make mistakes."
+ },
+ "C4-7-08": {
+  "rev": 1,
+  "text": "Sherlock, the main thing is the jam is safe!"
+ },
+ "C4-7-09": {
+  "rev": 1,
+  "text": "We aren't cross. You admitted it yourself."
+ },
+ "C4-7-10": {
+  "rev": 1,
+  "text": "Let's look at our false clues."
+ },
+ "C4-7-11": {
+  "rev": 1,
+  "text": "The mouse tracks were old. The mice were just counting jars."
+ },
+ "C4-7-12": {
+  "rev": 1,
+  "text": "The Mayor's sticky paws were from breakfast honey."
+ },
+ "C4-7-13": {
+  "rev": 1,
+  "text": "And even a detective can become a suspect."
+ },
+ "C4-7-14": {
+  "rev": 1,
+  "text": "Checking even me is fair and brave."
+ },
+ "C4-7-15": {
+  "rev": 1,
+  "text": "Your theory was right! Elementary... oh, little fluff."
+ },
+ "C4-7-16": {
+  "rev": 1,
+  "text": "Sorry I didn't say it straight. It was a secret!"
+ },
+ "C4-7-17": {
+  "rev": 1,
+  "text": "Dreams helped. You are a good Dream Keeper, Fluffkin."
+ },
+ "SK-equal-share": {
+  "rev": 1,
+  "text": "Share It Fairly"
+ },
+ "C4-8-05": {
+  "rev": 1,
+  "text": "To honesty! And to writing everything down."
+ },
+ "C4-8-06": {
+  "rev": 1,
+  "text": "Noted: Tails apologised. Now I won't forget!"
+ },
+ "C4-8-07": {
+  "rev": 1,
+  "text": "Thank you, {имя}! The tastiest case of the year."
+ },
+ "C4-9-01": {
+  "rev": 1,
+  "text": "Sugar helps berries stay fresh. It's hard for germs to live in sweet jam."
+ },
+ "C4-9-02": {
+  "rev": 1,
+  "text": "Badgers air out their bedding. They pull it from the burrow to the outside."
+ },
+ "C4-9-03": {
+  "rev": 1,
+  "text": "One badger burrow lasted over two hundred years."
+ },
+ "C4-9-04": {
+  "rev": 1,
+  "text": "Two hundred years in one burrow! That is very resourceful."
+ },
+ "C4-10-01": {
+  "rev": 1,
+  "text": "Case four is solved, {имя}!"
+ },
+ "C4-10-02": {
+  "rev": 1,
+  "text": "Here is your \"Honest Jam\" paw badge."
+ },
+ "C4-10-03": {
+  "rev": 1,
+  "text": "And a new rank—Junior Detective!"
+ },
+ "C4-10-04": {
+  "rev": 1,
+  "text": "And we'll put the jar somewhere visible. So we don't forget!"
+ },
+ "C4-TITLE": {
+  "rev": 1,
+  "text": "Jam from the Deep Cellar"
+ },
+ "C4-AX-who": {
+  "rev": 1,
+  "text": "Who?"
+ },
+ "C4-AX-where": {
+  "rev": 1,
+  "text": "Where is the jam now?"
+ },
+ "C4-AX-office-pantry": {
+  "rev": 1,
+  "text": "The Bureau pantry"
+ },
+ "C4-AX-mouse-hole": {
+  "rev": 1,
+  "text": "The Rustles' mouse hole"
+ },
+ "C4-AX-cellar-barrel": {
+  "rev": 1,
+  "text": "Behind the barrel in the cellar"
+ },
+ "C4-AX-what": {
+  "rev": 1,
+  "text": "What happened?"
+ },
+ "C4-AX-secret-stock": {
+  "rev": 1,
+  "text": "Taken to a secret stash"
+ },
+ "C4-AX-eaten": {
+  "rev": 1,
+  "text": "Eaten"
+ },
+ "C4-AX-broken": {
+  "rev": 1,
+  "text": "Broken"
+ },
+ "C4-CL-cellar": {
+  "rev": 1,
+  "text": "Jars were moved whole"
+ },
+ "C4-CL-tracks": {
+  "rev": 1,
+  "text": "Old and fresh tracks"
+ },
+ "C4-CL-dreams": {
+  "rev": 1,
+  "text": "Fluffkin's dreams"
+ },
+ "C4-6-03": {
+  "rev": 1,
+  "text": "That theory didn't work! But let's remember something."
+ },
+ "C4-6-04": {
+  "rev": 1,
+  "text": "There are no hamster tracks in the cellar. Only badger tracks."
+ },
+ "C4-6-05": {
+  "rev": 1,
+  "text": "The mouse tracks are old. They are in the dust."
+ },
+ "C4-6-06": {
+  "rev": 1,
+  "text": "Fluffkin dreamed of a door under the stairs."
+ },
+ "C4-6-07": {
+  "rev": 1,
+  "text": "The cart tracks lead out of the cellar. The jars were moved."
+ },
+ "C4-6-08": {
+  "rev": 1,
+  "text": "No spoons, no crumbs. The jars were carried out whole."
+ },
+ "C4-6-09": {
+  "rev": 1,
+  "text": "There are no shards. The shelves have neat circles."
+ },
+ "C4-6-10": {
+  "rev": 1,
+  "text": "A great attempt! Let's note it down and think."
+ },
+ "C4-NB-01": {
+  "rev": 1,
+  "text": "Fresh badger tracks. That means it's Tails."
+ },
+ "C4-NB-02": {
+  "rev": 1,
+  "text": "The dreams lead to the Bureau pantry."
+ },
+ "C4-NB-06": {
+  "rev": 1,
+  "text": "The cart has gone. It's empty behind the barrel."
+ },
+ "C4-NB-03": {
+  "rev": 1,
+  "text": "The jars are waiting for a party. It's a secret stash."
+ },
+ "C4-NB-04": {
+  "rev": 1,
+  "text": "The jars were moved whole, not eaten."
+ },
+ "C4-NB-05": {
+  "rev": 1,
+  "text": "The jars were moved whole, not broken."
+ },
+ "C4-H-01": {
+  "rev": 1,
+  "text": "Start with the shelves. Where were the jars?"
+ },
+ "C4-H-02": {
+  "rev": 1,
+  "text": "There are two tracks by the step. Compare them."
+ },
+ "C4-H-03": {
+  "rev": 1,
+  "text": "Fluffkin saw something. Call him."
+ },
+ "C4-H-04": {
+  "rev": 1,
+  "text": "Read your Notebook again. Even the line about me."
+ },
+ "C4-R-01": {
+  "rev": 1,
+  "text": "Mugs in the dust! The jars were moved whole."
+ },
+ "C4-R-02": {
+  "rev": 1,
+  "text": "One track is old, the other is fresh. Count the claws."
+ },
+ "C4-R-04": {
+  "rev": 1,
+  "text": "I think it's time to call Fluffkin."
+ },
+ "C4-R-03": {
+  "rev": 1,
+  "text": "A dream about a door... Where is the door under the stairs?"
+ },
+ "C4-2-B01": {
+  "rev": 1,
+  "text": "Jar tracks"
+ },
+ "C4-2-02": {
+  "rev": 1,
+  "text": "Mugs in the dust. The jars were moved whole."
+ },
+ "C4-2-B02": {
+  "rev": 1,
+  "text": "Floor without shards"
+ },
+ "C4-2-03": {
+  "rev": 1,
+  "text": "No shards, no spoons. They weren't broken or eaten."
+ },
+ "C4-2-B03": {
+  "rev": 1,
+  "text": "Cart track"
+ },
+ "C4-2-04": {
+  "rev": 1,
+  "text": "A cart track. It leads to the exit."
+ },
+ "C4-4-B01": {
+  "rev": 1,
+  "text": "Mouse: tiny tracks"
+ },
+ "C4-4-03": {
+  "rev": 1,
+  "text": "Mouse tracks. The little mice came long ago to count the jars."
+ },
+ "C4-4-B02": {
+  "rev": 1,
+  "text": "Hamster: round paw"
+ },
+ "C4-4-04": {
+  "rev": 1,
+  "text": "Look at the size. The tracks are tiny."
+ },
+ "C4-4-B03": {
+  "rev": 1,
+  "text": "Badger: wide paw with claws"
+ },
+ "C4-4-06": {
+  "rev": 1,
+  "text": "These tracks are big. Count the claws."
+ },
+ "C4-4-05": {
+  "rev": 1,
+  "text": "A wide paw, long claws... It's a badger."
+ },
+ "C4-5-N01": {
+  "rev": 1,
+  "text": "Choose where the dream is hiding"
+ },
+ "C4-5-N02": {
+  "rev": 1,
+  "text": "Choose what happened to the jars"
+ },
+ "C4-5-N03": {
+  "rev": 1,
+  "text": "Choose whose sleepy track it is"
+ },
+ "C4-5-09": {
+  "rev": 1,
+  "text": "The pantry in our Bureau? There are only old umbrellas there..."
+ },
+ "C4-5-10": {
+  "rev": 1,
+  "text": "I found a clue! I've noted it... a sleepy one."
+ },
+ "C4-5-05": {
+  "rev": 1,
+  "text": "Yes! The little door under the stairs in the Bureau."
+ },
+ "C4-5-L1-DC01": {
+  "rev": 1,
+  "text": "A little door under the stairs, with lights behind it."
+ },
+ "C4-5-07": {
+  "rev": 1,
+  "text": "Yes! The jars are waiting for a party."
+ },
+ "C4-5-L1-DC04": {
+  "rev": 1,
+  "text": "Jars with bows on the shelf"
+ },
+ "C4-5-08": {
+  "rev": 1,
+  "text": "Yes... He just forgot."
+ },
+ "C4-5-L1-DC07": {
+  "rev": 1,
+  "text": "Soap bubbles"
+ },
+ "C4-5-L1-DC02": {
+  "rev": 1,
+  "text": "A sign with a magnifying glass"
+ },
+ "C4-5-L1-DC03": {
+  "rev": 1,
+  "text": "Old umbrellas in the corner"
+ },
+ "C4-5-06": {
+  "rev": 1,
+  "text": "Not quite. Here is another dream."
+ },
+ "C4-5-L1-DC05": {
+  "rev": 1,
+  "text": "Festive jubilee bunting"
+ },
+ "C4-5-L1-DC06": {
+  "rev": 1,
+  "text": "A note with only an exclamation mark"
+ },
+ "C4-5-L1-DC08": {
+  "rev": 1,
+  "text": "Black and white stripes on a face"
+ },
+ "C4-5-L1-DC09": {
+  "rev": 1,
+  "text": "A detective's hat"
+ },
+ "C4-F-01": {
+  "rev": 1,
+  "text": "My Courage Lamp will be with you today."
+ },
+ "C4-F-02": {
+  "rev": 1,
+  "text": "The Dream Keeper knows the answer. No peeking!"
+ },
+ "C4-F-03": {
+  "rev": 1,
+  "text": "Dream Keeper, pick a dream. No direct words!"
+ },
+ "C4-F-04": {
+  "rev": 1,
+  "text": "You can ask one question. The Dream Keeper will answer yes or no."
+ },
+ "C4-F-05": {
+  "rev": 1,
+  "text": "You guessed it together! A shared victory."
+ },
+ "C4-F-Q01": {
+  "rev": 1,
+  "text": "Is it about a place?"
+ },
+ "C4-F-Q02": {
+  "rev": 1,
+  "text": "Is it in the Bureau?"
+ },
+ "C4-F-Q03": {
+  "rev": 1,
+  "text": "Is it about the celebration?"
+ },
+ "C4-F-P01": {
+  "rev": 1,
+  "text": "Mum"
+ },
+ "C4-F-P02": {
+  "rev": 1,
+  "text": "Dad"
+ },
+ "C4-F-P03": {
+  "rev": 1,
+  "text": "Gran"
+ },
+ "C4-F-P04": {
+  "rev": 1,
+  "text": "Grandad"
+ },
+ "C4-F-P05": {
+  "rev": 1,
+  "text": "Brother"
+ },
+ "C4-F-P06": {
+  "rev": 1,
+  "text": "Sister"
+ },
+ "C4-F-P07": {
+  "rev": 1,
+  "text": "Friend"
+ },
+ "C4-F-T01": {
+  "rev": 1,
+  "text": "Kind Dreamer"
+ },
+ "C4-F-T02": {
+  "rev": 1,
+  "text": "Best question"
+ },
+ "C4-F-T03": {
+  "rev": 1,
+  "text": "Sharp eye"
+ },
+ "C4-F-T04": {
+  "rev": 1,
+  "text": "Warm heart"
+ },
+ "C4-8-01": {
+  "rev": 1,
+  "text": "A big tea party! There's enough jam for everyone."
+ },
+ "C4-8-02": {
+  "rev": 1,
+  "text": "Divide the jars equally onto the tables."
+ },
+ "C4-8-04": {
+  "rev": 1,
+  "text": "Evenly! No one is upset."
+ },
+ "C4-8-03": {
+  "rev": 1,
+  "text": "Look: one table has more. Shall we move them?"
+ },
+ "C4-8-ITEM-jar": {
+  "rev": 1,
+  "text": "Jam jar"
+ },
+ "C4-8-GROUP-table": {
+  "rev": 1,
+  "text": "Table"
+ },
+ "GL-suspect-DEF": {
+  "rev": 1,
+  "text": "A suspect is being checked, but not proven guilty yet."
+ },
+ "GL-suspect": {
+  "rev": 1,
+  "text": "Suspect"
+ },
+ "RW-c4-badge": {
+  "rev": 1,
+  "text": "“Honest Jam” paw badge"
+ },
+ "RW-c4-sticker-1": {
+  "rev": 1,
+  "text": "“Honest Jam” sticker, one star"
+ },
+ "RW-c4-title-junior": {
+  "rev": 1,
+  "text": "Rank: Junior Detective"
+ },
+ "RW-c4-decor-jar": {
+  "rev": 1,
+  "text": "A jam jar for the Bureau"
+ },
+ "RW-c4-activity": {
+  "rev": 1,
+  "text": "“Sugar Experiment” card"
+ },
+ "ACT-C4-TITLE": {
+  "rev": 1,
+  "text": "“Sugar Experiment”"
+ },
+ "ACT-C4-01": {
+  "rev": 1,
+  "text": "Take two identical berries."
+ },
+ "ACT-C4-02": {
+  "rev": 1,
+  "text": "An adult washes the jars and writes the dates."
+ },
+ "ACT-C4-03": {
+  "rev": 1,
+  "text": "Sprinkle sugar on one berry."
+ },
+ "ACT-C4-04": {
+  "rev": 1,
+  "text": "Compare the jars after one day."
+ },
+ "ACT-C4-S01": {
+  "rev": 1,
+  "text": "Don't taste the berries after the experiment."
+ },
+ "ACT-C4-S02": {
+  "rev": 1,
+  "text": "Only an adult touches the mould."
+ },
+ "C4-L-01": {
+  "rev": 1,
+  "text": "It's bright and smells like jam here. It's just a cellar."
+ },
+ "C4-0-B01": {
+  "rev": 1,
+  "text": "Mayor's cellar"
+ },
+ "C4-5-B01": {
+  "rev": 1,
+  "text": "The Bureau pantry"
+ },
+ "C4-5-B02": {
+  "rev": 1,
+  "text": "The Rustles' burrow"
+ },
+ "C4-5-B03": {
+  "rev": 1,
+  "text": "Behind the barrel"
+ },
+ "C4-L2-5-B01": {
+  "rev": 1,
+  "text": "Mayor's attic"
+ },
+ "C4-5-B04": {
+  "rev": 1,
+  "text": "Secret stash"
+ },
+ "C4-5-B05": {
+  "rev": 1,
+  "text": "Eaten"
+ },
+ "C4-5-B06": {
+  "rev": 1,
+  "text": "Broken"
+ },
+ "C4-L2-5-B02": {
+  "rev": 1,
+  "text": "Given to guests"
+ },
+ "C4-5-B07": {
+  "rev": 1,
+  "text": "Sherlock Tails"
+ },
+ "C4-5-B08": {
+  "rev": 1,
+  "text": "Mayor Pudding"
+ },
+ "C4-5-B09": {
+  "rev": 1,
+  "text": "The Rustles"
+ },
+ "C4-L2-5-B03": {
+  "rev": 1,
+  "text": "Dr Watsony"
+ },
+ "C4-L3-5-B02": {
+  "rev": 1,
+  "text": "Spud"
+ },
+ "C4-8-B01": {
+  "rev": 1,
+  "text": "Three tables",
+  "tts": "three tables"
+ },
+ "C4-8-B02": {
+  "rev": 1,
+  "text": "Four jars",
+  "tts": "four jars"
+ },
+ "C4-8-B03": {
+  "rev": 1,
+  "text": "Three jars",
+  "tts": "three jars"
+ },
+ "C4-L2-8-B01": {
+  "rev": 1,
+  "text": "Open three jars",
+  "tts": "open three jars"
+ },
+ "C4-L3-10-B01": {
+  "rev": 1,
+  "text": "Four jars left",
+  "tts": "four jars left"
+ },
+ "C4-L2-1-01": {
+  "rev": 1,
+  "text": "They even found an empty jar in the Mayor's attic!"
+ },
+ "C4-L2-1-02": {
+  "rev": 1,
+  "text": "Empty? Oh... I think I went up there."
+ },
+ "C4-L2-1-03": {
+  "rev": 1,
+  "text": "Or maybe not. I can't remember. Write me down too."
+ },
+ "C4-L2-1-04": {
+  "rev": 1,
+  "text": "The jam could be eaten, broken, or hidden."
+ },
+ "C4-L2-1-05": {
+  "rev": 1,
+  "text": "Or given to guests! Even though I forbade it before the anniversary."
+ },
+ "C4-L2-1-06": {
+  "rev": 1,
+  "text": "We have four suspects. And two of them are us!"
+ },
+ "C4-L2-4-B01": {
+  "rev": 1,
+  "text": "Good Deeds Diary"
+ },
+ "C4-L2-2-01": {
+  "rev": 1,
+  "text": "Take the Magnifying Glass. Find four strange little things."
+ },
+ "C4-L2-3-02": {
+  "rev": 1,
+  "text": "No hedgehog tracks. Watsony wasn't here."
+ },
+ "C4-L2-3-03": {
+  "rev": 1,
+  "text": "Phew! I was getting worried. I'll check the Diary now!"
+ },
+ "C4-L2-4-01": {
+  "rev": 1,
+  "text": "Oh, the pages have slipped! Shall we put them in order?"
+ },
+ "C4-L2-4-02": {
+  "rev": 1,
+  "text": "There is a day of the week on every page."
+ },
+ "C4-L2-4-03": {
+  "rev": 1,
+  "text": "The Timeline again. Help me out, little fluff!"
+ },
+ "C4-L2-4-04": {
+  "rev": 1,
+  "text": "I definitely wrote down where Tails went!"
+ },
+ "C4-L2-4-05": {
+  "rev": 1,
+  "text": "Oh... I forgot to write down where he went. Sorry!"
+ },
+ "C4-L2-4-06": {
+  "rev": 1,
+  "text": "At least it shows you were home that evening."
+ },
+ "C4-L2-4-07": {
+  "rev": 1,
+  "text": "And it says jam was forbidden for guests."
+ },
+ "C4-L2-4-08": {
+  "rev": 1,
+  "text": "Another clue! I've written it down... all the way to the end."
+ },
+ "C4-L2-5-01": {
+  "rev": 1,
+  "text": "Dreams don't speak plainly. Look for what's common."
+ },
+ "C4-L2-7-01": {
+  "rev": 1,
+  "text": "That empty jar in the attic is from last year."
+ },
+ "C4-L2-7-02": {
+  "rev": 1,
+  "text": "Watsony just missed it. I should have written it down."
+ },
+ "C4-L2-7-03": {
+  "rev": 1,
+  "text": "I'm writing everything down now. Even that I'm writing everything down!"
+ },
+ "C4-AX-mayor-attic": {
+  "rev": 1,
+  "text": "Mayor's attic"
+ },
+ "C4-AX-shared-early": {
+  "rev": 1,
+  "text": "Given to guests early"
+ },
+ "C4-CL-diary": {
+  "rev": 1,
+  "text": "Kindness Diary"
+ },
+ "C4-L2-6-01": {
+  "rev": 1,
+  "text": "I was knitting at home that evening. At least, that's what the diary says."
+ },
+ "C4-L2-6-02": {
+  "rev": 1,
+  "text": "Steps above us mean we are under the stairs."
+ },
+ "C4-L2-6-03": {
+  "rev": 1,
+  "text": "The Mayor said no jam until the jubilee. So it says in the diary."
+ },
+ "C4-L2-NB-01": {
+  "rev": 1,
+  "text": "The diary says I was at home."
+ },
+ "C4-L2-NB-03": {
+  "rev": 1,
+  "text": "The dreams show stairs, not an attic."
+ },
+ "C4-L2-NB-02": {
+  "rev": 1,
+  "text": "The Mayor said no jam until the jubilee."
+ },
+ "C4-L2-H-01": {
+  "rev": 1,
+  "text": "Start with the shelves. Where were the jars?"
+ },
+ "C4-L2-H-02": {
+  "rev": 1,
+  "text": "Compare the tracks. Are there any hedgehog tracks?"
+ },
+ "C4-L2-H-03": {
+  "rev": 1,
+  "text": "Watsony's diary remembers who was where."
+ },
+ "C4-L2-H-04": {
+  "rev": 1,
+  "text": "Fluffkin saw something. Call for him."
+ },
+ "C4-L2-H-05": {
+  "rev": 1,
+  "text": "Read the Notebook again. Even the line about me."
+ },
+ "C4-L2-R-03": {
+  "rev": 1,
+  "text": "A patch on the wheel… I've seen it somewhere."
+ },
+ "C4-L2-R-01": {
+  "rev": 1,
+  "text": "My diary… Where is my diary? Oh, it's in my paws!"
+ },
+ "C4-L2-R-02": {
+  "rev": 1,
+  "text": "I dreamed of stairs. Or was I walking on them?"
+ },
+ "C4-L2-R-04": {
+  "rev": 1,
+  "text": "I think I wrote something down at home."
+ },
+ "C4-L2-2-B01": {
+  "rev": 1,
+  "text": "Star patch"
+ },
+ "C4-L2-2-02": {
+  "rev": 1,
+  "text": "There was a patch on the wheel. See the star in the dust?"
+ },
+ "C4-L2-3-B01": {
+  "rev": 1,
+  "text": "Hedgehog: tiny paws"
+ },
+ "C4-L2-3-01": {
+  "rev": 1,
+  "text": "Hedgehogs have tiny paws. But this is a wide paw."
+ },
+ "C4-L2-4-B02": {
+  "rev": 1,
+  "text": "Three weeks ago: jars were counted"
+ },
+ "C4-L2-4-B03": {
+  "rev": 1,
+  "text": "Three weeks ago: no jam until the party"
+ },
+ "C4-L2-4-B04": {
+  "rev": 1,
+  "text": "Two weeks ago: Tails with a cart"
+ },
+ "C4-L2-4-B05": {
+  "rev": 1,
+  "text": "Two weeks ago: Watsony was knitting at home"
+ },
+ "C4-L2-4-09": {
+  "rev": 1,
+  "text": "Look at the week on the page."
+ },
+ "C4-L2-5-DC01": {
+  "rev": 1,
+  "text": "Umbrellas in the corner."
+ },
+ "C4-L2-5-DC04": {
+  "rev": 1,
+  "text": "A bow"
+ },
+ "C4-L2-5-DC07": {
+  "rev": 1,
+  "text": "A soap bubble"
+ },
+ "C4-L2-5-DC02": {
+  "rev": 1,
+  "text": "A narrow door"
+ },
+ "C4-L2-5-DC03": {
+  "rev": 1,
+  "text": "Steps overhead"
+ },
+ "C4-L2-5-DC05": {
+  "rev": 1,
+  "text": "A jubilee flag"
+ },
+ "C4-L2-5-DC06": {
+  "rev": 1,
+  "text": "A note with an exclamation mark"
+ },
+ "C4-L2-5-DC08": {
+  "rev": 1,
+  "text": "A detective's hat"
+ },
+ "C4-L2-5-DC09": {
+  "rev": 1,
+  "text": "Stripes on a face"
+ },
+ "C4-L2-8-01": {
+  "rev": 1,
+  "text": "One jar is enough for two dishes. Shall we count?"
+ },
+ "C4-8-ITEM-spoon": {
+  "rev": 1,
+  "text": "A spoonful of jam"
+ },
+ "C4-8-GROUP-guest": {
+  "rev": 1,
+  "text": "Guest"
+ },
+ "RW-c4-sticker-2": {
+  "rev": 1,
+  "text": "“Honest Jam” sticker, two stars",
+  "tts": "Honest Jam sticker, two stars"
+ },
+ "C4-L3-1-01": {
+  "rev": 1,
+  "text": "And Spud came by too! He brought me potatoes."
+ },
+ "C4-L3-1-02": {
+  "rev": 1,
+  "text": "Five suspects. Two of them are us!"
+ },
+ "C4-L3-3-B01": {
+  "rev": 1,
+  "text": "Ask Spud"
+ },
+ "C4-L3-5-B01": {
+  "rev": 1,
+  "text": "Whose Cart?"
+ },
+ "C4-L3-2-01": {
+  "rev": 1,
+  "text": "Take the Magnifying Glass. Find five strange little things."
+ },
+ "C4-L3-3-01": {
+  "rev": 1,
+  "text": "I brought potatoes to the Mayor. On Wednesday!"
+ },
+ "C4-L3-3-02": {
+  "rev": 1,
+  "text": "I left the bag by the door. I didn't go down."
+ },
+ "C4-L3-3-03": {
+  "rev": 1,
+  "text": "Oh, no. On Tuesday. I mix up the days."
+ },
+ "C4-L3-3-04": {
+  "rev": 1,
+  "text": "Thanks for correcting yourself. The day doesn't matter."
+ },
+ "C4-L3-4-03": {
+  "rev": 1,
+  "text": "Spud didn't go past the door."
+ },
+ "SK-cart-match": {
+  "rev": 1,
+  "text": "Whose Cart?"
+ },
+ "C4-L3-5-01": {
+  "rev": 1,
+  "text": "Compare the track in the dust to the wheels."
+ },
+ "C4-L3-5-02": {
+  "rev": 1,
+  "text": "Look at the width and the patch."
+ },
+ "C4-L3-5-04": {
+  "rev": 1,
+  "text": "A narrow wheel with a star. That's the Bureau's cart..."
+ },
+ "C4-L3-5-05": {
+  "rev": 1,
+  "text": "Our cart! I fixed it in spring."
+ },
+ "C4-L3-5-06": {
+  "rev": 1,
+  "text": "A clue! I've noted it... with wheels."
+ },
+ "C4-L3-6-01": {
+  "rev": 1,
+  "text": "Dreams are tricky today. Find what connects them."
+ },
+ "C4-L3-7-01": {
+  "rev": 1,
+  "text": "Spud was there during the day. Tails left in the evening."
+ },
+ "C4-L3-9-01": {
+  "rev": 1,
+  "text": "The soil by the door is from a potato bag."
+ },
+ "C4-L3-9-02": {
+  "rev": 1,
+  "text": "And I fixed the cart myself. And I took it."
+ },
+ "C4-L3-9-03": {
+  "rev": 1,
+  "text": "Sherlock, I mix things up too. Don't be sad!"
+ },
+ "C4-L3-10-02": {
+  "rev": 1,
+  "text": "And this time, I'll write it down. Myself!"
+ },
+ "C4-AX-kartofan-shed": {
+  "rev": 1,
+  "text": "Spud's shed"
+ },
+ "C4-CL-cart": {
+  "rev": 1,
+  "text": "The Bureau's cart"
+ },
+ "C4-L3-8-01": {
+  "rev": 1,
+  "text": "Mole tracks are only by the door. Spud didn't go any further."
+ },
+ "C4-L3-8-02": {
+  "rev": 1,
+  "text": "A narrow wheel track with a star. It's the Bureau's cart."
+ },
+ "C4-L3-NB-01": {
+  "rev": 1,
+  "text": "Mole tracks are only by the door."
+ },
+ "C4-L3-NB-02": {
+  "rev": 1,
+  "text": "The Bureau's cart doesn't lead to the shed."
+ },
+ "C4-L3-NB-P01": {
+  "rev": 1,
+  "text": "Go back to the shelves"
+ },
+ "C4-L3-NB-P02": {
+  "rev": 1,
+  "text": "Go back to the tracks by the step"
+ },
+ "C4-L3-NB-P03": {
+  "rev": 1,
+  "text": "Go back to comparing the carts"
+ },
+ "C4-L3-NB-P04": {
+  "rev": 1,
+  "text": "Go back to the Notebook"
+ },
+ "C4-L3-NB-P05": {
+  "rev": 1,
+  "text": "Go back to Fluffkin's dreams"
+ },
+ "C4-L3-H-01": {
+  "rev": 1,
+  "text": "Start with the shelves. Find five little things."
+ },
+ "C4-L3-H-02": {
+  "rev": 1,
+  "text": "There are tracks by the step. There are different tracks by the shelves."
+ },
+ "C4-L3-H-03": {
+  "rev": 1,
+  "text": "Two carts. Compare the width and the patch."
+ },
+ "C4-L3-H-04": {
+  "rev": 1,
+  "text": "Watsony's diary remembers who was here and when."
+ },
+ "C4-L3-H-05": {
+  "rev": 1,
+  "text": "Dreams are tricky. What do they have in common?"
+ },
+ "C4-L3-H-06": {
+  "rev": 1,
+  "text": "Read the Notebook again. Even the line about me."
+ },
+ "C4-L3-2-B01": {
+  "rev": 1,
+  "text": "Dirt by the step"
+ },
+ "C4-L3-2-02": {
+  "rev": 1,
+  "text": "Dirt by the step. Then it stops."
+ },
+ "C4-L3-4-B01": {
+  "rev": 1,
+  "text": "Mole: shovel paws"
+ },
+ "C4-L3-4-01": {
+  "rev": 1,
+  "text": "Mole tracks. But only by the step."
+ },
+ "C4-L3-4-02": {
+  "rev": 1,
+  "text": "Look at those shovel paws. Whose are they?"
+ },
+ "C4-L3-5-03": {
+  "rev": 1,
+  "text": "Place the wheel in the track. Does it match?"
+ },
+ "C4-L3-5-B03": {
+  "rev": 1,
+  "text": "Narrow wheel"
+ },
+ "C4-L3-5-B04": {
+  "rev": 1,
+  "text": "Wide wheel"
+ },
+ "C4-L3-5-B05": {
+  "rev": 1,
+  "text": "Star on the track"
+ },
+ "C4-L3-5-B06": {
+  "rev": 1,
+  "text": "Smooth track"
+ },
+ "C4-L3-7-B01": {
+  "rev": 1,
+  "text": "Two weeks: Spud was here during the day"
+ },
+ "C4-L3-6-DC01": {
+  "rev": 1,
+  "text": "Smell of old umbrellas"
+ },
+ "C4-L3-6-DC04": {
+  "rev": 1,
+  "text": "A tied bow"
+ },
+ "C4-L3-6-DC07": {
+  "rev": 1,
+  "text": "A bubble"
+ },
+ "C4-L3-6-DC02": {
+  "rev": 1,
+  "text": "A mouse-sized door"
+ },
+ "C4-L3-6-DC03": {
+  "rev": 1,
+  "text": "Creaking steps from above"
+ },
+ "C4-L3-6-DC05": {
+  "rev": 1,
+  "text": "A calendar with a circled day"
+ },
+ "C4-L3-6-DC06": {
+  "rev": 1,
+  "text": "Finger to lips: shh"
+ },
+ "C4-L3-6-DC08": {
+  "rev": 1,
+  "text": "Magnifying Glass"
+ },
+ "C4-L3-6-DC09": {
+  "rev": 1,
+  "text": "Key to the Bureau"
+ },
+ "C4-L3-10-01": {
+  "rev": 1,
+  "text": "The rest of the jars go to the Bureau. Just in case!"
+ },
+ "C4-8-GROUP-reserve": {
+  "rev": 1,
+  "text": "Bureau Supplies"
+ },
+ "RW-c4-sticker-3": {
+  "rev": 1,
+  "text": "“Honest Jam” sticker, three stars",
+  "tts": "Honest Jam sticker, three stars"
+ }
+}

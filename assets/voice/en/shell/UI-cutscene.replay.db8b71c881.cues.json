@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "UI-cutscene.replay.db8b71c881.mp3",
+  "duration": 0.967
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.2,
+   "value": "F"
+  },
+  {
+   "start": 0.2,
+   "end": 0.27,
+   "value": "D"
+  },
+  {
+   "start": 0.27,
+   "end": 0.41,
+   "value": "B"
+  },
+  {
+   "start": 0.41,
+   "end": 0.9,
+   "value": "C"
+  },
+  {
+   "start": 0.9,
+   "end": 0.94,
+   "value": "X"
+  }
+ ]
+}

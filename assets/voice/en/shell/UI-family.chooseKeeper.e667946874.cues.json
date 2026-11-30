@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "UI-family.chooseKeeper.e667946874.mp3",
+  "duration": 1.202
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.17,
+   "value": "F"
+  },
+  {
+   "start": 0.17,
+   "end": 0.24,
+   "value": "B"
+  },
+  {
+   "start": 0.24,
+   "end": 0.32,
+   "value": "A"
+  },
+  {
+   "start": 0.32,
+   "end": 0.69,
+   "value": "B"
+  },
+  {
+   "start": 0.69,
+   "end": 0.77,
+   "value": "A"
+  },
+  {
+   "start": 0.77,
+   "end": 1.11,
+   "value": "E"
+  },
+  {
+   "start": 1.11,
+   "end": 1.17,
+   "value": "X"
+  }
+ ]
+}

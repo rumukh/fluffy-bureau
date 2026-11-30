@@ -1,0 +1,53 @@
+{
+ "metadata": {
+  "soundFile": "SHOP-decor-trophy-shelf.0f110c42ea.mp3",
+  "duration": 1.149
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.1,
+   "value": "B"
+  },
+  {
+   "start": 0.1,
+   "end": 0.3,
+   "value": "E"
+  },
+  {
+   "start": 0.3,
+   "end": 0.37,
+   "value": "F"
+  },
+  {
+   "start": 0.37,
+   "end": 0.44,
+   "value": "G"
+  },
+  {
+   "start": 0.44,
+   "end": 0.79,
+   "value": "B"
+  },
+  {
+   "start": 0.79,
+   "end": 0.93,
+   "value": "C"
+  },
+  {
+   "start": 0.93,
+   "end": 1.07,
+   "value": "H"
+  },
+  {
+   "start": 1.07,
+   "end": 1.11,
+   "value": "X"
+  }
+ ]
+}

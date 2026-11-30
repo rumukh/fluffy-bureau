@@ -1,0 +1,43 @@
+{
+ "metadata": {
+  "soundFile": "UI-case.complete.5574af490a.mp3",
+  "duration": 1.202
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.2,
+   "value": "C"
+  },
+  {
+   "start": 0.2,
+   "end": 0.39,
+   "value": "B"
+  },
+  {
+   "start": 0.39,
+   "end": 0.75,
+   "value": "E"
+  },
+  {
+   "start": 0.75,
+   "end": 0.96,
+   "value": "F"
+  },
+  {
+   "start": 0.96,
+   "end": 1.1,
+   "value": "B"
+  },
+  {
+   "start": 1.1,
+   "end": 1.15,
+   "value": "X"
+  }
+ ]
+}

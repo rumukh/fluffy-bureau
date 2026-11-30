@@ -44,6 +44,8 @@ export interface ButtonOptions {
   disabled?: boolean;
   pressed?: boolean;
   describedBy?: string;
+  /** Language of the label when it differs from the page (a language's own name). */
+  lang?: string;
   onError?: (error: unknown) => void;
 }
 
@@ -75,6 +77,7 @@ export function button(
   if (options.disabled) node.disabled = true;
   if (options.pressed !== undefined) node.setAttribute('aria-pressed', String(options.pressed));
   if (options.describedBy) node.setAttribute('aria-describedby', options.describedBy);
+  if (options.lang) node.lang = options.lang;
   return node;
 }
 

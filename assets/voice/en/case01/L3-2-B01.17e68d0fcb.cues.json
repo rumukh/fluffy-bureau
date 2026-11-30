@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "L3-2-B01.17e68d0fcb.mp3",
+  "duration": 0.862
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.25,
+   "value": "B"
+  },
+  {
+   "start": 0.25,
+   "end": 0.32,
+   "value": "C"
+  },
+  {
+   "start": 0.32,
+   "end": 0.58,
+   "value": "A"
+  },
+  {
+   "start": 0.58,
+   "end": 0.76,
+   "value": "B"
+  },
+  {
+   "start": 0.76,
+   "end": 0.81,
+   "value": "X"
+  }
+ ]
+}

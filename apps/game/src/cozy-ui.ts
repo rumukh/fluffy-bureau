@@ -4,6 +4,7 @@ import type { CozyView, GameView, LineView, NotebookPageView } from '@fluffy/gam
 import type { App } from './app.js';
 import { button, h } from './dom.js';
 import { glyphArt, glyphDescription } from './glyph.js';
+import { msg } from './i18n/index.js';
 
 const PAGE = 3;
 
@@ -13,7 +14,7 @@ function t(app: App, key: string): string {
 
 /** A dot or a dash as a symbol with a text alternative (never colour or timing only). */
 export function patternNode(pattern: readonly ('dot' | 'dash')[]): HTMLElement {
-  const words = pattern.map((s) => (s === 'dot' ? 'точка' : 'тире')).join(', ');
+  const words = pattern.map((s) => msg(s === 'dot' ? 'signal.dot' : 'signal.dash')).join(', ');
   return h(
     'span',
     { class: 'signal-pattern', role: 'img', 'aria-label': words },

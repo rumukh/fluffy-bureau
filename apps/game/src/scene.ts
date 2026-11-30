@@ -1,11 +1,12 @@
 // Game screen: stage, HUD, dialogue, choices, map hub, minigames, version check and notebook.
 import { renderOfficeTalk } from './cozy-ui.js';
 import type { GameView, LineView, RunView, StepView } from '@fluffy/game-core';
-import { OFFICE_SLOTS, SCARVES, SPECIES, isValidName } from '@fluffy/game-core';
+import { OFFICE_SLOTS, SCARVES, SPECIES, DEFAULT_NAME, isValidName } from '@fluffy/game-core';
 import type { App } from './app.js';
 import { rewardIcon } from './app.js';
 import { fallbackHotspots, LOGICAL, SCARF_COLORS, type HotspotRect } from './assets.js';
 import { append, button, focusFirst, h } from './dom.js';
+import { displayName, msg } from './i18n/index.js';
 import { renderStage2Minigame } from './minigames-stage2.js';
 
 type Json = Record<string, unknown>;
@@ -580,7 +581,7 @@ function renderAwait(app: App, view: GameView, action: string): HTMLElement {
         spellcheck: 'false',
         'data-key': 'name-input',
         'data-primary': '',
-        value: view.avatar.name === 'Стажёр' ? '' : view.avatar.name,
+        value: view.avatar.name === DEFAULT_NAME ? '' : view.avatar.name,
       });
       const error = h('p', { class: 'field-error', id: 'name-error', role: 'alert' });
       const submit = async () => {
@@ -775,7 +776,7 @@ function lineFrom(app: App, run: RunView | null, id: string | null): LineView | 
         id: line.id,
         speaker: line.speaker,
         speakerName: speakerName(app, line.speaker),
-        text: line.text.replaceAll('{имя}', app.view()?.avatar.name ?? ''),
+        text: line.text.replaceAll('{имя}', displayName(app.view()?.avatar.name ?? '')),
         voiced: line.voiced,
         kind: line.kind,
       };
@@ -1039,7 +1040,7 @@ function renderMinigame(app: App, step: Extract<StepView, { kind: 'minigame' }>)
           ...cards.map((card, index) =>
             button(
               {
-                label: card.label ? text(card.label) : `Карточка ${index + 1}`,
+                label: card.label ? text(card.label) : msg('card.fallback', { n: index + 1 }),
                 key: `scent-${card.id}`,
                 class: `scent ${card.open ? 'open' : ''} ${card.matched ? 'matched' : ''}`,
                 disabled: card.matched,
@@ -1064,7 +1065,7 @@ function renderMinigame(app: App, step: Extract<StepView, { kind: 'minigame' }>)
         v.prompt ? h('p', { class: 'line-text' }, text(v.prompt)) : null,
         h(
           'div',
-          { class: 'bowl', role: 'img', 'aria-label': `Насыпано ${poured} из ${target} частей` },
+          { class: 'bowl', role: 'img', 'aria-label': msg('baker.bowl', { poured, target }) },
           ...Array.from({ length: target }, (_, i) =>
             h('span', { class: `unit ${i < poured ? 'full' : ''}` }),
           ),

@@ -1,0 +1,43 @@
+{
+ "metadata": {
+  "soundFile": "C3-AX-pier.33d09fd680.mp3",
+  "duration": 1.071
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.05,
+   "value": "A"
+  },
+  {
+   "start": 0.05,
+   "end": 0.48,
+   "value": "B"
+  },
+  {
+   "start": 0.48,
+   "end": 0.57,
+   "value": "H"
+  },
+  {
+   "start": 0.57,
+   "end": 0.78,
+   "value": "C"
+  },
+  {
+   "start": 0.78,
+   "end": 0.98,
+   "value": "A"
+  },
+  {
+   "start": 0.98,
+   "end": 1.04,
+   "value": "X"
+  }
+ ]
+}

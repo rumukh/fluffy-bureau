@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "UI-cutscene.skip.70467108d2.mp3",
+  "duration": 1.28
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.08,
+   "value": "X"
+  },
+  {
+   "start": 0.08,
+   "end": 0.37,
+   "value": "B"
+  },
+  {
+   "start": 0.37,
+   "end": 0.58,
+   "value": "A"
+  },
+  {
+   "start": 0.58,
+   "end": 0.71,
+   "value": "G"
+  },
+  {
+   "start": 0.71,
+   "end": 0.99,
+   "value": "B"
+  },
+  {
+   "start": 0.99,
+   "end": 1.13,
+   "value": "E"
+  },
+  {
+   "start": 1.13,
+   "end": 1.2,
+   "value": "F"
+  },
+  {
+   "start": 1.2,
+   "end": 1.25,
+   "value": "X"
+  }
+ ]
+}

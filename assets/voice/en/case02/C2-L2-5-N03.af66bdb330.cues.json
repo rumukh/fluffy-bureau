@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "C2-L2-5-N03.af66bdb330.mp3",
+  "duration": 1.698
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.23,
+   "value": "F"
+  },
+  {
+   "start": 0.23,
+   "end": 0.44,
+   "value": "B"
+  },
+  {
+   "start": 0.44,
+   "end": 0.86,
+   "value": "C"
+  },
+  {
+   "start": 0.86,
+   "end": 0.93,
+   "value": "B"
+  },
+  {
+   "start": 0.93,
+   "end": 1.49,
+   "value": "C"
+  },
+  {
+   "start": 1.49,
+   "end": 1.63,
+   "value": "B"
+  },
+  {
+   "start": 1.63,
+   "end": 1.66,
+   "value": "X"
+  }
+ ]
+}

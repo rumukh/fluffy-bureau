@@ -1,0 +1,73 @@
+{
+ "metadata": {
+  "soundFile": "RW-c2-badge.8d6a9637e6.mp3",
+  "duration": 1.776
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.14,
+   "value": "H"
+  },
+  {
+   "start": 0.14,
+   "end": 0.21,
+   "value": "B"
+  },
+  {
+   "start": 0.21,
+   "end": 0.35,
+   "value": "E"
+  },
+  {
+   "start": 0.35,
+   "end": 0.56,
+   "value": "B"
+  },
+  {
+   "start": 0.56,
+   "end": 0.63,
+   "value": "C"
+  },
+  {
+   "start": 0.63,
+   "end": 0.77,
+   "value": "B"
+  },
+  {
+   "start": 0.77,
+   "end": 0.85,
+   "value": "A"
+  },
+  {
+   "start": 0.85,
+   "end": 1.05,
+   "value": "E"
+  },
+  {
+   "start": 1.05,
+   "end": 1.13,
+   "value": "A"
+  },
+  {
+   "start": 1.13,
+   "end": 1.47,
+   "value": "C"
+  },
+  {
+   "start": 1.47,
+   "end": 1.68,
+   "value": "B"
+  },
+  {
+   "start": 1.68,
+   "end": 1.74,
+   "value": "X"
+  }
+ ]
+}

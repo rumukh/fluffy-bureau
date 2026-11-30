@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "C4-L3-5-B02.3e52d667a1.mp3",
+  "duration": 0.862
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.39,
+   "value": "G"
+  },
+  {
+   "start": 0.39,
+   "end": 0.53,
+   "value": "D"
+  },
+  {
+   "start": 0.53,
+   "end": 0.81,
+   "value": "B"
+  },
+  {
+   "start": 0.81,
+   "end": 0.83,
+   "value": "X"
+  }
+ ]
+}

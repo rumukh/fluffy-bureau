@@ -1,0 +1,103 @@
+{
+ "metadata": {
+  "soundFile": "CZ-mouse-S1-03.13ce3265b7.mp3",
+  "duration": 3.84
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.3,
+   "value": "F"
+  },
+  {
+   "start": 0.3,
+   "end": 0.44,
+   "value": "C"
+  },
+  {
+   "start": 0.44,
+   "end": 0.93,
+   "value": "B"
+  },
+  {
+   "start": 0.93,
+   "end": 1.0,
+   "value": "C"
+  },
+  {
+   "start": 1.0,
+   "end": 1.07,
+   "value": "B"
+  },
+  {
+   "start": 1.07,
+   "end": 1.15,
+   "value": "A"
+  },
+  {
+   "start": 1.15,
+   "end": 1.2,
+   "value": "B"
+  },
+  {
+   "start": 1.2,
+   "end": 1.25,
+   "value": "G"
+  },
+  {
+   "start": 1.25,
+   "end": 1.81,
+   "value": "B"
+  },
+  {
+   "start": 1.81,
+   "end": 2.23,
+   "value": "C"
+  },
+  {
+   "start": 2.23,
+   "end": 2.77,
+   "value": "B"
+  },
+  {
+   "start": 2.77,
+   "end": 2.92,
+   "value": "D"
+  },
+  {
+   "start": 2.92,
+   "end": 3.34,
+   "value": "B"
+  },
+  {
+   "start": 3.34,
+   "end": 3.41,
+   "value": "E"
+  },
+  {
+   "start": 3.41,
+   "end": 3.48,
+   "value": "F"
+  },
+  {
+   "start": 3.48,
+   "end": 3.62,
+   "value": "C"
+  },
+  {
+   "start": 3.62,
+   "end": 3.76,
+   "value": "E"
+  },
+  {
+   "start": 3.76,
+   "end": 3.81,
+   "value": "X"
+  }
+ ]
+}

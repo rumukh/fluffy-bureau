@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "P2-AX-shelf.a53a3588d9.mp3",
+  "duration": 0.575
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.07,
+   "value": "X"
+  },
+  {
+   "start": 0.07,
+   "end": 0.22,
+   "value": "B"
+  },
+  {
+   "start": 0.22,
+   "end": 0.36,
+   "value": "C"
+  },
+  {
+   "start": 0.36,
+   "end": 0.5,
+   "value": "H"
+  },
+  {
+   "start": 0.5,
+   "end": 0.54,
+   "value": "X"
+  }
+ ]
+}

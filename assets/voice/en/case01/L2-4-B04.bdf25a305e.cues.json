@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "L2-4-B04.bdf25a305e.mp3",
+  "duration": 1.437
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.22,
+   "value": "B"
+  },
+  {
+   "start": 0.22,
+   "end": 0.5,
+   "value": "E"
+  },
+  {
+   "start": 0.5,
+   "end": 0.71,
+   "value": "F"
+  },
+  {
+   "start": 0.71,
+   "end": 1.34,
+   "value": "B"
+  },
+  {
+   "start": 1.34,
+   "end": 1.4,
+   "value": "X"
+  }
+ ]
+}

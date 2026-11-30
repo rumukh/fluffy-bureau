@@ -1,0 +1,58 @@
+{
+ "metadata": {
+  "soundFile": "RW-badge-intern.072657c94c.mp3",
+  "duration": 1.724
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.28,
+   "value": "B"
+  },
+  {
+   "start": 0.28,
+   "end": 0.35,
+   "value": "C"
+  },
+  {
+   "start": 0.35,
+   "end": 0.56,
+   "value": "B"
+  },
+  {
+   "start": 0.56,
+   "end": 0.68,
+   "value": "A"
+  },
+  {
+   "start": 0.68,
+   "end": 0.95,
+   "value": "E"
+  },
+  {
+   "start": 0.95,
+   "end": 1.03,
+   "value": "A"
+  },
+  {
+   "start": 1.03,
+   "end": 1.41,
+   "value": "C"
+  },
+  {
+   "start": 1.41,
+   "end": 1.62,
+   "value": "B"
+  },
+  {
+   "start": 1.62,
+   "end": 1.69,
+   "value": "X"
+  }
+ ]
+}

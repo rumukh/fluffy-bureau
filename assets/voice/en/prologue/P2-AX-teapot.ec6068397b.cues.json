@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "P2-AX-teapot.ec6068397b.mp3",
+  "duration": 1.019
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.25,
+   "value": "B"
+  },
+  {
+   "start": 0.25,
+   "end": 0.33,
+   "value": "A"
+  },
+  {
+   "start": 0.33,
+   "end": 0.6,
+   "value": "D"
+  },
+  {
+   "start": 0.6,
+   "end": 0.74,
+   "value": "B"
+  },
+  {
+   "start": 0.74,
+   "end": 0.97,
+   "value": "X"
+  }
+ ]
+}

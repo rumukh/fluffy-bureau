@@ -1,0 +1,43 @@
+{
+ "metadata": {
+  "soundFile": "L3-7-B06.6e5ed71baa.mp3",
+  "duration": 0.862
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.09,
+   "value": "A"
+  },
+  {
+   "start": 0.09,
+   "end": 0.24,
+   "value": "F"
+  },
+  {
+   "start": 0.24,
+   "end": 0.32,
+   "value": "A"
+  },
+  {
+   "start": 0.32,
+   "end": 0.48,
+   "value": "C"
+  },
+  {
+   "start": 0.48,
+   "end": 0.76,
+   "value": "B"
+  },
+  {
+   "start": 0.76,
+   "end": 0.81,
+   "value": "X"
+  }
+ ]
+}

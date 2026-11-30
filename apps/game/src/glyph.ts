@@ -2,6 +2,7 @@
 // number of holes and the colour as text, so colour is never the only cue.
 import type { App } from './app.js';
 import { h } from './dom.js';
+import { msg, type TextKey } from './i18n/index.js';
 
 export interface GlyphLike {
   letter: string;
@@ -10,26 +11,24 @@ export interface GlyphLike {
   shape: string;
 }
 
-const COLOUR_NAMES: Record<string, string> = {
-  honey: 'медовая',
-  blue: 'синяя',
-  rose: 'розовая',
-  green: 'зелёная',
-};
-const SHAPE_NAMES: Record<string, string> = {
-  circle: 'круглая',
-  square: 'квадратная',
-  flower: 'цветок',
-  heart: 'сердечко',
-};
 const SHAPE_ICONS: Record<string, string> = { circle: '●', square: '■', flower: '✿', heart: '♥' };
 
+const named = (kind: 'colour' | 'shape', value: string) => {
+  const key = `glyph.${kind}.${value}` as TextKey;
+  const text = msg(key);
+  return text === key ? value : text;
+};
+
 export function colourName(colour: string): string {
-  return COLOUR_NAMES[colour] ?? colour;
+  return named('colour', colour);
 }
 
 export function glyphDescription(glyph: GlyphLike): string {
-  return `${colourName(glyph.colour)}, ${SHAPE_NAMES[glyph.shape] ?? glyph.shape}, дырочек: ${glyph.holes}`;
+  return msg('glyph.description', {
+    colour: colourName(glyph.colour),
+    shape: named('shape', glyph.shape),
+    holes: glyph.holes,
+  });
 }
 
 /** The button picture: A's SVG for this colour, hole count and shape, else a drawn fallback. */

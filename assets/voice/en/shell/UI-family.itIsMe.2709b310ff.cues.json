@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "UI-family.itIsMe.2709b310ff.mp3",
+  "duration": 0.627
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.19,
+   "value": "B"
+  },
+  {
+   "start": 0.19,
+   "end": 0.28,
+   "value": "A"
+  },
+  {
+   "start": 0.28,
+   "end": 0.56,
+   "value": "B"
+  },
+  {
+   "start": 0.56,
+   "end": 0.6,
+   "value": "X"
+  }
+ ]
+}

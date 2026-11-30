@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "UI-pause.album.ce2a3d0c8e.mp3",
+  "duration": 0.653
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.17,
+   "value": "C"
+  },
+  {
+   "start": 0.17,
+   "end": 0.25,
+   "value": "A"
+  },
+  {
+   "start": 0.25,
+   "end": 0.39,
+   "value": "C"
+  },
+  {
+   "start": 0.39,
+   "end": 0.58,
+   "value": "A"
+  },
+  {
+   "start": 0.58,
+   "end": 0.62,
+   "value": "X"
+  }
+ ]
+}

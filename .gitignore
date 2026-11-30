@@ -16,3 +16,5 @@ Thumbs.db
 apps/game/out/
 *.tmp.mjs
 shot-*.png
+# Working report of tools/content/i18n/translate.ts --audit
+content/i18n/*/audit.json

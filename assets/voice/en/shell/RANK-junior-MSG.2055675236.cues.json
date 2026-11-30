@@ -1,0 +1,93 @@
+{
+ "metadata": {
+  "soundFile": "RANK-junior-MSG.2055675236.mp3",
+  "duration": 3.396
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.2,
+   "value": "F"
+  },
+  {
+   "start": 0.2,
+   "end": 0.48,
+   "value": "B"
+  },
+  {
+   "start": 0.48,
+   "end": 0.62,
+   "value": "C"
+  },
+  {
+   "start": 0.62,
+   "end": 0.9,
+   "value": "B"
+  },
+  {
+   "start": 0.9,
+   "end": 1.04,
+   "value": "G"
+  },
+  {
+   "start": 1.04,
+   "end": 1.58,
+   "value": "X"
+  },
+  {
+   "start": 1.58,
+   "end": 1.63,
+   "value": "F"
+  },
+  {
+   "start": 1.63,
+   "end": 1.81,
+   "value": "B"
+  },
+  {
+   "start": 1.81,
+   "end": 1.88,
+   "value": "G"
+  },
+  {
+   "start": 1.88,
+   "end": 2.23,
+   "value": "B"
+  },
+  {
+   "start": 2.23,
+   "end": 2.37,
+   "value": "C"
+  },
+  {
+   "start": 2.37,
+   "end": 2.72,
+   "value": "B"
+  },
+  {
+   "start": 2.72,
+   "end": 2.86,
+   "value": "G"
+  },
+  {
+   "start": 2.86,
+   "end": 3.0,
+   "value": "C"
+  },
+  {
+   "start": 3.0,
+   "end": 3.28,
+   "value": "B"
+  },
+  {
+   "start": 3.28,
+   "end": 3.36,
+   "value": "X"
+  }
+ ]
+}

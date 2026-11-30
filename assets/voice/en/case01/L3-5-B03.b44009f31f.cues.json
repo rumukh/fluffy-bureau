@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "L3-5-B03.b44009f31f.mp3",
+  "duration": 0.888
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.21,
+   "value": "A"
+  },
+  {
+   "start": 0.21,
+   "end": 0.54,
+   "value": "D"
+  },
+  {
+   "start": 0.54,
+   "end": 0.61,
+   "value": "H"
+  },
+  {
+   "start": 0.61,
+   "end": 0.82,
+   "value": "B"
+  },
+  {
+   "start": 0.82,
+   "end": 0.86,
+   "value": "X"
+  }
+ ]
+}

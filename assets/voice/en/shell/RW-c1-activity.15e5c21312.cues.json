@@ -1,0 +1,93 @@
+{
+ "metadata": {
+  "soundFile": "RW-c1-activity.15e5c21312.mp3",
+  "duration": 1.959
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.19,
+   "value": "A"
+  },
+  {
+   "start": 0.19,
+   "end": 0.25,
+   "value": "C"
+  },
+  {
+   "start": 0.25,
+   "end": 0.31,
+   "value": "B"
+  },
+  {
+   "start": 0.31,
+   "end": 0.39,
+   "value": "A"
+  },
+  {
+   "start": 0.39,
+   "end": 0.54,
+   "value": "C"
+  },
+  {
+   "start": 0.54,
+   "end": 0.75,
+   "value": "B"
+  },
+  {
+   "start": 0.75,
+   "end": 0.83,
+   "value": "A"
+  },
+  {
+   "start": 0.83,
+   "end": 1.09,
+   "value": "C"
+  },
+  {
+   "start": 1.09,
+   "end": 1.16,
+   "value": "B"
+  },
+  {
+   "start": 1.16,
+   "end": 1.23,
+   "value": "C"
+  },
+  {
+   "start": 1.23,
+   "end": 1.3,
+   "value": "B"
+  },
+  {
+   "start": 1.3,
+   "end": 1.38,
+   "value": "A"
+  },
+  {
+   "start": 1.38,
+   "end": 1.49,
+   "value": "B"
+  },
+  {
+   "start": 1.49,
+   "end": 1.7,
+   "value": "D"
+  },
+  {
+   "start": 1.7,
+   "end": 1.84,
+   "value": "B"
+  },
+  {
+   "start": 1.84,
+   "end": 1.91,
+   "value": "X"
+  }
+ ]
+}

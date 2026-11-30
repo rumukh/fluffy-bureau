@@ -1,0 +1,83 @@
+{
+ "metadata": {
+  "soundFile": "P2-CL-mirror.cba84deb20.mp3",
+  "duration": 2.769
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.08,
+   "value": "X"
+  },
+  {
+   "start": 0.08,
+   "end": 0.18,
+   "value": "A"
+  },
+  {
+   "start": 0.18,
+   "end": 0.25,
+   "value": "B"
+  },
+  {
+   "start": 0.25,
+   "end": 0.53,
+   "value": "E"
+  },
+  {
+   "start": 0.53,
+   "end": 1.18,
+   "value": "X"
+  },
+  {
+   "start": 1.18,
+   "end": 1.3,
+   "value": "B"
+  },
+  {
+   "start": 1.3,
+   "end": 1.37,
+   "value": "C"
+  },
+  {
+   "start": 1.37,
+   "end": 1.45,
+   "value": "A"
+  },
+  {
+   "start": 1.45,
+   "end": 1.83,
+   "value": "B"
+  },
+  {
+   "start": 1.83,
+   "end": 1.9,
+   "value": "C"
+  },
+  {
+   "start": 1.9,
+   "end": 2.11,
+   "value": "B"
+  },
+  {
+   "start": 2.11,
+   "end": 2.18,
+   "value": "D"
+  },
+  {
+   "start": 2.18,
+   "end": 2.53,
+   "value": "C"
+  },
+  {
+   "start": 2.53,
+   "end": 2.67,
+   "value": "B"
+  },
+  {
+   "start": 2.67,
+   "end": 2.74,
+   "value": "X"
+  }
+ ]
+}

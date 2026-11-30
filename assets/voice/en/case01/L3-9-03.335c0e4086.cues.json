@@ -1,0 +1,163 @@
+{
+ "metadata": {
+  "soundFile": "L3-9-03.335c0e4086.mp3",
+  "duration": 6.374
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.47,
+   "value": "B"
+  },
+  {
+   "start": 0.47,
+   "end": 0.68,
+   "value": "E"
+  },
+  {
+   "start": 0.68,
+   "end": 1.03,
+   "value": "B"
+  },
+  {
+   "start": 1.03,
+   "end": 1.17,
+   "value": "C"
+  },
+  {
+   "start": 1.17,
+   "end": 1.24,
+   "value": "H"
+  },
+  {
+   "start": 1.24,
+   "end": 1.31,
+   "value": "C"
+  },
+  {
+   "start": 1.31,
+   "end": 1.66,
+   "value": "B"
+  },
+  {
+   "start": 1.66,
+   "end": 2.0,
+   "value": "X"
+  },
+  {
+   "start": 2.0,
+   "end": 2.34,
+   "value": "B"
+  },
+  {
+   "start": 2.34,
+   "end": 2.55,
+   "value": "C"
+  },
+  {
+   "start": 2.55,
+   "end": 2.62,
+   "value": "H"
+  },
+  {
+   "start": 2.62,
+   "end": 2.9,
+   "value": "B"
+  },
+  {
+   "start": 2.9,
+   "end": 3.49,
+   "value": "X"
+  },
+  {
+   "start": 3.49,
+   "end": 3.54,
+   "value": "C"
+  },
+  {
+   "start": 3.54,
+   "end": 3.58,
+   "value": "B"
+  },
+  {
+   "start": 3.58,
+   "end": 3.65,
+   "value": "C"
+  },
+  {
+   "start": 3.65,
+   "end": 3.73,
+   "value": "A"
+  },
+  {
+   "start": 3.73,
+   "end": 3.85,
+   "value": "B"
+  },
+  {
+   "start": 3.85,
+   "end": 3.99,
+   "value": "D"
+  },
+  {
+   "start": 3.99,
+   "end": 4.75,
+   "value": "B"
+  },
+  {
+   "start": 4.75,
+   "end": 4.79,
+   "value": "C"
+  },
+  {
+   "start": 4.79,
+   "end": 4.83,
+   "value": "B"
+  },
+  {
+   "start": 4.83,
+   "end": 4.97,
+   "value": "F"
+  },
+  {
+   "start": 4.97,
+   "end": 5.53,
+   "value": "B"
+  },
+  {
+   "start": 5.53,
+   "end": 5.6,
+   "value": "C"
+  },
+  {
+   "start": 5.6,
+   "end": 5.81,
+   "value": "F"
+  },
+  {
+   "start": 5.81,
+   "end": 5.95,
+   "value": "B"
+  },
+  {
+   "start": 5.95,
+   "end": 6.02,
+   "value": "C"
+  },
+  {
+   "start": 6.02,
+   "end": 6.23,
+   "value": "B"
+  },
+  {
+   "start": 6.23,
+   "end": 6.33,
+   "value": "X"
+  }
+ ]
+}
