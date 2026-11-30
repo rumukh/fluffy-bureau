@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "UI-cozy.shop.58af34aff5.mp3",
+  "duration": 0.627
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.08,
+   "value": "X"
+  },
+  {
+   "start": 0.08,
+   "end": 0.26,
+   "value": "B"
+  },
+  {
+   "start": 0.26,
+   "end": 0.33,
+   "value": "D"
+  },
+  {
+   "start": 0.33,
+   "end": 0.56,
+   "value": "A"
+  },
+  {
+   "start": 0.56,
+   "end": 0.6,
+   "value": "X"
+  }
+ ]
+}

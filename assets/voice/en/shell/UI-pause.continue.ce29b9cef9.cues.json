@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "UI-pause.continue.ce29b9cef9.mp3",
+  "duration": 0.967
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.51,
+   "value": "B"
+  },
+  {
+   "start": 0.51,
+   "end": 0.86,
+   "value": "F"
+  },
+  {
+   "start": 0.86,
+   "end": 0.93,
+   "value": "X"
+  }
+ ]
+}

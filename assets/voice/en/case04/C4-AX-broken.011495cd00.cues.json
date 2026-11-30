@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "C4-AX-broken.011495cd00.mp3",
+  "duration": 0.679
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.08,
+   "value": "A"
+  },
+  {
+   "start": 0.08,
+   "end": 0.23,
+   "value": "E"
+  },
+  {
+   "start": 0.23,
+   "end": 0.58,
+   "value": "C"
+  },
+  {
+   "start": 0.58,
+   "end": 0.63,
+   "value": "X"
+  }
+ ]
+}

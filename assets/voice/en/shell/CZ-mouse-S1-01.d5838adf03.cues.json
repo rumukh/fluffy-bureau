@@ -1,0 +1,63 @@
+{
+ "metadata": {
+  "soundFile": "CZ-mouse-S1-01.d5838adf03.mp3",
+  "duration": 2.403
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.11,
+   "value": "B"
+  },
+  {
+   "start": 0.11,
+   "end": 0.23,
+   "value": "C"
+  },
+  {
+   "start": 0.23,
+   "end": 0.31,
+   "value": "A"
+  },
+  {
+   "start": 0.31,
+   "end": 0.36,
+   "value": "C"
+  },
+  {
+   "start": 0.36,
+   "end": 1.03,
+   "value": "B"
+  },
+  {
+   "start": 1.03,
+   "end": 1.11,
+   "value": "A"
+  },
+  {
+   "start": 1.11,
+   "end": 1.78,
+   "value": "B"
+  },
+  {
+   "start": 1.78,
+   "end": 2.13,
+   "value": "F"
+  },
+  {
+   "start": 2.13,
+   "end": 2.27,
+   "value": "B"
+  },
+  {
+   "start": 2.27,
+   "end": 2.37,
+   "value": "X"
+  }
+ ]
+}

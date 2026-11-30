@@ -91,7 +91,7 @@ flowchart LR
 
 | Record (`gameId` / `profileId`) | Content | Written |
 |---|---|---|
-| `fluffy-bureau.device` / `device` | profile list (≤ 4: id, name, species, scarf), volumes, break interval | on change, CAS with re-read and retry |
+| `fluffy-bureau.device` / `device` | profile list (≤ 4: id, name, species, scarf), volumes, break interval, interface language (`locale`, absent on devices set up before English) | on change, CAS with re-read and retry |
 | `fluffy-bureau.prefs` / `<profile>` | text scale 100–200 %, readable font, motion (system/calm/full), read choices aloud | on change |
 | `fluffy-bureau` / `<profile>` | runtime snapshot envelope | **after every command** via the strict checkpoint bridge |
 
@@ -133,6 +133,14 @@ Fonts are bundled (Nunito; Andika as the readability option, T09). Reduced motio
 unless the profile chooses otherwise. Portrait shows «Поверни планшет» (T02). Pause (runtime pause
 reason `user`) is available on every game screen and also stops narration and stage animation;
 visibility changes add the `visibility` reason.
+
+**Language (T33).** Russian or British English, chosen once per page load (`apps/game/src/i18n`):
+`?lang=`, else the device record's `locale`, else Russian on a device that already has players, else
+the browser language. The app loads that language's content packs (`content/<locale>/`), voices,
+mouth cues and lettered art (the asset manifest's `locales.en`), and app text (`ru.ts`, generated
+`en.ts`). The parent corner switches it: the device record is updated and the page reloads. English
+packs have their own revisions, so the current run continues from the start of its scene (§4). The
+stored default name stays the Russian sentinel and is shown as the language's default name.
 
 ## 7. Presentation adapter
 
@@ -182,6 +190,11 @@ it never contacts other origins. Content packs (text, rules) are in `shell`, so 
 offline. Mouth cues are one bundle per pack, served to the stage from memory (`blob:`). The parent
 corner lists each pack's offline state, and offline the case picker holds back cases still downloading.
 The last known pack index is kept on the device for offline status.
+
+English narration and its mouth cues are in separate packs, `en-shell`, `en-prologue`, `en-case01`
+and so on (English content packs are in `shell` like the Russian ones). An English device installs
+`en-shell`, `en-prologue` and `en-case01` as part of its core, right after the shared core, and the
+other English packs with the later cases; a Russian device never downloads them.
 
 **Updates (Q43).** The app looks for a newer `offline/index.json` at launch, whenever the device comes
 back online and every 30 minutes. A newer build's changed packs are installed side by side (unchanged

@@ -1,0 +1,1235 @@
+{
+ "C2-0-01": {
+  "rev": 1,
+  "text": "That's strange. The mail bug hasn't arrived today."
+ },
+ "C2-0-02": {
+  "rev": 1,
+  "text": "No newspapers either. I would have noticed... probably."
+ },
+ "C2-0-03": {
+  "rev": 1,
+  "text": "Disaster! All the anniversary letters are gone!"
+ },
+ "C2-0-04": {
+  "rev": 1,
+  "text": "A new case, {имя}! Let's rush to the post office."
+ },
+ "C2-0-B01": {
+  "rev": 1,
+  "text": "Post Office"
+ },
+ "C2-1-01": {
+  "rev": 1,
+  "text": "I left a bag of letters for Stella."
+ },
+ "C2-1-02": {
+  "rev": 1,
+  "text": "They are invitations for the anniversary. For everyone!"
+ },
+ "C2-1-03": {
+  "rev": 1,
+  "text": "I came back, and the bag was gone!"
+ },
+ "C2-1-04": {
+  "rev": 1,
+  "text": "It's that magpie thief! Magpies steal everything."
+ },
+ "C2-1-05": {
+  "rev": 1,
+  "text": "Or mice. Mice love chewing on paper!"
+ },
+ "C2-1-06": {
+  "rev": 1,
+  "text": "Stella is our postwoman. Let's not rush."
+ },
+ "C2-1-07": {
+  "rev": 1,
+  "text": "A detective trusts clues, not looks. Remember?"
+ },
+ "C2-1-08": {
+  "rev": 1,
+  "text": "Mr Mayor, you seem to be losing things too..."
+ },
+ "C2-1-09": {
+  "rev": 1,
+  "text": "Well... it happens. But not letters!"
+ },
+ "C2-1-10": {
+  "rev": 2,
+  "text": "Open your Notebook: who, where, and what happened?"
+ },
+ "C2-1-11": {
+  "rev": 1,
+  "text": "The letters might have been hidden. Stolen. Or lost."
+ },
+ "C2-1-12": {
+  "rev": 1,
+  "text": "And where is Stella?"
+ },
+ "C2-1-13": {
+  "rev": 1,
+  "text": "She flew to Honey Pond with some parcels."
+ },
+ "C2-1-B01": {
+  "rev": 1,
+  "text": "Examine the porch"
+ },
+ "C2-1-B02": {
+  "rev": 1,
+  "text": "Visit the Rustles"
+ },
+ "C2-1-B03": {
+  "rev": 1,
+  "text": "Ask the Mayor"
+ },
+ "C2-2-B04": {
+  "rev": 1,
+  "text": "Read the note"
+ },
+ "C2-2-01": {
+  "rev": 1,
+  "text": "Take your Magnifying Glass. Find three strange things."
+ },
+ "C2-2-05": {
+  "rev": 1,
+  "text": "The signature tore off. Who wrote it?"
+ },
+ "C2-2-06": {
+  "rev": 1,
+  "text": "A new clue! I've noted it: an unsigned note."
+ },
+ "C2-3-01": {
+  "rev": 1,
+  "text": "Postmen use a Button Code for important letters."
+ },
+ "C2-3-02": {
+  "rev": 1,
+  "text": "Find a button in the chart. Its letter is next to it."
+ },
+ "C2-3-03": {
+  "rev": 1,
+  "text": "Let's start with the first word. Look at the holes!"
+ },
+ "C2-3-07": {
+  "rev": 1,
+  "text": "The letters weren't lost. They were taken on purpose."
+ },
+ "C2-3-08": {
+  "rev": 1,
+  "text": "And not for the shine. Paper doesn't shine."
+ },
+ "C2-3-09": {
+  "rev": 1,
+  "text": "A motive is the reason why someone did that."
+ },
+ "C2-3-10": {
+  "rev": 1,
+  "text": "To save the letters from rain—that's the motive!"
+ },
+ "C2-3-11": {
+  "rev": 1,
+  "text": "Another clue! I've noted it."
+ },
+ "C2-4-01": {
+  "rev": 1,
+  "text": "Everyone says: mice chew on paper…"
+ },
+ "C2-4-02": {
+  "rev": 1,
+  "text": "Are we in trouble now?"
+ },
+ "C2-4-03": {
+  "rev": 1,
+  "text": "The little mice are upset. Use kind words."
+ },
+ "C2-4-12": {
+  "rev": 1,
+  "text": "These are flags for the anniversary. We made them!"
+ },
+ "C2-4-13": {
+  "rev": 1,
+  "text": "We've been hanging them in the library all morning."
+ },
+ "C2-4-14": {
+  "rev": 1,
+  "text": "We did it with the Mayor. He held the ladder."
+ },
+ "C2-4-15": {
+  "rev": 1,
+  "text": "An alibi is where you were when it happened."
+ },
+ "C2-4-16": {
+  "rev": 1,
+  "text": "The mice have an alibi. The Mayor does too!"
+ },
+ "C2-4-17": {
+  "rev": 1,
+  "text": "And we saw a magpie in the window."
+ },
+ "C2-4-18": {
+  "rev": 1,
+  "text": "She flew to the Old Oak with a bag."
+ },
+ "C2-4-19": {
+  "rev": 1,
+  "text": "Check the burrow. The letters aren't there."
+ },
+ "C2-4-20": {
+  "rev": 1,
+  "text": "A clue! I've noted it... and the flags too."
+ },
+ "C2-5-01": {
+  "rev": 1,
+  "text": "Mr Mayor, where were you this morning?"
+ },
+ "C2-5-02": {
+  "rev": 1,
+  "text": "In the library. Holding a ladder for the mice."
+ },
+ "C2-5-03": {
+  "rev": 1,
+  "text": "I left my bag on the porch. Just for a moment!"
+ },
+ "C2-5-04": {
+  "rev": 1,
+  "text": "Noted. Let's check with the mice."
+ },
+ "C2-6-01": {
+  "rev": 1,
+  "text": "The clues are gathered. What's your theory?"
+ },
+ "C2-6-02": {
+  "rev": 1,
+  "text": "Choose: who, where, and what happened."
+ },
+ "C2-7-01": {
+  "rev": 1,
+  "text": "I heard... they're calling me a thief."
+ },
+ "C2-7-02": {
+  "rev": 1,
+  "text": "We aren't here to scold you, Stella. We want to find out the truth."
+ },
+ "C2-7-03": {
+  "rev": 1,
+  "text": "It was me. I hid the letters in my nest."
+ },
+ "C2-7-04": {
+  "rev": 1,
+  "text": "The wind scattered them down the street. I gathered them up."
+ },
+ "C2-7-05": {
+  "rev": 1,
+  "text": "The clouds were black. But a nest has a roof."
+ },
+ "C2-7-06": {
+  "rev": 1,
+  "text": "Then I flew to the pond and forgot to say."
+ },
+ "C2-7-07": {
+  "rev": 1,
+  "text": "I left a note, but it fell. I'm sorry!"
+ },
+ "C2-7-08": {
+  "rev": 1,
+  "text": "Dry! Every single one!"
+ },
+ "C2-7-09": {
+  "rev": 1,
+  "text": "Stella, please forgive me. I called you a thief."
+ },
+ "C2-7-10": {
+  "rev": 1,
+  "text": "And you too, little mice. I was too quick to judge."
+ },
+ "C2-7-11": {
+  "rev": 1,
+  "text": "Let's look at our false clues."
+ },
+ "C2-7-12": {
+  "rev": 1,
+  "text": "The \"thieving magpie\" is just a story. Stella was saving the letters."
+ },
+ "C2-7-13": {
+  "rev": 1,
+  "text": "The scraps by the burrow were anniversary flags."
+ },
+ "C2-7-14": {
+  "rev": 1,
+  "text": "The Mayor had an alibi: a ladder in the library."
+ },
+ "C2-7-15": {
+  "rev": 1,
+  "text": "Your theory was right, {имя}!"
+ },
+ "C2-7-16": {
+  "rev": 1,
+  "text": "And the motive was kind—to save the letters."
+ },
+ "C2-7-17": {
+  "rev": 1,
+  "text": "I'll make it up to you. Shall we deliver the letters together?"
+ },
+ "C2-7-18": {
+  "rev": 1,
+  "text": "Elementary, little fluff! Case closed!"
+ },
+ "SK-postal": {
+  "rev": 1,
+  "text": "Postman"
+ },
+ "C2-8-01": {
+  "rev": 1,
+  "text": "The house number is the number of button holes."
+ },
+ "C2-8-02": {
+  "rev": 1,
+  "text": "The house number matches the number of holes."
+ },
+ "C2-8-05": {
+  "rev": 1,
+  "text": "Let everyone see: the letters are safe!"
+ },
+ "C2-8-06": {
+  "rev": 1,
+  "text": "It's a Letter Exhibition! Pretty, isn't it?"
+ },
+ "C2-8-07": {
+  "rev": 1,
+  "text": "My invitation is hanging right next to a flag!"
+ },
+ "C2-8-08": {
+  "rev": 1,
+  "text": "Thank you, {имя}! The anniversary will be wonderful."
+ },
+ "C2-9-01": {
+  "rev": 1,
+  "text": "Magpies don't just take anything shiny. Scientists have proven it."
+ },
+ "C2-9-02": {
+  "rev": 2,
+  "text": "Pigeon post used to carry letters. They can always find their way home."
+ },
+ "C2-9-03": {
+  "rev": 1,
+  "text": "Magpies build nests with little twig roofs."
+ },
+ "C2-9-04": {
+  "rev": 1,
+  "text": "Noted in the Encyclopedia! A nest with a roof? How lovely!"
+ },
+ "C2-10-01": {
+  "rev": 1,
+  "text": "The second case is solved, {имя}!"
+ },
+ "C2-10-02": {
+  "rev": 1,
+  "text": "Here is your “Letters Saved” paw badge."
+ },
+ "C2-10-03": {
+  "rev": 1,
+  "text": "And a new rank — Detective’s Assistant!"
+ },
+ "C2-10-04": {
+  "rev": 1,
+  "text": "Shall we hang a poster in the Bureau? We’ll write secret messages!"
+ },
+ "C2-TITLE": {
+  "rev": 1,
+  "text": "The Letters That Flew Away"
+ },
+ "C2-AX-who": {
+  "rev": 1,
+  "text": "Who?"
+ },
+ "C2-AX-where": {
+  "rev": 1,
+  "text": "Where are the letters?"
+ },
+ "C2-AX-porch": {
+  "rev": 1,
+  "text": "Under the post office porch"
+ },
+ "C2-AX-nest": {
+  "rev": 1,
+  "text": "Stella's nest"
+ },
+ "C2-AX-hole": {
+  "rev": 1,
+  "text": "The Rustles' burrow"
+ },
+ "C2-AX-what": {
+  "rev": 1,
+  "text": "What happened?"
+ },
+ "C2-AX-rain": {
+  "rev": 1,
+  "text": "Hide from the rain"
+ },
+ "C2-AX-sparkle": {
+  "rev": 1,
+  "text": "Steal for the sparkle"
+ },
+ "C2-AX-lost": {
+  "rev": 1,
+  "text": "Lost on the way"
+ },
+ "C2-CL-lupa": {
+  "rev": 1,
+  "text": "An unsigned note"
+ },
+ "C2-CL-cipher-nest": {
+  "rev": 1,
+  "text": "Cipher: NEST and RAIN"
+ },
+ "C2-CL-cocoa": {
+  "rev": 1,
+  "text": "Alibi in the library"
+ },
+ "C2-CL-mayor": {
+  "rev": 1,
+  "text": "Mayor Pudding was in the library"
+ },
+ "C2-6-03": {
+  "rev": 1,
+  "text": "That theory didn't work! But let's remember something."
+ },
+ "C2-6-04": {
+  "rev": 1,
+  "text": "The Rustles have an alibi: they were hanging flags."
+ },
+ "C2-6-05": {
+  "rev": 1,
+  "text": "Mayor Pudding was holding a ladder in the library."
+ },
+ "C2-6-06": {
+  "rev": 1,
+  "text": "The note says: letters are in the NEST."
+ },
+ "C2-6-07": {
+  "rev": 1,
+  "text": "There are only party flags in the burrow."
+ },
+ "C2-6-08": {
+  "rev": 1,
+  "text": "The paper doesn't sparkle. But the note mentions RAIN."
+ },
+ "C2-6-09": {
+  "rev": 1,
+  "text": "The letters weren't lost. They were taken on purpose."
+ },
+ "C2-6-10": {
+  "rev": 1,
+  "text": "A great attempt! Let's note it down and think."
+ },
+ "C2-NB-01": {
+  "rev": 1,
+  "text": "A magpie was seen with a bag. It's Stella."
+ },
+ "C2-NB-02": {
+  "rev": 1,
+  "text": "The note leads to a NEST and RAIN."
+ },
+ "C2-H-01": {
+  "rev": 1,
+  "text": "Start at the post office porch. There was a bag."
+ },
+ "C2-H-02": {
+  "rev": 1,
+  "text": "Find the chart on the post office wall. It's a cipher."
+ },
+ "C2-H-03": {
+  "rev": 1,
+  "text": "The Rustles are sad. Maybe we can cheer them up?"
+ },
+ "C2-H-04": {
+  "rev": 1,
+  "text": "Read your Notebook again. Where else is there a question?"
+ },
+ "C2-R-01": {
+  "rev": 1,
+  "text": "A note with buttons! The chart is on the wall."
+ },
+ "C2-R-02": {
+  "rev": 1,
+  "text": "The Rustles are in the library. They need kind words."
+ },
+ "C2-R-03": {
+  "rev": 1,
+  "text": "Who has an alibi? Cross them out in your Notebook."
+ },
+ "C2-2-B01": {
+  "rev": 1,
+  "text": "Fly Agaric Umbrella"
+ },
+ "C2-2-02": {
+  "rev": 1,
+  "text": "The Fly Agaric Umbrella turned inside out. It was windy this morning!"
+ },
+ "C2-2-B02": {
+  "rev": 1,
+  "text": "Black and white feather"
+ },
+ "C2-2-03": {
+  "rev": 1,
+  "text": "A black and white feather. A magpie was here."
+ },
+ "C2-2-B03": {
+  "rev": 1,
+  "text": "Note with buttons"
+ },
+ "C2-2-04": {
+  "rev": 1,
+  "text": "A note! But it uses buttons instead of letters."
+ },
+ "C2-3-05": {
+  "rev": 1,
+  "text": "A NEST! The letters were taken to a NEST!"
+ },
+ "C2-3-06": {
+  "rev": 1,
+  "text": "RAIN! Someone was rushing before the RAIN."
+ },
+ "C2-3-04": {
+  "rev": 1,
+  "text": "Check the holes again. How many are there?"
+ },
+ "C2-3-G01": {
+  "rev": 1,
+  "text": "G: honey circle, one hole"
+ },
+ "C2-3-G02": {
+  "rev": 1,
+  "text": "N: blue square, two holes"
+ },
+ "C2-3-G03": {
+  "rev": 1,
+  "text": "E: pink flower, three holes"
+ },
+ "C2-3-G04": {
+  "rev": 1,
+  "text": "S: green heart, four holes"
+ },
+ "C2-3-G05": {
+  "rev": 1,
+  "text": "R: honey circle, two holes"
+ },
+ "C2-3-G06": {
+  "rev": 1,
+  "text": "A: blue square, three holes"
+ },
+ "C2-3-G07": {
+  "rev": 1,
+  "text": "I: pink flower, four holes"
+ },
+ "C2-3-G08": {
+  "rev": 1,
+  "text": "H: green heart, one hole"
+ },
+ "C2-3-G09": {
+  "rev": 1,
+  "text": "O: honey circle, three holes"
+ },
+ "C2-3-G10": {
+  "rev": 1,
+  "text": "K: blue square, four holes"
+ },
+ "C2-4-B01": {
+  "rev": 1,
+  "text": "We aren't here to scold you"
+ },
+ "C2-4-04": {
+  "rev": 1,
+  "text": "Really? Okay then"
+ },
+ "C2-4-B02": {
+  "rev": 1,
+  "text": "Don't be afraid. We believe you"
+ },
+ "C2-4-05": {
+  "rev": 1,
+  "text": "Thank you! I feel better now"
+ },
+ "C2-4-B03": {
+  "rev": 1,
+  "text": "Why do you need so much paper?"
+ },
+ "C2-4-06": {
+  "rev": 1,
+  "text": "Not about the paper again..."
+ },
+ "C2-4-07": {
+  "rev": 1,
+  "text": "First, let's calm the little ones. Shall we be gentle?"
+ },
+ "C2-4-B04": {
+  "rev": 1,
+  "text": "What have you been doing today?"
+ },
+ "C2-4-08": {
+  "rev": 1,
+  "text": "We'll show you!"
+ },
+ "C2-4-B05": {
+  "rev": 1,
+  "text": "What lovely flags!"
+ },
+ "C2-4-09": {
+  "rev": 1,
+  "text": "These aren't scraps! We'll show you!"
+ },
+ "C2-4-B06": {
+  "rev": 1,
+  "text": "Come on, where are the letters?"
+ },
+ "C2-4-10": {
+  "rev": 1,
+  "text": "We didn't take anything..."
+ },
+ "C2-4-11": {
+  "rev": 1,
+  "text": "The mice are scared. Shall we ask nicely?"
+ },
+ "C2-8-04": {
+  "rev": 1,
+  "text": "Delivered! You're a real postman."
+ },
+ "C2-8-03": {
+  "rev": 1,
+  "text": "Count the holes again. Take your time."
+ },
+ "C2-8-L01": {
+  "rev": 1,
+  "text": "Letter to Toasty"
+ },
+ "C2-8-L02": {
+  "rev": 1,
+  "text": "Letter to Spud"
+ },
+ "C2-8-L03": {
+  "rev": 1,
+  "text": "Letter to the Baker"
+ },
+ "C2-8-B01": {
+  "rev": 1,
+  "text": "House 1",
+  "tts": "House one"
+ },
+ "C2-8-B02": {
+  "rev": 1,
+  "text": "House 2",
+  "tts": "House two"
+ },
+ "C2-8-B03": {
+  "rev": 1,
+  "text": "House 4",
+  "tts": "House four"
+ },
+ "C2-L2-8-B01": {
+  "rev": 1,
+  "text": "House 5",
+  "tts": "House five"
+ },
+ "C2-L2-8-B02": {
+  "rev": 1,
+  "text": "House 6",
+  "tts": "House six"
+ },
+ "GL-alibi-DEF": {
+  "rev": 1,
+  "text": "An alibi is where you were when it happened."
+ },
+ "GL-alibi": {
+  "rev": 1,
+  "text": "Alibi"
+ },
+ "GL-motive-DEF": {
+  "rev": 1,
+  "text": "A motive is the reason why someone did something."
+ },
+ "GL-motive": {
+  "rev": 1,
+  "text": "Motive"
+ },
+ "RW-c2-badge": {
+  "rev": 1,
+  "text": "“Letters Saved” paw badge",
+  "tts": "Letters Saved paw badge"
+ },
+ "RW-c2-sticker-1": {
+  "rev": 1,
+  "text": "“Letters Saved” sticker, one star",
+  "tts": "Letters Saved sticker, one star"
+ },
+ "RW-c2-title-helper": {
+  "rev": 1,
+  "text": "Rank: Detective’s Assistant"
+ },
+ "RW-c2-decor-poster": {
+  "rev": 1,
+  "text": "“Fluffington Post Cipher” poster",
+  "tts": "Fluffington Post Cipher poster"
+ },
+ "RW-c2-activity": {
+  "rev": 1,
+  "text": "“Magnetic Button” card",
+  "tts": "Magnetic Button card"
+ },
+ "ACT-C2-TITLE": {
+  "rev": 1,
+  "text": "Magnetic Button: what will stick?"
+ },
+ "ACT-C2-01": {
+  "rev": 1,
+  "text": "Take a button without sharp edges."
+ },
+ "ACT-C2-02": {
+  "rev": 1,
+  "text": "An adult gives you a tiny magnet."
+ },
+ "ACT-C2-03": {
+  "rev": 1,
+  "text": "Check the spoon, the paperclip, and the pencil."
+ },
+ "ACT-C2-04": {
+  "rev": 1,
+  "text": "What stuck? Draw three icons."
+ },
+ "ACT-C2-S01": {
+  "rev": 1,
+  "text": "Only an adult can hold tiny magnets."
+ },
+ "ACT-C2-S02": {
+  "rev": 1,
+  "text": "Don't bring the magnet near electronics."
+ },
+ "C2-L2-1-01": {
+  "rev": 1,
+  "text": "Bev was carrying a big bundle this morning!"
+ },
+ "C2-L2-1-02": {
+  "rev": 1,
+  "text": "And the hollow in the Old Oak... Oh, that's mine."
+ },
+ "C2-L2-1-03": {
+  "rev": 1,
+  "text": "I keep my nuts there. But the letters are gone! I think."
+ },
+ "C2-L2-1-04": {
+  "rev": 1,
+  "text": "Letters could be hidden, stolen, or lost."
+ },
+ "C2-L2-1-05": {
+  "rev": 1,
+  "text": "Or they could have been cut into bunting!"
+ },
+ "C2-L2-4-B02": {
+  "rev": 1,
+  "text": "Post Office Clock"
+ },
+ "C2-L2-2-01": {
+  "rev": 1,
+  "text": "Use your magnifying glass. Find four strange things."
+ },
+ "C2-L2-3-05": {
+  "rev": 1,
+  "text": "Bunting from old newspapers. Do you see the letters?"
+ },
+ "C2-L2-3-06": {
+  "rev": 1,
+  "text": "Newspaper letters! Not letters, but newspapers."
+ },
+ "C2-L2-3-07": {
+  "rev": 1,
+  "text": "We saw a crow with a bag!"
+ },
+ "C2-L2-3-08": {
+  "rev": 1,
+  "text": "Oh, no. It was black and white. It was a magpie!"
+ },
+ "C2-L2-3-09": {
+  "rev": 1,
+  "text": "Thanks for correcting yourself."
+ },
+ "C2-L2-3-10": {
+  "rev": 1,
+  "text": "The magpie flew to the very top of the oak."
+ },
+ "C2-L2-3-11": {
+  "rev": 1,
+  "text": "To the top? But the hollow is down low..."
+ },
+ "C2-L2-4-01": {
+  "rev": 1,
+  "text": "Button Code"
+ },
+ "C2-L2-4-04": {
+  "rev": 1,
+  "text": "Look, above the post door—a clock with little windows!"
+ },
+ "C2-L2-5-N01": {
+  "rev": 1,
+  "text": "Post Office Clocks"
+ },
+ "C2-L2-5-N02": {
+  "rev": 1,
+  "text": "Put the pictures in order"
+ },
+ "C2-L2-5-01": {
+  "rev": 1,
+  "text": "The post office clocks remember everything."
+ },
+ "C2-L2-5-02": {
+  "rev": 1,
+  "text": "Bev left at eight. The bag was left later."
+ },
+ "C2-L2-5-03": {
+  "rev": 1,
+  "text": "And she had bark, not letters, in her arms."
+ },
+ "C2-L2-5-04": {
+  "rev": 1,
+  "text": "Another clue! I've noted it down."
+ },
+ "C2-L2-7-01": {
+  "rev": 1,
+  "text": "The bunting is from old newspapers, not letters."
+ },
+ "C2-L2-7-02": {
+  "rev": 1,
+  "text": "Bev had bark for the dam in her arms."
+ },
+ "C2-L2-7-03": {
+  "rev": 1,
+  "text": "And the hollow is the Mayor's cupboard. It's only nuts."
+ },
+ "C2-L2-7-04": {
+  "rev": 1,
+  "text": "Forty-three nuts! I counted them."
+ },
+ "C2-L2-8-01": {
+  "rev": 1,
+  "text": "There are two buttons on each letter."
+ },
+ "C2-L2-8-02": {
+  "rev": 1,
+  "text": "Count the holes to find the house number."
+ },
+ "C2-AX-duplo": {
+  "rev": 1,
+  "text": "The Old Oak's hollow"
+ },
+ "C2-AX-flags": {
+  "rev": 1,
+  "text": "Cut out flags"
+ },
+ "C2-CL-cipher-oak": {
+  "rev": 1,
+  "text": "Cipher: OAK and RAIN"
+ },
+ "C2-CL-timeline": {
+  "rev": 1,
+  "text": "Post Office hours"
+ },
+ "C2-L2-6-01": {
+  "rev": 1,
+  "text": "Bev went to the pond before the bag was left."
+ },
+ "C2-L2-6-02": {
+  "rev": 1,
+  "text": "The note says: letters are in the oak."
+ },
+ "C2-L2-6-03": {
+  "rev": 1,
+  "text": "The magpie flew to the top. The hollow is at the bottom."
+ },
+ "C2-L2-6-04": {
+  "rev": 1,
+  "text": "The mice cut the flags from old newspapers."
+ },
+ "C2-L2-2-02": {
+  "rev": 1,
+  "text": "A scrap of newspaper. Did someone cut the paper?"
+ },
+ "C2-NB-05": {
+  "rev": 1,
+  "text": "The timing clears Bev."
+ },
+ "C2-NB-03": {
+  "rev": 1,
+  "text": "The mice and the Mayor have an alibi."
+ },
+ "C2-NB-04": {
+  "rev": 1,
+  "text": "Old newspapers are not letters."
+ },
+ "C2-L2-H-01": {
+  "rev": 1,
+  "text": "Start at the post office porch. The bag was there."
+ },
+ "C2-L2-H-02": {
+  "rev": 1,
+  "text": "Find the chart on the wall. It has the cipher."
+ },
+ "C2-L2-H-03": {
+  "rev": 1,
+  "text": "The mice saw something through the window. Comfort them."
+ },
+ "C2-L2-H-04": {
+  "rev": 1,
+  "text": "The post office clock remembers who left and when."
+ },
+ "C2-L2-H-05": {
+  "rev": 1,
+  "text": "The Oak is big. Where is the nest, and where is the hollow?"
+ },
+ "C2-L2-H-06": {
+  "rev": 1,
+  "text": "Read your Notebook again. Where is there a question?"
+ },
+ "C2-L2-R-01": {
+  "rev": 1,
+  "text": "Buttons... Was I sewing something? No, it's a code!"
+ },
+ "C2-L2-R-02": {
+  "rev": 1,
+  "text": "The mice saw a bird. Or was it me?"
+ },
+ "C2-L2-R-03": {
+  "rev": 1,
+  "text": "The clock above the door is ticking. That's not a coincidence."
+ },
+ "C2-L2-2-B01": {
+  "rev": 1,
+  "text": "Newspaper scrap"
+ },
+ "C2-L2-3-B01": {
+  "rev": 1,
+  "text": "Thank you for trusting us."
+ },
+ "C2-L2-3-01": {
+  "rev": 1,
+  "text": "You are kind. What is there to fear?"
+ },
+ "C2-L2-3-B02": {
+  "rev": 1,
+  "text": "Will you show the flags?"
+ },
+ "C2-L2-3-02": {
+  "rev": 1,
+  "text": "Of course! Look closely."
+ },
+ "C2-L2-3-B03": {
+  "rev": 1,
+  "text": "Flags from letters?"
+ },
+ "C2-L2-3-03": {
+  "rev": 1,
+  "text": "They suspect us again..."
+ },
+ "C2-L2-3-04": {
+  "rev": 1,
+  "text": "Let's ask without suspicion. Shall we try again?"
+ },
+ "C2-L2-4-02": {
+  "rev": 1,
+  "text": "The Oak! The letters were taken to the Old Oak."
+ },
+ "C2-L2-4-03": {
+  "rev": 1,
+  "text": "But there's a nest and a hollow in the tree. Where to?"
+ },
+ "C2-3-G11": {
+  "rev": 1,
+  "text": "A: pink flower, one hole"
+ },
+ "C2-3-G12": {
+  "rev": 1,
+  "text": "R: green heart, two holes"
+ },
+ "C2-3-B02": {
+  "rev": 1,
+  "text": "RAIN"
+ },
+ "C2-L2-5-N03": {
+  "rev": 1,
+  "text": "Look at the hands again"
+ },
+ "C2-8-L04": {
+  "rev": 1,
+  "text": "Letter with two buttons"
+ },
+ "C2-8-L05": {
+  "rev": 1,
+  "text": "Another letter for house five"
+ },
+ "C2-8-L06": {
+  "rev": 1,
+  "text": "Letter for house four"
+ },
+ "C2-8-L07": {
+  "rev": 1,
+  "text": "Letter for house six"
+ },
+ "RW-c2-sticker-2": {
+  "rev": 1,
+  "text": "“Letters Saved” sticker, two stars"
+ },
+ "C2-L3-1-01": {
+  "rev": 1,
+  "text": "And there were lights flashing last night, too!"
+ },
+ "C2-L3-1-02": {
+  "rev": 1,
+  "text": "Flashing lights? That must be Flicker's lanterns."
+ },
+ "C2-L3-4-B01": {
+  "rev": 1,
+  "text": "Ask Flicker"
+ },
+ "C2-L3-2-01": {
+  "rev": 1,
+  "text": "Take your magnifying glass. Find five strange things."
+ },
+ "C2-L3-3-01": {
+  "rev": 1,
+  "text": "We saw a magpie with a bag in the window."
+ },
+ "C2-L3-3-02": {
+  "rev": 1,
+  "text": "She flew towards the Old Oak."
+ },
+ "C2-L3-3-03": {
+  "rev": 1,
+  "text": "We couldn't see where she went in the tree."
+ },
+ "C2-L3-4-01": {
+  "rev": 1,
+  "text": "I was putting out the lights at dawn. Then, sleep!"
+ },
+ "C2-L3-4-02": {
+  "rev": 1,
+  "text": "I saw Bev carrying some paper!"
+ },
+ "C2-L3-4-03": {
+  "rev": 1,
+  "text": "Paper? What kind?"
+ },
+ "C2-L3-4-04": {
+  "rev": 1,
+  "text": "Brown, rough... Oh. It was bark."
+ },
+ "C2-L3-4-05": {
+  "rev": 1,
+  "text": "I was sleepy and made a mistake. Sorry!"
+ },
+ "C2-L3-4-06": {
+  "rev": 1,
+  "text": "Thanks for being honest and correcting yourself."
+ },
+ "C2-L3-5-01": {
+  "rev": 2,
+  "text": "Careful! There are twins here: circles and squares."
+ },
+ "C2-L3-5-02": {
+  "rev": 2,
+  "text": "Look at the shape, colour and holes."
+ },
+ "C2-L3-5-03": {
+  "rev": 1,
+  "text": "Time to head to the Old Oak!"
+ },
+ "C2-L3-5-B01": {
+  "rev": 1,
+  "text": "To the Old Oak"
+ },
+ "C2-L3-6-01": {
+  "rev": 1,
+  "text": "Flicker and Bev left before the bag arrived."
+ },
+ "C2-L3-6-02": {
+  "rev": 1,
+  "text": "Pollen from the lanterns stayed since dawn."
+ },
+ "C2-L3-7-02": {
+  "rev": 1,
+  "text": "The post seals letters with honey wax."
+ },
+ "C2-L3-7-03": {
+  "rev": 1,
+  "text": "Follow the honey scent to find the letters."
+ },
+ "C2-L3-7-01": {
+  "rev": 1,
+  "text": "Let's use our noses again!"
+ },
+ "C2-L3-7-07": {
+  "rev": 1,
+  "text": "A clue! I've noted it... and I'm hungry."
+ },
+ "C2-L3-9-01": {
+  "rev": 1,
+  "text": "Pollen by the porch... from the lanterns at dawn."
+ },
+ "C2-L3-9-02": {
+  "rev": 1,
+  "text": "Sorry for confusing you. I meant the bark."
+ },
+ "C2-L3-9-03": {
+  "rev": 1,
+  "text": "May I light up the Letter Exhibition?"
+ },
+ "C2-L3-10-01": {
+  "rev": 2,
+  "text": "The button shape is the street."
+ },
+ "C2-L3-10-02": {
+  "rev": 1,
+  "text": "Add up the holes to get a house."
+ },
+ "C2-L3-10-03": {
+  "rev": 2,
+  "text": "Honeycomb is Pie Street. Leaf is Park Street."
+ },
+ "C2-AX-booth": {
+  "rev": 1,
+  "text": "Flicker's lantern booth"
+ },
+ "C2-CL-scents": {
+  "rev": 1,
+  "text": "Scent of sealing wax near the nest"
+ },
+ "C2-L3-8-01": {
+  "rev": 1,
+  "text": "Flicker went to sleep before the bag arrived."
+ },
+ "C2-L3-8-02": {
+  "rev": 1,
+  "text": "The hollow smells of nuts, not wax."
+ },
+ "C2-L3-8-03": {
+  "rev": 1,
+  "text": "The note says: letters are on the OAK."
+ },
+ "C2-L3-2-02": {
+  "rev": 1,
+  "text": "Glowing pollen. A firefly was here."
+ },
+ "C2-NB-06": {
+  "rev": 1,
+  "text": "The scent of honey leads to the nest."
+ },
+ "C2-L3-NB-01": {
+  "rev": 1,
+  "text": "Go back to the unsigned note."
+ },
+ "C2-L3-NB-02": {
+  "rev": 1,
+  "text": "Go back to the Button Code."
+ },
+ "C2-L3-NB-03": {
+  "rev": 1,
+  "text": "Go back to the mice's story."
+ },
+ "C2-L3-NB-04": {
+  "rev": 1,
+  "text": "Go back to the post clock."
+ },
+ "C2-L3-NB-05": {
+  "rev": 1,
+  "text": "Go back to the scents by the OAK."
+ },
+ "C2-L3-H-01": {
+  "rev": 1,
+  "text": "Start at the post porch. There was a bag."
+ },
+ "C2-L3-H-02": {
+  "rev": 2,
+  "text": "Look for twins: shape, colour and holes."
+ },
+ "C2-L3-H-03": {
+  "rev": 1,
+  "text": "The post clock remembers who left and when."
+ },
+ "C2-L3-H-04": {
+  "rev": 1,
+  "text": "How does the post seal the letters? Sniff around the OAK."
+ },
+ "C2-L3-H-05": {
+  "rev": 1,
+  "text": "The mice are sad. Start with kind words."
+ },
+ "C2-L3-H-06": {
+  "rev": 1,
+  "text": "Read the Notebook again. Where else is there a question?"
+ },
+ "C2-L3-2-B01": {
+  "rev": 1,
+  "text": "Glowing pollen"
+ },
+ "C2-3-G13": {
+  "rev": 1,
+  "text": "M: honey circle, four holes"
+ },
+ "C2-3-G14": {
+  "rev": 1,
+  "text": "L: blue square, one hole"
+ },
+ "C2-3-G15": {
+  "rev": 1,
+  "text": "B: pink flower, two holes"
+ },
+ "C2-3-G16": {
+  "rev": 1,
+  "text": "G: green heart, three holes"
+ },
+ "C2-L3-7-04": {
+  "rev": 1,
+  "text": "Where does it smell of honey wax?"
+ },
+ "C2-L3-7-05": {
+  "rev": 1,
+  "text": "Nuts and seeds are here. The Mayor's pantry."
+ },
+ "C2-L3-7-06": {
+  "rev": 1,
+  "text": "Honey! The letters are up high, in the nest."
+ },
+ "C2-L3-10-04": {
+  "rev": 2,
+  "text": "First, the badge. Which street?"
+ },
+ "C2-L3-10-B01": {
+  "rev": 1,
+  "text": "Pie Street: honeycombs"
+ },
+ "C2-L3-10-B02": {
+  "rev": 1,
+  "text": "Park Street: leaf"
+ },
+ "C2-8-L08": {
+  "rev": 1,
+  "text": "Pie Street, house four"
+ },
+ "C2-8-L09": {
+  "rev": 1,
+  "text": "Pie Street, house five"
+ },
+ "C2-8-L10": {
+  "rev": 1,
+  "text": "Park Street, house five"
+ },
+ "C2-8-L11": {
+  "rev": 1,
+  "text": "Park Street, house six"
+ },
+ "C2-8-L12": {
+  "rev": 1,
+  "text": "Pie Street, house six"
+ },
+ "RW-c2-sticker-3": {
+  "rev": 1,
+  "text": "“Letters Saved” sticker, three stars"
+ }
+}

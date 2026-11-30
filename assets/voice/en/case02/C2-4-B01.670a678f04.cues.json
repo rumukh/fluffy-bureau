@@ -1,0 +1,43 @@
+{
+ "metadata": {
+  "soundFile": "C2-4-B01.670a678f04.mp3",
+  "duration": 1.384
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.16,
+   "value": "F"
+  },
+  {
+   "start": 0.16,
+   "end": 0.58,
+   "value": "B"
+  },
+  {
+   "start": 0.58,
+   "end": 0.72,
+   "value": "F"
+  },
+  {
+   "start": 0.72,
+   "end": 0.93,
+   "value": "E"
+  },
+  {
+   "start": 0.93,
+   "end": 1.28,
+   "value": "F"
+  },
+  {
+   "start": 1.28,
+   "end": 1.35,
+   "value": "X"
+  }
+ ]
+}

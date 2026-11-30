@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "P2-B03.c1000bb576.mp3",
+  "duration": 0.653
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.17,
+   "value": "A"
+  },
+  {
+   "start": 0.17,
+   "end": 0.58,
+   "value": "B"
+  },
+  {
+   "start": 0.58,
+   "end": 0.61,
+   "value": "X"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "UI-avatar.name.default.a4b4aebda8.mp3",
+  "duration": 0.967
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.25,
+   "value": "B"
+  },
+  {
+   "start": 0.25,
+   "end": 0.32,
+   "value": "C"
+  },
+  {
+   "start": 0.32,
+   "end": 0.88,
+   "value": "B"
+  },
+  {
+   "start": 0.88,
+   "end": 0.92,
+   "value": "X"
+  }
+ ]
+}

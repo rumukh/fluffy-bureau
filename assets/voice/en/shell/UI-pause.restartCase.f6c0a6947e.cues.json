@@ -1,0 +1,43 @@
+{
+ "metadata": {
+  "soundFile": "UI-pause.restartCase.f6c0a6947e.mp3",
+  "duration": 1.306
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.4,
+   "value": "B"
+  },
+  {
+   "start": 0.4,
+   "end": 0.54,
+   "value": "D"
+  },
+  {
+   "start": 0.54,
+   "end": 0.68,
+   "value": "B"
+  },
+  {
+   "start": 0.68,
+   "end": 0.89,
+   "value": "C"
+  },
+  {
+   "start": 0.89,
+   "end": 1.24,
+   "value": "B"
+  },
+  {
+   "start": 1.24,
+   "end": 1.28,
+   "value": "X"
+  }
+ ]
+}

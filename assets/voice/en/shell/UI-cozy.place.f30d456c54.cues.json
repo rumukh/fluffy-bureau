@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "UI-cozy.place.f30d456c54.mp3",
+  "duration": 0.679
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.07,
+   "value": "A"
+  },
+  {
+   "start": 0.07,
+   "end": 0.18,
+   "value": "H"
+  },
+  {
+   "start": 0.18,
+   "end": 0.32,
+   "value": "C"
+  },
+  {
+   "start": 0.32,
+   "end": 0.53,
+   "value": "B"
+  },
+  {
+   "start": 0.53,
+   "end": 0.64,
+   "value": "X"
+  }
+ ]
+}

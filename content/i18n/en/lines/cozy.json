@@ -1,0 +1,279 @@
+{
+ "CZ-pudding-INV": {
+  "rev": 1,
+  "text": "Tea party? I love them! I'll bring some seeds."
+ },
+ "CZ-pudding-S1-01": {
+  "rev": 1,
+  "text": "Do you know why my cheeks are so big?"
+ },
+ "CZ-pudding-S1-02": {
+  "rev": 1,
+  "text": "Hamsters carry food in their cheeks. It's so handy!"
+ },
+ "CZ-pudding-S1-03": {
+  "rev": 1,
+  "text": "Once, I carried a whole handful of sunflower seeds."
+ },
+ "CZ-pudding-S1-04": {
+  "rev": 1,
+  "text": "Then I sneezed, and the seeds flew everywhere!"
+ },
+ "CZ-pudding-S1-05": {
+  "rev": 1,
+  "text": "Now, sunflowers grow all over the square!"
+ },
+ "CZ-tyopa-INV": {
+  "rev": 1,
+  "text": "Coming! I'll bring a piece of blueberry soap as a gift."
+ },
+ "CZ-tyopa-S1-01": {
+  "rev": 1,
+  "text": "I've been making soap since I was little. Grandma taught me."
+ },
+ "CZ-tyopa-S1-02": {
+  "rev": 1,
+  "text": "At first, I only made bubbles."
+ },
+ "CZ-tyopa-S1-03": {
+  "rev": 1,
+  "text": "The bubbles would float right into my neighbours' windows."
+ },
+ "CZ-tyopa-S1-04": {
+  "rev": 1,
+  "text": "The neighbours weren't cross. They said, \"It smells like a party!\""
+ },
+ "CZ-fitilyok-INV": {
+  "rev": 1,
+  "text": "Tea this evening? I'll light up the table!"
+ },
+ "CZ-fitilyok-S1-01": {
+  "rev": 1,
+  "text": "I light the lanterns on Pie Street."
+ },
+ "CZ-fitilyok-S1-02": {
+  "rev": 1,
+  "text": "Every evening, I visit every single one."
+ },
+ "CZ-fitilyok-S1-03": {
+  "rev": 1,
+  "text": "One lantern always goes out first."
+ },
+ "CZ-fitilyok-S1-04": {
+  "rev": 1,
+  "text": "I call him Sonny. He just goes to bed early."
+ },
+ "CZ-kartofan-INV": {
+  "rev": 1,
+  "text": "Coming! I'll bring some fresh carrots for tea."
+ },
+ "CZ-kartofan-S1-01": {
+  "rev": 1,
+  "text": "I plant my garden by touch and smell."
+ },
+ "CZ-kartofan-S1-02": {
+  "rev": 1,
+  "text": "Carrots smell sweet, and dill smells fresh."
+ },
+ "CZ-kartofan-S1-03": {
+  "rev": 1,
+  "text": "Once, I planted tulips instead of onions."
+ },
+ "CZ-kartofan-S1-04": {
+  "rev": 1,
+  "text": "In spring, the whole garden bloomed. It was lovely!"
+ },
+ "CZ-stella-INV": {
+  "rev": 1,
+  "text": "Tea? I'm flying! I'll grab a fresh newspaper too."
+ },
+ "CZ-stella-S1-01": {
+  "rev": 1,
+  "text": "I know every postbox in Fluffington."
+ },
+ "CZ-stella-S1-02": {
+  "rev": 1,
+  "text": "The trickiest letter arrived without an address."
+ },
+ "CZ-stella-S1-03": {
+  "rev": 1,
+  "text": "The envelope only had a drawing. It was a house with a red roof."
+ },
+ "CZ-stella-S1-04": {
+  "rev": 1,
+  "text": "I flew all over town and found that house!"
+ },
+ "CZ-mouse-INV": {
+  "rev": 1,
+  "text": "Can we join you for tea? We'll be very quiet!"
+ },
+ "CZ-mouse-S1-01": {
+  "rev": 1,
+  "text": "There are so many mice in my family."
+ },
+ "CZ-mouse-S1-02": {
+  "rev": 1,
+  "text": "We sleep in one big bed."
+ },
+ "CZ-mouse-S1-03": {
+  "rev": 1,
+  "text": "Whoever tosses and turns tells a story."
+ },
+ "CZ-mouse-S1-04": {
+  "rev": 1,
+  "text": "That's why we have stories every night!"
+ },
+ "CZ-damka-INV": {
+  "rev": 1,
+  "text": "I'd love to! But first, I must check the lighthouse."
+ },
+ "CZ-damka-S1-01": {
+  "rev": 1,
+  "text": "My great-grandmother built the Honey Lighthouse."
+ },
+ "CZ-damka-S1-02": {
+  "rev": 1,
+  "text": "Beavers can build with twigs and mud."
+ },
+ "CZ-damka-S1-03": {
+  "rev": 1,
+  "text": "And I learned how to fix lanterns, too."
+ },
+ "CZ-damka-S1-04": {
+  "rev": 1,
+  "text": "The lighthouse light can be seen from the far shore."
+ },
+ "CZ-pukhlik-INV": {
+  "rev": 1,
+  "text": "Tea? Only in the evening. I sleep during the day."
+ },
+ "CZ-pukhlik-S1-01": {
+  "rev": 1,
+  "text": "I'm learning the night shift, like a real detective."
+ },
+ "CZ-pukhlik-S1-02": {
+  "rev": 1,
+  "text": "The town is quiet at night. The stars are bright."
+ },
+ "CZ-pukhlik-S1-03": {
+  "rev": 1,
+  "text": "I count the lights in the windows. It keeps me awake."
+ },
+ "CZ-pukhlik-S1-04": {
+  "rev": 1,
+  "text": "When a light goes out, I whisper: goodnight."
+ },
+ "SHOP-hat-acorn": {
+  "rev": 1,
+  "text": "Acorn hat"
+ },
+ "SHOP-hat-flower": {
+  "rev": 1,
+  "text": "Flower hat"
+ },
+ "SHOP-hat-beret": {
+  "rev": 1,
+  "text": "Artist beret"
+ },
+ "SHOP-hat-detective": {
+  "rev": 1,
+  "text": "Detective hat"
+ },
+ "SHOP-scarf-stripes": {
+  "rev": 1,
+  "text": "Striped scarf"
+ },
+ "SHOP-scarf-dots": {
+  "rev": 1,
+  "text": "Polka-dot scarf"
+ },
+ "SHOP-scarf-hearts": {
+  "rev": 1,
+  "text": "Heart scarf"
+ },
+ "SHOP-scarf-stars": {
+  "rev": 1,
+  "text": "Starry scarf"
+ },
+ "SHOP-decor-geranium": {
+  "rev": 1,
+  "text": "Geranium pot"
+ },
+ "SHOP-decor-firefly-lamp": {
+  "rev": 1,
+  "text": "Firefly lamp"
+ },
+ "SHOP-decor-rug": {
+  "rev": 1,
+  "text": "Daisy rug"
+ },
+ "SHOP-decor-trophy-shelf": {
+  "rev": 1,
+  "text": "Trophy shelf"
+ },
+ "DS-shelf": {
+  "rev": 1,
+  "text": "On the shelf"
+ },
+ "DS-window": {
+  "rev": 1,
+  "text": "On the window"
+ },
+ "DS-table": {
+  "rev": 1,
+  "text": "On the table"
+ },
+ "DS-floor": {
+  "rev": 1,
+  "text": "On the floor"
+ },
+ "DS-wall": {
+  "rev": 1,
+  "text": "On the wall"
+ },
+ "RANK-intern": {
+  "rev": 1,
+  "text": "Trainee"
+ },
+ "RANK-intern-MSG": {
+  "rev": 1,
+  "text": "Every detective starts as a trainee."
+ },
+ "RANK-helper": {
+  "rev": 1,
+  "text": "Detective's Assistant"
+ },
+ "RANK-helper-MSG": {
+  "rev": 1,
+  "text": "Detective's Assistant! You can read Button Codes now."
+ },
+ "RANK-junior": {
+  "rev": 1,
+  "text": "Junior Detective"
+ },
+ "RANK-junior-MSG": {
+  "rev": 1,
+  "text": "Junior Detective! You're even checking adults fairly."
+ },
+ "CZ-INTRO": {
+  "rev": 1,
+  "text": "“Cosy Day”! Shall we relax and decorate the Bureau?",
+  "tts": "Cosy Day! Shall we relax and decorate the Bureau?"
+ },
+ "CZ-BOUGHT": {
+  "rev": 1,
+  "text": "Great choice! I've noted it down."
+ },
+ "CZ-RETURNED": {
+  "rev": 1,
+  "text": "Returned. Everything is back in the piggy bank."
+ },
+ "CZ-NOT-ENOUGH": {
+  "rev": 1,
+  "text": "Not enough yet. Shall we solve another case?"
+ },
+ "CZ-TEA-THANKS": {
+  "rev": 1,
+  "text": "Lovely tea! Thanks for the company."
+ }
+}

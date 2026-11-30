@@ -2,9 +2,9 @@
 import { createHash } from 'node:crypto';
 import { inspectDeduction, tokenizeWords, validateDeduction } from '@aegis/narrative';
 import type {
-  ContentPack, DeductionCase, Line, ManifestEntry, Step, VoiceManifest,
+  ContentPack, DeductionCase, Line, Locale, ManifestEntry, Step, VoiceManifest,
 } from '../../packages/content/src/schema.ts';
-import { MANIFEST_FORMAT, NAME_PLACEHOLDER, NAME_TTS, PACK_FORMAT, PACK_SCHEMA } from '../../packages/content/src/schema.ts';
+import { MANIFEST_FORMAT, NAME_PLACEHOLDER, NAME_TTS, PACK_FORMAT, PACK_SCHEMA, SOURCE_LOCALE } from '../../packages/content/src/schema.ts';
 import type { AuthoredLine, CaseSource, CozySource, SharedSource, VariantSource } from './dsl.ts';
 import { checkCozy, cozyRefs } from './cozy.ts';
 import { checkBackgrounds, checkCutscenes, cutsceneLines } from './cutscenes.ts';
@@ -59,7 +59,17 @@ export interface BuildOptions {
   /** Asset tier per pack: strict (released), pending (Stage 2 production), skip (preview). */
   tier?: (pack: string) => AssetTier;
   cozy?: CozySource | null;
+  /**
+   * Language of the sources (default: the authored language). Translations skip the checks that
+   * compare Russian text with the PM scripts or look for Russian gendered forms, and must not
+   * contain Cyrillic in anything a child sees or hears.
+   */
+  locale?: Locale;
+  /** Spoken form of {имя} (default «пушинка», Q28). */
+  nameTts?: string;
 }
+
+const CYRILLIC = /[\u0400-\u04FF]/u;
 
 export const sha256 = (s: string) => createHash('sha256').update(s).digest('hex');
 
@@ -146,6 +156,8 @@ function withRevision<T extends { revision: string }>(body: Omit<T, 'revision'>)
 export function build(shared: SharedSource, cases: CaseSource[], genderReview: GenderReview[], opts: BuildOptions = {}): BuildResult {
   const tierOf = opts.tier ?? (() => 'strict' as AssetTier);
   const cozy = opts.cozy ?? null;
+  const source = (opts.locale ?? SOURCE_LOCALE) === SOURCE_LOCALE;
+  const nameTts = opts.nameTts ?? NAME_TTS;
   const ledger = new AssetLedger();
   const issues: Issue[] = [];
   const err = (code: string, where: string, message: string) => issues.push({ level: 'error', code, where, message });
@@ -162,8 +174,8 @@ export function build(shared: SharedSource, cases: CaseSource[], genderReview: G
   }
   const sharedIds = new Set(shared.lines.map((l) => l.id));
 
-  // PM drift and revisions
-  const pm = pmIndex();
+  // PM drift and revisions (the PM scripts are the Russian original; translations keep its revisions)
+  const pm = source ? pmIndex() : new Map<string, never[]>();
   for (const l of allLines) {
     const orig = pm.get(l.id)?.[0];
     const edits = l.changes.filter((c) => c.before !== null);
@@ -174,7 +186,7 @@ export function build(shared: SharedSource, cases: CaseSource[], genderReview: G
       if (edits.length === 0 && l.text !== orig.text) err('PM-DRIFT', l.id, `text differs from PM without a change record: «${l.text}» vs «${orig.text}»`);
       if (edits.length > 0 && edits[0]!.before !== orig.text) err('PM-BEFORE', l.id, `change.before «${edits[0]!.before}» ≠ PM «${orig.text}»`);
       if (edits.length > 0 && l.text === orig.text) err('PM-NOOP', l.id, 'change recorded but text equals PM');
-    } else if (!l.changes.some((c) => c.before === null)) {
+    } else if (source && !l.changes.some((c) => c.before === null)) {
       err('NEW-UNRECORDED', l.id, 'line is not in PM scripts and has no «added» change record');
     }
     if (l.rev !== edits.length + 1) err('REVISION', l.id, `rev ${l.rev} but ${edits.length} recorded edits`);
@@ -200,7 +212,8 @@ export function build(shared: SharedSource, cases: CaseSource[], genderReview: G
     if (['dialogue', 'hint', 'notebook', 'comfort'].includes(l.kind) && ss.length > MAX_SENTENCES) err('SENTENCES-MAX', l.id, `${ss.length} sentences (Q24: 1–3)`);
     if (l.text.split(NAME_PLACEHOLDER).some((part) => /[{}]/.test(part))) err('PLACEHOLDER', l.id, 'unknown placeholder');
     if (l.tts?.includes('{')) err('PLACEHOLDER', l.id, 'placeholder in tts override');
-    for (const f of genderFlags(l.text)) {
+    // Russian gendered forms (R07, D05); English address to the player has no grammatical gender.
+    for (const f of source ? genderFlags(l.text) : []) {
       const key = `${l.id}@${l.rev}`;
       if (reviewed.has(key)) usedReviews.add(key);
       else err('GENDER', l.id, `possible gendered address to the player: «${f.sentence}» (${f.words.join(', ') || 'pattern'}) — fix or review in content/shared/gender-review.ts`);
@@ -443,7 +456,19 @@ export function build(shared: SharedSource, cases: CaseSource[], genderReview: G
       rewards: cozy.rewards, collections: [], activities: [], comfort: [], cutscenes: [], plannedCutscenes: [], notebookPages: [], cozy: cozy.cozy, reserved: [],
     }));
   }
-  for (const l of allLines) if (!usedIds.has(l.id)) warn('UNUSED', l.id, 'line is not referenced by any pack');
+  // Translations cover released packs only, so preview-only lines are expectedly unused there.
+  if (source) for (const l of allLines) if (!usedIds.has(l.id)) warn('UNUSED', l.id, 'line is not referenced by any pack');
+  if (!source) {
+    // Everything a child sees or hears must come from the translation.
+    const script = (where: string, what: string, text: string) => { if (CYRILLIC.test(text.replaceAll(NAME_PLACEHOLDER, ''))) err('I18N-SCRIPT', where, `untranslated ${what} «${text}»`); };
+    for (const l of allLines) if (usedIds.has(l.id)) { script(l.id, 'text', l.text); script(l.id, 'tts', l.tts ?? ''); }
+    for (const s of shared.speakers) script(`speaker ${s.id}`, 'name', s.name);
+    for (const p of packs) {
+      for (const g of p.glossary) [g.word, ...g.forms].forEach((w) => script(`${p.id}: glossary ${g.id}`, 'word', w));
+      for (const a of p.activities) a.allergens.forEach((x) => script(`${p.id}: activity ${a.id}`, 'allergen', x));
+      for (const m of p.minigames) if (m.config.kind === 'cipher') for (const g of m.config.table) script(`${p.id}: ${m.id}`, `glyph ${g.id} letter`, g.letter);
+    }
+  }
   // Cutscene IDs are unique across all packs (E's bundle validator, AEG-ANIM-0006).
   const csSeen = new Map<string, string>();
   for (const c of cases) for (const v of c.variants) for (const cs of v.cutscenes) {
@@ -458,7 +483,7 @@ export function build(shared: SharedSource, cases: CaseSource[], genderReview: G
   // The recorded entry of identical audio comes from the earliest asset tier (released, production,
   // preview), so a line A records now never points at a preview line A has not recorded.
   const rank: Record<AssetTier, number> = { strict: 0, pending: 1, skip: 2 };
-  const ttsOf = (l: { tts?: string; text: string }) => (l.tts ?? l.text).replaceAll(NAME_PLACEHOLDER, NAME_TTS);
+  const ttsOf = (l: { tts?: string; text: string }) => (l.tts ?? l.text).replaceAll(NAME_PLACEHOLDER, nameTts);
   const firstAudio = new Map<string, string>();
   for (const p of [...packs].sort((a, b) => rank[tierOf(a.id)] - rank[tierOf(b.id)])) {
     for (const l of p.lines) if (l.voiced) {

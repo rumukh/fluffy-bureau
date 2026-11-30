@@ -1,0 +1,43 @@
+{
+ "metadata": {
+  "soundFile": "SK-dream-keeper.56a914f65f.mp3",
+  "duration": 1.045
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.26,
+   "value": "B"
+  },
+  {
+   "start": 0.26,
+   "end": 0.34,
+   "value": "A"
+  },
+  {
+   "start": 0.34,
+   "end": 0.54,
+   "value": "B"
+  },
+  {
+   "start": 0.54,
+   "end": 0.62,
+   "value": "A"
+  },
+  {
+   "start": 0.62,
+   "end": 0.96,
+   "value": "E"
+  },
+  {
+   "start": 0.96,
+   "end": 1.0,
+   "value": "X"
+  }
+ ]
+}

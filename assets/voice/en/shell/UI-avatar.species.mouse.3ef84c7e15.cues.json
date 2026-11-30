@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "UI-avatar.species.mouse.3ef84c7e15.mp3",
+  "duration": 0.888
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.18,
+   "value": "A"
+  },
+  {
+   "start": 0.18,
+   "end": 0.4,
+   "value": "D"
+  },
+  {
+   "start": 0.4,
+   "end": 0.54,
+   "value": "E"
+  },
+  {
+   "start": 0.54,
+   "end": 0.82,
+   "value": "B"
+  },
+  {
+   "start": 0.82,
+   "end": 0.86,
+   "value": "X"
+  }
+ ]
+}

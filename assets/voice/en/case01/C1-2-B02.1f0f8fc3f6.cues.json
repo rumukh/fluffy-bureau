@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "C1-2-B02.1f0f8fc3f6.mp3",
+  "duration": 0.758
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.08,
+   "value": "A"
+  },
+  {
+   "start": 0.08,
+   "end": 0.21,
+   "value": "D"
+  },
+  {
+   "start": 0.21,
+   "end": 0.28,
+   "value": "C"
+  },
+  {
+   "start": 0.28,
+   "end": 0.7,
+   "value": "B"
+  },
+  {
+   "start": 0.7,
+   "end": 0.71,
+   "value": "X"
+  }
+ ]
+}

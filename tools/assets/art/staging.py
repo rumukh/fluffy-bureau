@@ -221,6 +221,13 @@ STICKERS = {  # prop.<id>-1/2/3 with one to three stars under the sticker
     "prop.sticker-beacon": "props/sticker-lighthouse.png",
     "prop.sticker-jam-c4": "props/sticker-jam.png",
 }
+# Props with lettering, translated: rig ID -> {locale: master}. A translation is drawn into a copy of
+# the base atlas image at the same place (same crop, scale and frame), so the base rig and atlas
+# document serve every language; the app swaps only the image (assets/manifest.json `locales`).
+LOCALIZED = {
+    "prop.c2-cipher-poster": {"en": "props/cipher-poster-en.png"},
+    "prop.title-card": {"en": "props/title-card-c1-en.png"},
+}
 
 
 def pick(rel: str) -> Path:
@@ -233,12 +240,35 @@ def pick(rel: str) -> Path:
     raise FileNotFoundError(p)
 
 
+def localized_atlas(rid: str, base_rel: str, width: int, locale: str, local_rel: str) -> None:
+    """Write `<rid>.<locale>.atlas.webp`: the translated master cropped and scaled exactly like the base."""
+    base = Image.open(pick(base_rel)).convert("RGBA")
+    box = base.getchannel("A").point(lambda v: 0 if v < 10 else v).getbbox()
+    local = Image.open(pick(local_rel)).convert("RGBA")
+    if local.size != base.size:
+        local = local.resize(base.size, Image.LANCZOS)
+    im = fit(local.crop(box), width=width)
+    d = OUT / "props" / rid
+    doc = json.loads((d / f"{rid}.atlas.json").read_text(encoding="utf-8"))
+    (name, fr), = ((k, v) for k, v in doc["frames"].items() if k != "body.anchor")
+    if (im.width, im.height) != (fr["w"], fr["h"]) and (im.width > fr["w"] or im.height > fr["h"]):
+        raise ValueError(f"{rid}.{locale}: {im.size} does not fit frame {name} {fr['w']}x{fr['h']}")
+    atlas = Image.new("RGBA", (doc["width"], doc["height"]), (0, 0, 0, 0))
+    atlas.paste(im, (fr["x"] + (fr["w"] - im.width) // 2, fr["y"] + fr["h"] - im.height))
+    atlas.save(d / f"{rid}.{locale}.atlas.webp", "WEBP", quality=90, method=6, exact=True)
+
+
 def write_props() -> dict[str, list[str]]:
     sources: dict[str, list[str]] = {}
     for rid, (variants, default, pivot, *vpart) in PROPS.items():
         ims = {n: fit(trimmed(pick(rel)), width=w) for n, (rel, w) in variants.items()}
         puppet(rid, ims, default, OUT / "props" / rid, pivot, vpart[0] if vpart else None)
         sources[rid] = [rel for rel, _ in variants.values()]
+        for locale, local_rel in LOCALIZED.get(rid, {}).items():
+            (base_rel, w), = variants.values()
+            if (MASTERS / local_rel).exists():
+                localized_atlas(rid, base_rel, w, locale, local_rel)
+                sources[f"{rid}.{locale}"] = [local_rel]
     sticker = fit(trimmed(pick("props/sticker-pie.png")), width=300)
     puppet("prop.sticker-pie", {"1": stars(sticker, 1), "2": stars(sticker, 2), "3": stars(sticker, 3)}, "1",
            OUT / "props" / "prop.sticker-pie", "center", "stars")

@@ -1,0 +1,93 @@
+{
+ "metadata": {
+  "soundFile": "ACT-C2-04.b373475bc5.mp3",
+  "duration": 3.422
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.13,
+   "value": "F"
+  },
+  {
+   "start": 0.13,
+   "end": 0.2,
+   "value": "B"
+  },
+  {
+   "start": 0.2,
+   "end": 0.36,
+   "value": "X"
+  },
+  {
+   "start": 0.36,
+   "end": 0.59,
+   "value": "B"
+  },
+  {
+   "start": 0.59,
+   "end": 0.66,
+   "value": "F"
+  },
+  {
+   "start": 0.66,
+   "end": 0.73,
+   "value": "B"
+  },
+  {
+   "start": 0.73,
+   "end": 1.64,
+   "value": "X"
+  },
+  {
+   "start": 1.64,
+   "end": 1.74,
+   "value": "B"
+  },
+  {
+   "start": 1.74,
+   "end": 2.02,
+   "value": "E"
+  },
+  {
+   "start": 2.02,
+   "end": 2.57,
+   "value": "B"
+  },
+  {
+   "start": 2.57,
+   "end": 2.66,
+   "value": "C"
+  },
+  {
+   "start": 2.66,
+   "end": 2.8,
+   "value": "B"
+  },
+  {
+   "start": 2.8,
+   "end": 3.03,
+   "value": "D"
+  },
+  {
+   "start": 3.03,
+   "end": 3.17,
+   "value": "C"
+  },
+  {
+   "start": 3.17,
+   "end": 3.31,
+   "value": "B"
+  },
+  {
+   "start": 3.31,
+   "end": 3.39,
+   "value": "X"
+  }
+ ]
+}

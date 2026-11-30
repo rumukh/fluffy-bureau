@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "UI-difficulty.3.c16690d450.mp3",
+  "duration": 0.627
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.07,
+   "value": "X"
+  },
+  {
+   "start": 0.07,
+   "end": 0.24,
+   "value": "D"
+  },
+  {
+   "start": 0.24,
+   "end": 0.28,
+   "value": "C"
+  },
+  {
+   "start": 0.28,
+   "end": 0.54,
+   "value": "B"
+  },
+  {
+   "start": 0.54,
+   "end": 0.58,
+   "value": "X"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "metadata": {
+  "soundFile": "CZ-fitilyok-S1-02.2656396d41.mp3",
+  "duration": 3.37
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.08,
+   "value": "X"
+  },
+  {
+   "start": 0.08,
+   "end": 0.19,
+   "value": "C"
+  },
+  {
+   "start": 0.19,
+   "end": 0.33,
+   "value": "G"
+  },
+  {
+   "start": 0.33,
+   "end": 0.82,
+   "value": "B"
+  },
+  {
+   "start": 0.82,
+   "end": 0.89,
+   "value": "G"
+  },
+  {
+   "start": 0.89,
+   "end": 1.31,
+   "value": "B"
+  },
+  {
+   "start": 1.31,
+   "end": 1.39,
+   "value": "C"
+  },
+  {
+   "start": 1.39,
+   "end": 1.46,
+   "value": "B"
+  },
+  {
+   "start": 1.46,
+   "end": 1.53,
+   "value": "G"
+  },
+  {
+   "start": 1.53,
+   "end": 2.07,
+   "value": "B"
+  },
+  {
+   "start": 2.07,
+   "end": 2.19,
+   "value": "C"
+  },
+  {
+   "start": 2.19,
+   "end": 2.33,
+   "value": "G"
+  },
+  {
+   "start": 2.33,
+   "end": 3.03,
+   "value": "B"
+  },
+  {
+   "start": 3.03,
+   "end": 3.17,
+   "value": "F"
+  },
+  {
+   "start": 3.17,
+   "end": 3.31,
+   "value": "C"
+  },
+  {
+   "start": 3.31,
+   "end": 3.32,
+   "value": "X"
+  }
+ ]
+}

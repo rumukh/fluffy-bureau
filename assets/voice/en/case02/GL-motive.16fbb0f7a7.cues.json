@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "GL-motive.16fbb0f7a7.mp3",
+  "duration": 0.705
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.17,
+   "value": "A"
+  },
+  {
+   "start": 0.17,
+   "end": 0.24,
+   "value": "E"
+  },
+  {
+   "start": 0.24,
+   "end": 0.51,
+   "value": "B"
+  },
+  {
+   "start": 0.51,
+   "end": 0.58,
+   "value": "G"
+  },
+  {
+   "start": 0.58,
+   "end": 0.66,
+   "value": "X"
+  }
+ ]
+}

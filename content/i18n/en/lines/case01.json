@@ -1,0 +1,1349 @@
+{
+ "C1-1-01": {
+  "rev": 1,
+  "text": "Oh no! My blueberry pie is gone!"
+ },
+ "C1-1-02": {
+  "rev": 1,
+  "text": "I baked it for the festival."
+ },
+ "C1-1-03": {
+  "rev": 1,
+  "text": "I left the box on the bench. I turned away for a second..."
+ },
+ "C1-1-04": {
+  "rev": 1,
+  "text": "And now the pie is gone!"
+ },
+ "C1-1-05": {
+  "rev": 1,
+  "text": "Calm down, Mr Mayor. The Bureau will solve this.",
+  "tts": "Calm down, Mister Mayor. The Bureau will solve this."
+ },
+ "C1-1-06": {
+  "rev": 1,
+  "text": "It was Toasty! I saw him this morning."
+ },
+ "C1-1-07": {
+  "rev": 1,
+  "text": "Raccoons are always carrying things off!"
+ },
+ "C1-1-08": {
+  "rev": 1,
+  "text": "Let's not rush, little fluff."
+ },
+ "C1-1-09": {
+  "rev": 1,
+  "text": "A detective trusts clues, not looks."
+ },
+ "C1-1-10": {
+  "rev": 1,
+  "text": "A clue is a trace that tells the truth."
+ },
+ "C1-1-11": {
+  "rev": 1,
+  "text": "Noted! I think..."
+ },
+ "C1-1-12": {
+  "rev": 1,
+  "text": "Mr Mayor, who was on the street this morning?",
+  "tts": "Mister Mayor, who was on the street this morning?"
+ },
+ "C1-1-13": {
+  "rev": 1,
+  "text": "Toasty was walking to the soap shop. Spud was carrying seedlings."
+ },
+ "C1-1-14": {
+  "rev": 1,
+  "text": "And me, of course."
+ },
+ "C1-1-15": {
+  "rev": 1,
+  "text": "Open your Notebook. It has three questions now."
+ },
+ "C1-1-16": {
+  "rev": 1,
+  "text": "Who? Where is the pie? What happened?"
+ },
+ "C1-1-17": {
+  "rev": 1,
+  "text": "Someone might have eaten it. Or hidden it."
+ },
+ "C1-1-18": {
+  "rev": 1,
+  "text": "Or they might have mixed it up with something."
+ },
+ "C1-1-19": {
+  "rev": 1,
+  "text": "Here are three magic yarn balls."
+ },
+ "C1-1-20": {
+  "rev": 1,
+  "text": "Pull a thread, and I'll show you where to go."
+ },
+ "C1-1-B01": {
+  "rev": 1,
+  "text": "Examine the bench"
+ },
+ "C1-1-B02": {
+  "rev": 1,
+  "text": "Comfort Toasty"
+ },
+ "C1-1-B03": {
+  "rev": 1,
+  "text": "Ask the Mayor"
+ },
+ "C1-2-B01": {
+  "rev": 1,
+  "text": "Follow the tracks"
+ },
+ "C1-2-01": {
+  "rev": 1,
+  "text": "Use your magnifying glass. Find three strange things."
+ },
+ "C1-2-05": {
+  "rev": 1,
+  "text": "There are seedlings inside, not a pie."
+ },
+ "C1-2-06": {
+  "rev": 1,
+  "text": "Someone left their box instead!"
+ },
+ "C1-2-07": {
+  "rev": 1,
+  "text": "A new clue! I've noted it: a box was left."
+ },
+ "C1-3-01": {
+  "rev": 1,
+  "text": "Do you think it was me too?"
+ },
+ "C1-3-02": {
+  "rev": 1,
+  "text": "Everyone is looking at my paws..."
+ },
+ "C1-3-03": {
+  "rev": 1,
+  "text": "Toasty is upset. Use some kindness hearts."
+ },
+ "C1-3-12": {
+  "rev": 1,
+  "text": "My paws are blue from the soap."
+ },
+ "C1-3-13": {
+  "rev": 1,
+  "text": "I'm making blueberry soap for the feast."
+ },
+ "C1-3-14": {
+  "rev": 1,
+  "text": "I've been here all morning. Ask Flicker!"
+ },
+ "C1-3-15": {
+  "rev": 1,
+  "text": "It's true! I shone on him all morning."
+ },
+ "C1-3-16": {
+  "rev": 1,
+  "text": "A witness is someone who saw everything."
+ },
+ "C1-3-17": {
+  "rev": 1,
+  "text": "Flicker is our witness. Toasty is innocent."
+ },
+ "C1-3-18": {
+  "rev": 1,
+  "text": "Look in the cauldron. The pie isn't here."
+ },
+ "C1-3-19": {
+  "rev": 1,
+  "text": "Someone walked past with a box this morning."
+ },
+ "C1-3-20": {
+  "rev": 1,
+  "text": "They walked slowly and kept squinting."
+ },
+ "C1-3-21": {
+  "rev": 1,
+  "text": "Squinting? Perhaps they couldn't see very well..."
+ },
+ "C1-3-22": {
+  "rev": 1,
+  "text": "Another clue! I've noted it."
+ },
+ "C1-4-01": {
+  "rev": 1,
+  "text": "Mr Mayor, what's in your cheeks?",
+  "tts": "Mister Mayor, what's in your cheeks?"
+ },
+ "C1-4-02": {
+  "rev": 1,
+  "text": "Seeds for the party! Here, look."
+ },
+ "C1-4-03": {
+  "rev": 1,
+  "text": "The pie won't fit in my cheeks. It's huge!"
+ },
+ "C1-4-04": {
+  "rev": 1,
+  "text": "Noted: only seeds in the cheeks."
+ },
+ "C1-5-01": {
+  "rev": 1,
+  "text": "Match the track to the cards. Whose paw is it?"
+ },
+ "C1-5-05": {
+  "rev": 1,
+  "text": "Look out the window. There's the Mayor's box!"
+ },
+ "C1-5-06": {
+  "rev": 2,
+  "text": "You can see the pie in the box. It's untouched!"
+ },
+ "C1-5-07": {
+  "rev": 1,
+  "text": "A clue! I've noted it... definitely noted it."
+ },
+ "C1-6-01": {
+  "rev": 1,
+  "text": "The clues are gathered. Time to build a theory."
+ },
+ "C1-6-02": {
+  "rev": 1,
+  "text": "A theory is our guess of what happened."
+ },
+ "C1-6-03": {
+  "rev": 1,
+  "text": "Pick in your Notebook: who, where, and what happened."
+ },
+ "C1-6-04": {
+  "rev": 1,
+  "text": "Then we'll invite our suspect for a talk."
+ },
+ "C1-7-01": {
+  "rev": 1,
+  "text": "Guests? Oh, I can't see you very well."
+ },
+ "C1-7-02": {
+  "rev": 1,
+  "text": "Spud, have a sniff of this box."
+ },
+ "C1-7-03": {
+  "rev": 1,
+  "text": "It smells like blueberries... This isn't my seedlings!"
+ },
+ "C1-7-04": {
+  "rev": 1,
+  "text": "The boxes look the same. I put my..."
+ },
+ "C1-7-05": {
+  "rev": 1,
+  "text": "I took the wrong one. I mixed them up!"
+ },
+ "C1-7-06": {
+  "rev": 1,
+  "text": "Mr Mayor, please forgive me!"
+ },
+ "C1-7-07": {
+  "rev": 1,
+  "text": "It's alright, Spud. It was an accident."
+ },
+ "C1-7-08": {
+  "rev": 1,
+  "text": "Oh... I was carrying it sideways."
+ },
+ "C1-7-09": {
+  "rev": 1,
+  "text": "I'll make it up to you. I'll bring fresh blueberries!"
+ },
+ "C1-7-10": {
+  "rev": 1,
+  "text": "Now, let's look at our false clues."
+ },
+ "C1-7-11": {
+  "rev": 1,
+  "text": "Toasty's blue paw prints are from blueberry soap."
+ },
+ "C1-7-12": {
+  "rev": 1,
+  "text": "The Mayor has seeds in his cheeks for the party."
+ },
+ "C1-7-13": {
+  "rev": 1,
+  "text": "And Toasty was only a suspect because of his looks."
+ },
+ "C1-7-14": {
+  "rev": 1,
+  "text": "Don't judge by looks, little fluff. Judge by clues."
+ },
+ "C1-7-14a": {
+  "rev": 1,
+  "text": "Your theory was right! Well done."
+ },
+ "C1-7-14b": {
+  "rev": 1,
+  "text": "And thanks to our witness, Flicker!"
+ },
+ "C1-7-15": {
+  "rev": 1,
+  "text": "Toasty, I am sorry. I was too hasty."
+ },
+ "C1-7-16": {
+  "rev": 1,
+  "text": "It's okay! Shall we bake a new pie together?"
+ },
+ "C1-7-17": {
+  "rev": 1,
+  "text": "Elementary, little fluff! Case closed!"
+ },
+ "C1-8-01": {
+  "rev": 1,
+  "text": "My recipe! Help me measure everything correctly."
+ },
+ "C1-8-07": {
+  "rev": 1,
+  "text": "It smells like my soap! Only tastier."
+ },
+ "C1-8-08": {
+  "rev": 1,
+  "text": "The best pie in Fluffington! Thank you, {имя}!"
+ },
+ "C1-9-01": {
+  "rev": 1,
+  "text": "Moles cannot see very well. But they have amazing noses!"
+ },
+ "C1-9-02": {
+  "rev": 1,
+  "text": "Blueberries are forest berries. They grow on low bushes."
+ },
+ "C1-9-03": {
+  "rev": 1,
+  "text": "Raccoons often wet their paws. It helps them feel things better."
+ },
+ "C1-9-04": {
+  "rev": 1,
+  "text": "I've added that to the Encyclopedia! I won't forget."
+ },
+ "C1-10-01": {
+  "rev": 1,
+  "text": "Our first case is solved, {имя}!"
+ },
+ "C1-10-02": {
+  "rev": 1,
+  "text": "Here is your \"Pie Found\" paw badge."
+ },
+ "C1-10-03": {
+  "rev": 1,
+  "text": "The Bureau is yours now, too. Make it your own!"
+ },
+ "C1-10-04": {
+  "rev": 1,
+  "text": "Shall we get a basket of blueberries? I know a spot!"
+ },
+ "C1-TITLE": {
+  "rev": 1,
+  "text": "The Pie That Wasn't There"
+ },
+ "C1-AX-who": {
+  "rev": 1,
+  "text": "Who?"
+ },
+ "C1-AX-where": {
+  "rev": 1,
+  "text": "Where is the pie now?"
+ },
+ "C1-AX-bakery": {
+  "rev": 1,
+  "text": "The Baker"
+ },
+ "C1-AX-soap": {
+  "rev": 1,
+  "text": "Toasty's Soap Shop"
+ },
+ "C1-AX-shed": {
+  "rev": 1,
+  "text": "Spud's Shed"
+ },
+ "C1-AX-what": {
+  "rev": 1,
+  "text": "What happened?"
+ },
+ "C1-AX-eaten": {
+  "rev": 1,
+  "text": "Ate the pie"
+ },
+ "C1-AX-mixed": {
+  "rev": 1,
+  "text": "Mixed up the boxes"
+ },
+ "C1-AX-cheeks": {
+  "rev": 1,
+  "text": "Hid it in his cheeks"
+ },
+ "C1-CL-lupa": {
+  "rev": 1,
+  "text": "A strange seedling box"
+ },
+ "C1-CL-cocoa": {
+  "rev": 1,
+  "text": "Witness Flicker"
+ },
+ "C1-CL-tracks": {
+  "rev": 1,
+  "text": "Mole tracks to the shed"
+ },
+ "C1-CL-mayor": {
+  "rev": 1,
+  "text": "Seeds in the Mayor's cheeks"
+ },
+ "C1-6-05": {
+  "rev": 1,
+  "text": "That theory didn't work! But let's remember something else."
+ },
+ "C1-6-06": {
+  "rev": 1,
+  "text": "Witness Flicker saw Toasty all morning."
+ },
+ "C1-6-07": {
+  "rev": 1,
+  "text": "The tracks by the bench are mole tracks. They aren't hamster tracks."
+ },
+ "C1-6-08": {
+  "rev": 1,
+  "text": "We saw the Mayor's box in the shed window."
+ },
+ "C1-6-09": {
+  "rev": 1,
+  "text": "Toasty showed us the cauldron. The pie isn't there."
+ },
+ "C1-6-10": {
+  "rev": 2,
+  "text": "The pie is visible in the box window. It wasn't eaten."
+ },
+ "C1-6-11": {
+  "rev": 1,
+  "text": "The pie is in the shed, not in any cheeks!"
+ },
+ "C1-6-12": {
+  "rev": 1,
+  "text": "Great attempt! Let's write that down and think."
+ },
+ "C1-NB-01": {
+  "rev": 1,
+  "text": "Mole tracks lead from the bench to the shed."
+ },
+ "C1-NB-02": {
+  "rev": 1,
+  "text": "The pie wasn't eaten or hidden. The boxes were mixed up!"
+ },
+ "C1-H-01": {
+  "rev": 1,
+  "text": "Look at the bench. The Mayor's pie was there."
+ },
+ "C1-H-02": {
+  "rev": 1,
+  "text": "There are tracks by the bench. Follow them!"
+ },
+ "C1-H-03": {
+  "rev": 1,
+  "text": "Visit the soap shop. Toasty needs some kind words."
+ },
+ "C1-H-04": {
+  "rev": 1,
+  "text": "All the clues are collected! Open your Notebook and build a theory."
+ },
+ "C1-H-05": {
+  "rev": 1,
+  "text": "Let's re-read the Notebook. Where is our question?"
+ },
+ "C1-R-01": {
+  "rev": 1,
+  "text": "The bench! The pie was on the bench. Look at it!"
+ },
+ "C1-R-02": {
+  "rev": 1,
+  "text": "I remember! There were tracks by the bench. Follow them!"
+ },
+ "C1-R-03": {
+  "rev": 1,
+  "text": "Toasty is sad in the soap shop. Please cheer him up."
+ },
+ "C1-R-04": {
+  "rev": 1,
+  "text": "All the clues are collected! Pick a theory and tap Invite for a talk."
+ },
+ "C1-R-05": {
+  "rev": 1,
+  "text": "Let's look in the Notebook together. What did we write down?"
+ },
+ "C1-2-B02": {
+  "rev": 1,
+  "text": "Box"
+ },
+ "C1-2-02": {
+  "rev": 1,
+  "text": "The box is just like the Mayor's!"
+ },
+ "C1-2-B03": {
+  "rev": 1,
+  "text": "Clumps of soil"
+ },
+ "C1-2-03": {
+  "rev": 1,
+  "text": "Clumps of soil. Fresh and still damp."
+ },
+ "C1-2-B04": {
+  "rev": 1,
+  "text": "Paw print"
+ },
+ "C1-2-04": {
+  "rev": 1,
+  "text": "A wide paw print. Where does it lead?"
+ },
+ "C1-3-B01": {
+  "rev": 1,
+  "text": "We just want to find out."
+ },
+ "C1-3-04": {
+  "rev": 1,
+  "text": "Really? Okay then."
+ },
+ "C1-3-B02": {
+  "rev": 1,
+  "text": "I believe you're kind"
+ },
+ "C1-3-05": {
+  "rev": 1,
+  "text": "Thank you. I feel better now."
+ },
+ "C1-3-B03": {
+  "rev": 1,
+  "text": "Confess, is it you?"
+ },
+ "C1-3-06": {
+  "rev": 1,
+  "text": "Oh... that makes me sad."
+ },
+ "C1-3-07": {
+  "rev": 1,
+  "text": "Shall we try being gentler?"
+ },
+ "C1-3-B04": {
+  "rev": 1,
+  "text": "Show us what you're making?"
+ },
+ "C1-3-08": {
+  "rev": 1,
+  "text": "Of course! Look!"
+ },
+ "C1-3-B05": {
+  "rev": 1,
+  "text": "Can I sit with you?"
+ },
+ "C1-3-09": {
+  "rev": 1,
+  "text": "Sit down. It's warm and smells of blueberries."
+ },
+ "C1-3-B06": {
+  "rev": 1,
+  "text": "Why are the paws blue?"
+ },
+ "C1-3-10": {
+  "rev": 1,
+  "text": "You're thinking about the pie too..."
+ },
+ "C1-3-11": {
+  "rev": 1,
+  "text": "Let's calm our friend first. Try another way?"
+ },
+ "C1-5-B01": {
+  "rev": 1,
+  "text": "Raccoon: a paw like a little hand"
+ },
+ "C1-5-02": {
+  "rev": 1,
+  "text": "A raccoon's paw is like a little hand. Shall we compare more?"
+ },
+ "C1-5-B02": {
+  "rev": 1,
+  "text": "Hamster: a small round paw"
+ },
+ "C1-5-03": {
+  "rev": 1,
+  "text": "This track is too big for a hamster."
+ },
+ "C1-5-B03": {
+  "rev": 1,
+  "text": "Mole: a wide spade-like paw with claws"
+ },
+ "C1-5-04": {
+  "rev": 1,
+  "text": "A spade-like paw! Only a mole digs like that."
+ },
+ "C1-8-B01": {
+  "rev": 1,
+  "text": "A whole cup"
+ },
+ "C1-8-B02": {
+  "rev": 1,
+  "text": "Half a cup"
+ },
+ "C1-8-B03": {
+  "rev": 1,
+  "text": "A spoonful"
+ },
+ "C1-8-02": {
+  "rev": 1,
+  "text": "You need two cups of flour."
+ },
+ "C1-8-03": {
+  "rev": 1,
+  "text": "Half a cup of sugar."
+ },
+ "C1-8-04": {
+  "rev": 1,
+  "text": "A whole cup of blueberries. Fresh from the forest!"
+ },
+ "C1-8-05": {
+  "rev": 1,
+  "text": "Oh, that's too much! Let's scoop some out and try again."
+ },
+ "C1-8-06": {
+  "rev": 1,
+  "text": "Not enough! Shall we add a little more?"
+ },
+ "GL-evidence-DEF": {
+  "rev": 1,
+  "text": "A clue is a trace that tells the truth."
+ },
+ "GL-evidence": {
+  "rev": 1,
+  "text": "Clue"
+ },
+ "GL-witness-DEF": {
+  "rev": 1,
+  "text": "A witness is someone who saw everything."
+ },
+ "GL-witness": {
+  "rev": 1,
+  "text": "Witness"
+ },
+ "GL-version-DEF": {
+  "rev": 1,
+  "text": "A theory is our guess of what happened."
+ },
+ "GL-version": {
+  "rev": 1,
+  "text": "Theory"
+ },
+ "ACT-C1-TITLE": {
+  "rev": 1,
+  "text": "Mayor Pudding's Pie Recipe"
+ },
+ "ACT-C1-01": {
+  "rev": 1,
+  "text": "Ask an adult to bake a pie with you."
+ },
+ "ACT-C1-02": {
+  "rev": 1,
+  "text": "You need two cups of flour. And half a cup of sugar."
+ },
+ "ACT-C1-03": {
+  "rev": 1,
+  "text": "Another cup of blueberries and a cup of kefir."
+ },
+ "ACT-C1-04": {
+  "rev": 1,
+  "text": "Two more eggs and fifty grams of butter."
+ },
+ "ACT-C1-05": {
+  "rev": 1,
+  "text": "A teaspoon of baking powder and a pinch of salt."
+ },
+ "ACT-C1-06": {
+  "rev": 1,
+  "text": "You can add a spoonful of honey."
+ },
+ "ACT-C1-07": {
+  "rev": 1,
+  "text": "Our cup is two hundred millilitres."
+ },
+ "ACT-C1-08": {
+  "rev": 1,
+  "text": "An adult melts the butter. Let it cool."
+ },
+ "ACT-C1-09": {
+  "rev": 1,
+  "text": "Whisk the eggs and sugar together."
+ },
+ "ACT-C1-10": {
+  "rev": 1,
+  "text": "Add the kefir, butter, honey and salt. Mix it all."
+ },
+ "ACT-C1-11": {
+  "rev": 1,
+  "text": "Mix the flour and baking powder. Pour it into the batter."
+ },
+ "ACT-C1-12": {
+  "rev": 1,
+  "text": "Stir with a spoon until the lumps are gone."
+ },
+ "ACT-C1-13": {
+  "rev": 1,
+  "text": "Gently fold in the blueberries."
+ },
+ "ACT-C1-14": {
+  "rev": 1,
+  "text": "An adult greases the tin and pours in the batter."
+ },
+ "ACT-C1-15": {
+  "rev": 1,
+  "text": "An adult puts the pie in at 180 degrees.",
+  "tts": "An adult puts the pie in at one hundred and eighty degrees."
+ },
+ "ACT-C1-16": {
+  "rev": 1,
+  "text": "The pie bakes for 35 to 40 minutes.",
+  "tts": "The pie bakes for thirty-five to forty minutes."
+ },
+ "ACT-C1-17": {
+  "rev": 1,
+  "text": "An adult checks the pie with a wooden skewer. If it's dry, it's ready!"
+ },
+ "ACT-C1-18": {
+  "rev": 1,
+  "text": "An adult takes out the hot tin. The pie is cooling."
+ },
+ "ACT-C1-19": {
+  "rev": 1,
+  "text": "An adult slices the pie with a knife. Enjoy!"
+ },
+ "ACT-C1-S01": {
+  "rev": 1,
+  "text": "Knives, ovens and hot tins are only for adults."
+ },
+ "ACT-C1-S02": {
+  "rev": 1,
+  "text": "The pie contains flour, eggs and dairy."
+ },
+ "ACT-C1-S03": {
+  "rev": 1,
+  "text": "Have an allergy? Ask an adult first."
+ },
+ "L2-1-01": {
+  "rev": 1,
+  "text": "Or Stella the magpie! She loves anything shiny."
+ },
+ "L2-1-02": {
+  "rev": 1,
+  "text": "Toasty was walking to the soap shop. Spud was carrying seedlings."
+ },
+ "L2-1-03": {
+  "rev": 1,
+  "text": "Stella was flying with the mail. And me, of course!"
+ },
+ "L2-1-04": {
+  "rev": 1,
+  "text": "The pie could have been eaten, hidden, or mixed up."
+ },
+ "L2-1-05": {
+  "rev": 1,
+  "text": "Or it could have been sent by post!"
+ },
+ "L2-1-B01": {
+  "rev": 1,
+  "text": "Talk to the residents"
+ },
+ "L2-2-01": {
+  "rev": 1,
+  "text": "Take the Magnifying Glass. Find four strange little things."
+ },
+ "L2-4-B01": {
+  "rev": 1,
+  "text": "Talk to Stella"
+ },
+ "L2-4-B02": {
+  "rev": 1,
+  "text": "Ask the Mayor about his cheeks"
+ },
+ "L2-4-B03": {
+  "rev": 1,
+  "text": "The clock at the bakery"
+ },
+ "L2-4-B04": {
+  "rev": 1,
+  "text": "Return to the street"
+ },
+ "L2-4-01": {
+  "rev": 1,
+  "text": "I flew to the post office early."
+ },
+ "L2-4-02": {
+  "rev": 1,
+  "text": "The bakery clock was striking eight."
+ },
+ "L2-4-03": {
+  "rev": 1,
+  "text": "And I saw Toasty with a box!"
+ },
+ "L2-4-04": {
+  "rev": 1,
+  "text": "Interesting. What did the box look like?"
+ },
+ "L2-4-05": {
+  "rev": 1,
+  "text": "Blue, with bubbles on the lid... Oh!"
+ },
+ "L2-4-06": {
+  "rev": 1,
+  "text": "It was a soap box. I was wrong!"
+ },
+ "L2-4-07": {
+  "rev": 1,
+  "text": "Thank you for being so honest."
+ },
+ "L2-4-08": {
+  "rev": 1,
+  "text": "When did it happen? Let's check the bakery clock."
+ },
+ "L2-6-01": {
+  "rev": 1,
+  "text": "The clock with the little windows remembers everything."
+ },
+ "L2-6-02": {
+  "rev": 1,
+  "text": "A mail beetle bumped it. The pictures fell out."
+ },
+ "L2-6-03": {
+  "rev": 1,
+  "text": "Put the pictures in order. Watch the clock hands."
+ },
+ "L2-6-05": {
+  "rev": 1,
+  "text": "Stella flew off at eight. The pie appeared at nine."
+ },
+ "L2-6-06": {
+  "rev": 1,
+  "text": "That means Stella didn't even see the pie!"
+ },
+ "L2-6-07": {
+  "rev": 1,
+  "text": "Another clue! I've noted it down."
+ },
+ "L2-8-01": {
+  "rev": 1,
+  "text": "A feather by the bench? Stella flew by at eight."
+ },
+ "L2-8-02": {
+  "rev": 1,
+  "text": "Stella saw a soap box, not a pie."
+ },
+ "L2-8-03": {
+  "rev": 1,
+  "text": "Toasty, Stella, please forgive me. I was too hasty."
+ },
+ "L2-8-04": {
+  "rev": 1,
+  "text": "Peace! I'll bring a ribbon for the pie."
+ },
+ "C1-AX-post": {
+  "rev": 1,
+  "text": "Post"
+ },
+ "C1-AX-mail": {
+  "rev": 1,
+  "text": "Sent by post"
+ },
+ "C1-CL-timeline": {
+  "rev": 1,
+  "text": "Bakery clock"
+ },
+ "L2-7-01": {
+  "rev": 1,
+  "text": "Stella flew away before the pie appeared."
+ },
+ "L2-7-02": {
+  "rev": 1,
+  "text": "The mail was taken before the pie appeared."
+ },
+ "L2-7-03": {
+  "rev": 1,
+  "text": "Stella left at eight. The pie arrived at nine."
+ },
+ "L2-2-02": {
+  "rev": 1,
+  "text": "A black and white feather. A magpie was here."
+ },
+ "L2-NB-01": {
+  "rev": 1,
+  "text": "The pie wasn't eaten, hidden, or sent. The boxes were mixed up!"
+ },
+ "L2-H-01": {
+  "rev": 1,
+  "text": "Start with the bench. The pie was there."
+ },
+ "L2-H-02": {
+  "rev": 1,
+  "text": "Stella flew by this morning. Talk to her."
+ },
+ "L2-H-03": {
+  "rev": 1,
+  "text": "The bakery clock remembers who was where."
+ },
+ "L2-H-04": {
+  "rev": 1,
+  "text": "The tracks by the bench lead somewhere."
+ },
+ "L2-H-05": {
+  "rev": 1,
+  "text": "Toasty is sad. Maybe cheer him up?"
+ },
+ "L2-H-06": {
+  "rev": 1,
+  "text": "Read your Notebook again. What's still missing?"
+ },
+ "L2-R-01": {
+  "rev": 1,
+  "text": "I remember something about the clock... or was it tea?"
+ },
+ "L2-R-02": {
+  "rev": 1,
+  "text": "I think someone left tracks. Or was it me?"
+ },
+ "L2-R-03": {
+  "rev": 1,
+  "text": "Check your Notebook. There is definitely something in there."
+ },
+ "L2-2-B01": {
+  "rev": 1,
+  "text": "Feather"
+ },
+ "L2-3-B01": {
+  "rev": 1,
+  "text": "Thanks for not being cross"
+ },
+ "L2-3-01": {
+  "rev": 1,
+  "text": "I'm not cross with friends."
+ },
+ "L2-3-B02": {
+  "rev": 1,
+  "text": "Tell me what you saw this morning?"
+ },
+ "L2-3-02": {
+  "rev": 1,
+  "text": "I will! Listen carefully."
+ },
+ "L2-3-B03": {
+  "rev": 1,
+  "text": "Are you sure you didn't take it?"
+ },
+ "L2-3-03": {
+  "rev": 1,
+  "text": "Oh... not the pie again..."
+ },
+ "L2-3-04": {
+  "rev": 1,
+  "text": "We already believe Toasty. Shall we ask differently?"
+ },
+ "L2-5-B01": {
+  "rev": 1,
+  "text": "Magpie: thin bird feet"
+ },
+ "L2-5-01": {
+  "rev": 1,
+  "text": "Birds have thin feet. This track is wider."
+ },
+ "L2-6-B01": {
+  "rev": 1,
+  "text": "8:00. Stella flies off with the mail bag.",
+  "tts": "eight o'clock. Stella flies off with the mail bag."
+ },
+ "L2-6-B02": {
+  "rev": 1,
+  "text": "9:00. Mayor Pudding puts the box on the bench.",
+  "tts": "nine o'clock. Mayor Pudding puts the box on the bench."
+ },
+ "L2-6-B03": {
+  "rev": 1,
+  "text": "9:30. Mayor Pudding goes to the bakery.",
+  "tts": "half past nine. Mayor Pudding goes to the bakery."
+ },
+ "L2-6-B04": {
+  "rev": 1,
+  "text": "10:00. The Mayor comes out, but the box is gone.",
+  "tts": "Ten o'clock. The Mayor comes out, but the box is gone."
+ },
+ "L2-6-04": {
+  "rev": 1,
+  "text": "Look at the clock hands again."
+ },
+ "L2-9-01": {
+  "rev": 1,
+  "text": "And the honey... one big spoon."
+ },
+ "L3-1-01": {
+  "rev": 1,
+  "text": "It's Stella! Or the Rustles!"
+ },
+ "L3-1-02": {
+  "rev": 1,
+  "text": "They're always carrying things to their burrow."
+ },
+ "L3-1-03": {
+  "rev": 1,
+  "text": "Toasty went to the soap shop. Spud was carrying seedlings."
+ },
+ "L3-1-04": {
+  "rev": 1,
+  "text": "Stella was flying with the mail. The Rustles were running about."
+ },
+ "L3-5-B04": {
+  "rev": 1,
+  "text": "Sniff around"
+ },
+ "L3-2-01": {
+  "rev": 1,
+  "text": "Use your magnifying glass. Find five strange little things."
+ },
+ "L3-4-01": {
+  "rev": 1,
+  "text": "I didn't see anything else. I promise!"
+ },
+ "L3-4-02": {
+  "rev": 1,
+  "text": "We didn't take anything! Only crumbs."
+ },
+ "L3-4-03": {
+  "rev": 1,
+  "text": "The crumbs were by the bench. Poppy seed ones, yummy."
+ },
+ "L3-4-04": {
+  "rev": 1,
+  "text": "Thank you. Crumbs are not a pie."
+ },
+ "L3-4-05": {
+  "rev": 1,
+  "text": "Mr Mayor, when did you leave for the Baker?"
+ },
+ "L3-4-06": {
+  "rev": 1,
+  "text": "Exactly at nine! I remember it clearly."
+ },
+ "L3-4-07": {
+  "rev": 1,
+  "text": "Before that, I ate a poppy seed bun."
+ },
+ "L3-4-08": {
+  "rev": 1,
+  "text": "Half past nine? Oh, my mistake. You can't cheat the clock!"
+ },
+ "L3-5-01": {
+  "rev": 1,
+  "text": "Two tracks! Whose are they?"
+ },
+ "L3-5-07": {
+  "rev": 1,
+  "text": "The track leads to the garden and vanishes."
+ },
+ "L3-5-08": {
+  "rev": 1,
+  "text": "The soil is soft here. No paw prints."
+ },
+ "L3-5-09": {
+  "rev": 1,
+  "text": "A clue! I've noted it... I think that's all."
+ },
+ "L3-6-01": {
+  "rev": 1,
+  "text": "Clocks again! Now there are five pictures."
+ },
+ "L3-6-02": {
+  "rev": 1,
+  "text": "The mice arrived after the box was gone."
+ },
+ "L3-7-01": {
+  "rev": 1,
+  "text": "Moles have better noses than us. Let's try!"
+ },
+ "L3-7-02": {
+  "rev": 1,
+  "text": "Flip two cards at a time. Find matching scents."
+ },
+ "L3-7-07": {
+  "rev": 2,
+  "text": "There's the Mayor's box. I see the pie!"
+ },
+ "L3-7-08": {
+  "rev": 1,
+  "text": "So, nobody ate the pie."
+ },
+ "L3-7-09": {
+  "rev": 1,
+  "text": "Another clue! I've written it in big letters."
+ },
+ "L3-9-01": {
+  "rev": 1,
+  "text": "Poppy seed crumbs—from the Mayor's bun."
+ },
+ "L3-9-02": {
+  "rev": 1,
+  "text": "The mice picked them up. Their tracks lead to the burrow."
+ },
+ "L3-9-03": {
+  "rev": 1,
+  "text": "Toasty, Stella, little Rustles—I am sorry. I was in such a rush."
+ },
+ "L3-9-04": {
+  "rev": 1,
+  "text": "Can we have some pie too?"
+ },
+ "L3-9-05": {
+  "rev": 1,
+  "text": "Of course! There are so many guests! Let's double the recipe!"
+ },
+ "L3-10-01": {
+  "rev": 1,
+  "text": "Let's double the recipe! Use twice as much of every ingredient."
+ },
+ "C1-AX-garden": {
+  "rev": 1,
+  "text": "Spud's garden"
+ },
+ "C1-CL-two-tracks": {
+  "rev": 1,
+  "text": "Two tracks: mouse and mole"
+ },
+ "C1-CL-scents": {
+  "rev": 1,
+  "text": "Pie scent near the shed"
+ },
+ "L3-8-01": {
+  "rev": 1,
+  "text": "The Rustles arrived, but the box was gone."
+ },
+ "L3-8-02": {
+  "rev": 1,
+  "text": "The pie smelled by the shed, not here."
+ },
+ "L3-8-03": {
+  "rev": 1,
+  "text": "The garden smells of carrots, not pie."
+ },
+ "L3-8-04": {
+  "rev": 2,
+  "text": "A pie is visible in the box. It's untouched."
+ },
+ "L3-2-02": {
+  "rev": 1,
+  "text": "Poppy seeds... but the pie is blueberry!"
+ },
+ "L3-5-02": {
+  "rev": 1,
+  "text": "Mouse footprints. They lead to the Rustles' burrow."
+ },
+ "L3-5-06": {
+  "rev": 1,
+  "text": "The mole tracks are deep. He carried something heavy!"
+ },
+ "L3-7-06": {
+  "rev": 1,
+  "text": "Blueberries and dough! Let's peek through the crack."
+ },
+ "L3-NB-01": {
+  "rev": 1,
+  "text": "Go back to the bench. What did the Magnifying Glass find?"
+ },
+ "L3-NB-02": {
+  "rev": 1,
+  "text": "Remember what the witness Flicker said."
+ },
+ "L3-NB-03": {
+  "rev": 1,
+  "text": "Look at the clock with the windows again."
+ },
+ "L3-NB-04": {
+  "rev": 1,
+  "text": "Go back to the two tracks. Which one is deeper?"
+ },
+ "L3-NB-05": {
+  "rev": 1,
+  "text": "Remember where it smelled of blueberries and dough."
+ },
+ "L3-NB-06": {
+  "rev": 1,
+  "text": "Remember what was in the Mayor's cheeks."
+ },
+ "L3-H-01": {
+  "rev": 1,
+  "text": "Start at the bench. The pie was there."
+ },
+ "L3-H-02": {
+  "rev": 1,
+  "text": "The bakery clock remembers who was there and when."
+ },
+ "L3-H-03": {
+  "rev": 1,
+  "text": "Two tracks—which one is deeper?"
+ },
+ "L3-H-04": {
+  "rev": 1,
+  "text": "The track vanished in the garden. Trust your nose."
+ },
+ "L3-H-05": {
+  "rev": 1,
+  "text": "Toasty is sad. First, ask him how he is."
+ },
+ "L3-H-06": {
+  "rev": 1,
+  "text": "Read the Notebook again. Where is there another question?"
+ },
+ "L3-2-B01": {
+  "rev": 1,
+  "text": "Crumbs"
+ },
+ "L3-3-B01": {
+  "rev": 1,
+  "text": "Hello, Toasty. How are you?"
+ },
+ "L3-3-01": {
+  "rev": 2,
+  "text": "I'm sad. But thanks for asking."
+ },
+ "L3-3-B02": {
+  "rev": 1,
+  "text": "We're looking for the Mayor's pie."
+ },
+ "L3-3-02": {
+  "rev": 1,
+  "text": "So, you've come to me..."
+ },
+ "L3-3-03": {
+  "rev": 1,
+  "text": "Let's check on our friend first."
+ },
+ "L3-3-B03": {
+  "rev": 1,
+  "text": "What a big pot you have!"
+ },
+ "L3-3-04": {
+  "rev": 1,
+  "text": "It is big... But I'm not in the mood for cooking."
+ },
+ "L3-3-B04": {
+  "rev": 1,
+  "text": "We don't think it was you."
+ },
+ "L3-3-05": {
+  "rev": 1,
+  "text": "Really? That's a relief."
+ },
+ "L3-3-B05": {
+  "rev": 1,
+  "text": "Don't be sad, we'll find out."
+ },
+ "L3-3-06": {
+  "rev": 1,
+  "text": "Easy for you to say..."
+ },
+ "L3-3-07": {
+  "rev": 1,
+  "text": "Shall we show him we're on his side?"
+ },
+ "L3-3-B06": {
+  "rev": 1,
+  "text": "The Mayor was just frightened."
+ },
+ "L3-3-08": {
+  "rev": 1,
+  "text": "I'm still upset, though."
+ },
+ "L3-5-B01": {
+  "rev": 1,
+  "text": "Mouse: tiny paws with little toes"
+ },
+ "L3-5-03": {
+  "rev": 1,
+  "text": "A hamster's paw is rounder. Shall we compare more?"
+ },
+ "L3-5-04": {
+  "rev": 1,
+  "text": "Which track is deeper? Who was carrying a heavy box?"
+ },
+ "L3-5-B02": {
+  "rev": 1,
+  "text": "Mouse's"
+ },
+ "L3-5-05": {
+  "rev": 1,
+  "text": "Mouse tracks are light. You can't carry a box like that."
+ },
+ "L3-5-B03": {
+  "rev": 1,
+  "text": "Mole's"
+ },
+ "L3-6-B03": {
+  "rev": 1,
+  "text": "9:30. The Mayor eats a bun and goes to the bakery.",
+  "tts": "half past nine. The Mayor eats a bun and goes to the bakery."
+ },
+ "L3-6-B05": {
+  "rev": 1,
+  "text": "10:30. The mice are collecting crumbs by the bench.",
+  "tts": "ten thirty. The mice are collecting crumbs by the bench."
+ },
+ "L3-7-B01": {
+  "rev": 1,
+  "text": "Garden"
+ },
+ "L3-7-B03": {
+  "rev": 1,
+  "text": "Soil"
+ },
+ "L3-7-B04": {
+  "rev": 1,
+  "text": "Carrots"
+ },
+ "L3-7-B05": {
+  "rev": 1,
+  "text": "Dill"
+ },
+ "L3-7-B02": {
+  "rev": 1,
+  "text": "Shed"
+ },
+ "L3-7-B06": {
+  "rev": 1,
+  "text": "Blueberry"
+ },
+ "L3-7-B07": {
+  "rev": 1,
+  "text": "Dough"
+ },
+ "L3-7-03": {
+  "rev": 1,
+  "text": "It doesn't match. Remember where things belong."
+ },
+ "L3-7-04": {
+  "rev": 1,
+  "text": "Where does it smell like blueberry pie?"
+ },
+ "L3-7-05": {
+  "rev": 1,
+  "text": "There are carrots and dill in the garden. No smell of pie."
+ },
+ "L3-10-02": {
+  "rev": 1,
+  "text": "Usually, it's two cups of flour. But now?"
+ },
+ "L3-10-05": {
+  "rev": 1,
+  "text": "Double that is just adding the same amount again."
+ },
+ "L3-10-03": {
+  "rev": 1,
+  "text": "There was half a cup of sugar. But now?"
+ },
+ "L3-10-04": {
+  "rev": 1,
+  "text": "There was a cup of blueberries. I'll bring more!"
+ }
+}

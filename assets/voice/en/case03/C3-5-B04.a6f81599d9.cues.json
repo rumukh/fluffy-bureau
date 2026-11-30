@@ -1,0 +1,53 @@
+{
+ "metadata": {
+  "soundFile": "C3-5-B04.a6f81599d9.mp3",
+  "duration": 1.123
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.13,
+   "value": "E"
+  },
+  {
+   "start": 0.13,
+   "end": 0.21,
+   "value": "A"
+  },
+  {
+   "start": 0.21,
+   "end": 0.46,
+   "value": "C"
+  },
+  {
+   "start": 0.46,
+   "end": 0.53,
+   "value": "F"
+  },
+  {
+   "start": 0.53,
+   "end": 0.74,
+   "value": "B"
+  },
+  {
+   "start": 0.74,
+   "end": 0.95,
+   "value": "E"
+  },
+  {
+   "start": 0.95,
+   "end": 1.02,
+   "value": "F"
+  },
+  {
+   "start": 1.02,
+   "end": 1.09,
+   "value": "X"
+  }
+ ]
+}

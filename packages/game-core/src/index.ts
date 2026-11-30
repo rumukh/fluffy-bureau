@@ -12,10 +12,10 @@ export * from './view.js';
 /** One authoritative runtime host per profile. */
 export function createGame(
   packs: PackLibrary | readonly FluffyPack[],
-  options: { checkpoint?: CheckpointWriter; seed?: string } = {},
+  options: { checkpoint?: CheckpointWriter; seed?: string; defaultName?: string } = {},
 ) {
   const library = packs instanceof PackLibrary ? packs : new PackLibrary(packs);
-  const rules = createRules(library);
+  const rules = createRules(library, { defaultName: options.defaultName });
   const content = contentPackFor(library);
   const adapter = createGameAdapter(rules, content.data);
   const host = createRuntimeHost({

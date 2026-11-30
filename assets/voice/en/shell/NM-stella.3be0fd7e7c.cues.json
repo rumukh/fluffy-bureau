@@ -1,0 +1,83 @@
+{
+ "metadata": {
+  "soundFile": "NM-stella.3be0fd7e7c.mp3",
+  "duration": 1.985
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.23,
+   "value": "B"
+  },
+  {
+   "start": 0.23,
+   "end": 0.37,
+   "value": "C"
+  },
+  {
+   "start": 0.37,
+   "end": 0.51,
+   "value": "H"
+  },
+  {
+   "start": 0.51,
+   "end": 0.79,
+   "value": "C"
+  },
+  {
+   "start": 0.79,
+   "end": 0.86,
+   "value": "B"
+  },
+  {
+   "start": 0.86,
+   "end": 1.01,
+   "value": "X"
+  },
+  {
+   "start": 1.01,
+   "end": 1.09,
+   "value": "B"
+  },
+  {
+   "start": 1.09,
+   "end": 1.2,
+   "value": "A"
+  },
+  {
+   "start": 1.2,
+   "end": 1.35,
+   "value": "C"
+  },
+  {
+   "start": 1.35,
+   "end": 1.42,
+   "value": "B"
+  },
+  {
+   "start": 1.42,
+   "end": 1.5,
+   "value": "A"
+  },
+  {
+   "start": 1.5,
+   "end": 1.76,
+   "value": "D"
+  },
+  {
+   "start": 1.76,
+   "end": 1.9,
+   "value": "B"
+  },
+  {
+   "start": 1.9,
+   "end": 1.94,
+   "value": "X"
+  }
+ ]
+}

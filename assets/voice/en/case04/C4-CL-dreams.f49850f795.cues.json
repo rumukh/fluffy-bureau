@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "C4-CL-dreams.f49850f795.mp3",
+  "duration": 1.593
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.15,
+   "value": "X"
+  },
+  {
+   "start": 0.15,
+   "end": 0.19,
+   "value": "G"
+  },
+  {
+   "start": 0.19,
+   "end": 0.23,
+   "value": "H"
+  },
+  {
+   "start": 0.23,
+   "end": 0.37,
+   "value": "C"
+  },
+  {
+   "start": 0.37,
+   "end": 1.14,
+   "value": "B"
+  },
+  {
+   "start": 1.14,
+   "end": 1.32,
+   "value": "A"
+  },
+  {
+   "start": 1.32,
+   "end": 1.49,
+   "value": "B"
+  },
+  {
+   "start": 1.49,
+   "end": 1.56,
+   "value": "X"
+  }
+ ]
+}

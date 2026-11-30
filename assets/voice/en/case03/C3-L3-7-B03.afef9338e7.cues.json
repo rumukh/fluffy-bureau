@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "C3-L3-7-B03.afef9338e7.mp3",
+  "duration": 0.679
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.31,
+   "value": "C"
+  },
+  {
+   "start": 0.31,
+   "end": 0.59,
+   "value": "B"
+  },
+  {
+   "start": 0.59,
+   "end": 0.64,
+   "value": "X"
+  }
+ ]
+}

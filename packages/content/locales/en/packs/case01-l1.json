@@ -1,0 +1,4507 @@
+{
+ "format": "fluffy-content-pack",
+ "schema": 1,
+ "id": "case01-l1",
+ "kind": "case",
+ "title": "C1-TITLE",
+ "case": {
+  "number": 1,
+  "level": 1
+ },
+ "requires": [
+  "shared"
+ ],
+ "start": "C1-1",
+ "lines": [
+  {
+   "id": "C1-TITLE",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "The Pie That Wasn't There",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-1-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Oh no! My blueberry pie is gone!",
+   "voiced": true,
+   "delivery": "worried"
+  },
+  {
+   "id": "C1-1-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "I baked it for the festival.",
+   "voiced": true,
+   "delivery": "worried"
+  },
+  {
+   "id": "C1-1-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "I left the box on the bench. I turned away for a second...",
+   "voiced": true,
+   "delivery": "worried"
+  },
+  {
+   "id": "C1-1-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "And now the pie is gone!",
+   "voiced": true,
+   "delivery": "worried"
+  },
+  {
+   "id": "C1-1-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Calm down, Mr Mayor. The Bureau will solve this.",
+   "tts": "Calm down, Mister Mayor. The Bureau will solve this.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-1-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "It was Toasty! I saw him this morning.",
+   "voiced": true,
+   "delivery": "excited"
+  },
+  {
+   "id": "C1-1-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Raccoons are always carrying things off!",
+   "voiced": true,
+   "delivery": "excited"
+  },
+  {
+   "id": "C1-1-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Let's not rush, little fluff.",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C1-1-09",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "A detective trusts clues, not looks.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-1-10",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "A clue is a trace that tells the truth.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-1-11",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Noted! I think...",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-1-12",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Mr Mayor, who was on the street this morning?",
+   "tts": "Mister Mayor, who was on the street this morning?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-1-13",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Toasty was walking to the soap shop. Spud was carrying seedlings.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-1-14",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "And me, of course.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-1-15",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Open your Notebook. It has three questions now.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-1-16",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Who? Where is the pie? What happened?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-1-17",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Someone might have eaten it. Or hidden it.",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C1-1-18",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Or they might have mixed it up with something.",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C1-1-19",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Here are three magic yarn balls.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-1-20",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Pull a thread, and I'll show you where to go.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-1-B01",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Examine the bench",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-1-B02",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Comfort Toasty",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-1-B03",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Ask the Mayor",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-2-B01",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Follow the tracks",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-2-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Use your magnifying glass. Find three strange things.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-2-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "There are seedlings inside, not a pie.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-2-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Someone left their box instead!",
+   "voiced": true,
+   "delivery": "excited"
+  },
+  {
+   "id": "C1-2-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "A new clue! I've noted it: a box was left.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "Do you think it was me too?",
+   "voiced": true,
+   "delivery": "sad"
+  },
+  {
+   "id": "C1-3-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "Everyone is looking at my paws...",
+   "voiced": true,
+   "delivery": "sad"
+  },
+  {
+   "id": "C1-3-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Toasty is upset. Use some kindness hearts.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-3-12",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "My paws are blue from the soap.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-13",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "I'm making blueberry soap for the feast.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-14",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "I've been here all morning. Ask Flicker!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C1-3-15",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "fitilyok",
+   "text": "It's true! I shone on him all morning.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-16",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "A witness is someone who saw everything.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-3-17",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Flicker is our witness. Toasty is innocent.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-18",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "Look in the cauldron. The pie isn't here.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-19",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "Someone walked past with a box this morning.",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C1-3-20",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "They walked slowly and kept squinting.",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C1-3-21",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Squinting? Perhaps they couldn't see very well...",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C1-3-22",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Another clue! I've noted it.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-4-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Mr Mayor, what's in your cheeks?",
+   "tts": "Mister Mayor, what's in your cheeks?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-4-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Seeds for the party! Here, look.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-4-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "The pie won't fit in my cheeks. It's huge!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C1-4-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Noted: only seeds in the cheeks.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-5-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Match the track to the cards. Whose paw is it?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-5-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Look out the window. There's the Mayor's box!",
+   "voiced": true,
+   "delivery": "excited"
+  },
+  {
+   "id": "C1-5-06",
+   "rev": 2,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "You can see the pie in the box. It's untouched!",
+   "voiced": true,
+   "delivery": "excited"
+  },
+  {
+   "id": "C1-5-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "A clue! I've noted it... definitely noted it.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-6-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "The clues are gathered. Time to build a theory.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-6-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "A theory is our guess of what happened.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-6-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Pick in your Notebook: who, where, and what happened.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-6-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Then we'll invite our suspect for a talk.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-7-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "Guests? Oh, I can't see you very well.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-7-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Spud, have a sniff of this box.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-7-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "It smells like blueberries... This isn't my seedlings!",
+   "voiced": true,
+   "delivery": "worried"
+  },
+  {
+   "id": "C1-7-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "The boxes look the same. I put my...",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C1-7-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "I took the wrong one. I mixed them up!",
+   "voiced": true,
+   "delivery": "shy"
+  },
+  {
+   "id": "C1-7-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "Mr Mayor, please forgive me!",
+   "voiced": true,
+   "delivery": "shy"
+  },
+  {
+   "id": "C1-7-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "It's alright, Spud. It was an accident.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-7-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "Oh... I was carrying it sideways.",
+   "voiced": true,
+   "delivery": "shy"
+  },
+  {
+   "id": "C1-7-09",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "I'll make it up to you. I'll bring fresh blueberries!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C1-7-10",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Now, let's look at our false clues.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-7-11",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Toasty's blue paw prints are from blueberry soap.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-7-12",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "The Mayor has seeds in his cheeks for the party.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-7-13",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "And Toasty was only a suspect because of his looks.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-7-14",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Don't judge by looks, little fluff. Judge by clues.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-7-14a",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Your theory was right! Well done.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-7-14b",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "And thanks to our witness, Flicker!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C1-7-15",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Toasty, I am sorry. I was too hasty.",
+   "voiced": true,
+   "delivery": "shy"
+  },
+  {
+   "id": "C1-7-16",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "It's okay! Shall we bake a new pie together?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-7-17",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Elementary, little fluff! Case closed!",
+   "voiced": true,
+   "delivery": "excited"
+  },
+  {
+   "id": "C1-8-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "My recipe! Help me measure everything correctly.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-8-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "It smells like my soap! Only tastier.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-8-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "The best pie in Fluffington! Thank you, {имя}!",
+   "voiced": true,
+   "delivery": "excited"
+  },
+  {
+   "id": "C1-9-01",
+   "rev": 1,
+   "kind": "fact",
+   "speaker": "narrator",
+   "text": "Moles cannot see very well. But they have amazing noses!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-9-02",
+   "rev": 1,
+   "kind": "fact",
+   "speaker": "narrator",
+   "text": "Blueberries are forest berries. They grow on low bushes.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-9-03",
+   "rev": 1,
+   "kind": "fact",
+   "speaker": "narrator",
+   "text": "Raccoons often wet their paws. It helps them feel things better.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-9-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "I've added that to the Encyclopedia! I won't forget.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-10-01",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Our first case is solved, {имя}!",
+   "voiced": true,
+   "delivery": "excited"
+  },
+  {
+   "id": "C1-10-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Here is your \"Pie Found\" paw badge.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-10-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "The Bureau is yours now, too. Make it your own!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C1-10-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Shall we get a basket of blueberries? I know a spot!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C1-AX-who",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Who?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-AX-where",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Where is the pie now?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-AX-bakery",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "The Baker",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-AX-soap",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Toasty's Soap Shop",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-AX-shed",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Spud's Shed",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-AX-what",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "What happened?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-AX-eaten",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Ate the pie",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-AX-mixed",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Mixed up the boxes",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-AX-cheeks",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Hid it in his cheeks",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-CL-lupa",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "A strange seedling box",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-CL-cocoa",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Witness Flicker",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-CL-tracks",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Mole tracks to the shed",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-CL-mayor",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Seeds in the Mayor's cheeks",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-6-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "That theory didn't work! But let's remember something else.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-6-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Witness Flicker saw Toasty all morning.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-6-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "The tracks by the bench are mole tracks. They aren't hamster tracks.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-6-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "We saw the Mayor's box in the shed window.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-6-09",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "Toasty showed us the cauldron. The pie isn't there.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-6-10",
+   "rev": 2,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "The pie is visible in the box window. It wasn't eaten.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-6-11",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "watsony",
+   "text": "The pie is in the shed, not in any cheeks!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-6-12",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Great attempt! Let's write that down and think.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-NB-01",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "Mole tracks lead from the bench to the shed.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-NB-02",
+   "rev": 1,
+   "kind": "notebook",
+   "speaker": "watsony",
+   "text": "The pie wasn't eaten or hidden. The boxes were mixed up!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-H-01",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "khvosts",
+   "text": "Look at the bench. The Mayor's pie was there.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-H-02",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "khvosts",
+   "text": "There are tracks by the bench. Follow them!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-H-03",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "khvosts",
+   "text": "Visit the soap shop. Toasty needs some kind words.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-H-04",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "khvosts",
+   "text": "All the clues are collected! Open your Notebook and build a theory.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-H-05",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "khvosts",
+   "text": "Let's re-read the Notebook. Where is our question?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-R-01",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "watsony",
+   "text": "The bench! The pie was on the bench. Look at it!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-R-02",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "watsony",
+   "text": "I remember! There were tracks by the bench. Follow them!",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-R-03",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "watsony",
+   "text": "Toasty is sad in the soap shop. Please cheer him up.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-R-04",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "watsony",
+   "text": "All the clues are collected! Pick a theory and tap Invite for a talk.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-R-05",
+   "rev": 1,
+   "kind": "hint",
+   "speaker": "watsony",
+   "text": "Let's look in the Notebook together. What did we write down?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-2-B02",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Box",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-2-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "The box is just like the Mayor's!",
+   "voiced": true,
+   "delivery": "excited"
+  },
+  {
+   "id": "C1-2-B03",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Clumps of soil",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-2-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Clumps of soil. Fresh and still damp.",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C1-2-B04",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Paw print",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-2-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "A wide paw print. Where does it lead?",
+   "voiced": true,
+   "delivery": "thinking"
+  },
+  {
+   "id": "C1-3-B01",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "We just want to find out.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "Really? Okay then.",
+   "voiced": true,
+   "delivery": "shy"
+  },
+  {
+   "id": "C1-3-B02",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "I believe you're kind",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "Thank you. I feel better now.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-3-B03",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Confess, is it you?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "Oh... that makes me sad.",
+   "voiced": true,
+   "delivery": "sad"
+  },
+  {
+   "id": "C1-3-07",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Shall we try being gentler?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-3-B04",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Show us what you're making?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-08",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "Of course! Look!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C1-3-B05",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Can I sit with you?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-09",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "Sit down. It's warm and smells of blueberries.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-3-B06",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Why are the paws blue?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-3-10",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "tyopa",
+   "text": "You're thinking about the pie too...",
+   "voiced": true,
+   "delivery": "sad"
+  },
+  {
+   "id": "C1-3-11",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "Let's calm our friend first. Try another way?",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "C1-5-B01",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Raccoon: a paw like a little hand",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-5-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "A raccoon's paw is like a little hand. Shall we compare more?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-5-B02",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Hamster: a small round paw",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-5-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "This track is too big for a hamster.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-5-B03",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Mole: a wide spade-like paw with claws",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-5-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "khvosts",
+   "text": "A spade-like paw! Only a mole digs like that.",
+   "voiced": true,
+   "delivery": "excited"
+  },
+  {
+   "id": "C1-8-B01",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "A whole cup",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-8-B02",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Half a cup",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-8-B03",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "A spoonful",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-8-02",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "You need two cups of flour.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-8-03",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Half a cup of sugar.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-8-04",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "kartofan",
+   "text": "A whole cup of blueberries. Fresh from the forest!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "C1-8-05",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Oh, that's too much! Let's scoop some out and try again.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "C1-8-06",
+   "rev": 1,
+   "kind": "dialogue",
+   "speaker": "pudding",
+   "text": "Not enough! Shall we add a little more?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "GL-evidence-DEF",
+   "rev": 1,
+   "kind": "glossary",
+   "speaker": "narrator",
+   "text": "A clue is a trace that tells the truth.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "GL-evidence",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Clue",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "GL-witness-DEF",
+   "rev": 1,
+   "kind": "glossary",
+   "speaker": "narrator",
+   "text": "A witness is someone who saw everything.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "GL-witness",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Witness",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "GL-version-DEF",
+   "rev": 1,
+   "kind": "glossary",
+   "speaker": "narrator",
+   "text": "A theory is our guess of what happened.",
+   "voiced": true,
+   "delivery": "warm"
+  },
+  {
+   "id": "GL-version",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Theory",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-TITLE",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Mayor Pudding's Pie Recipe",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-01",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Ask an adult to bake a pie with you.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-02",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "You need two cups of flour. And half a cup of sugar.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-03",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Another cup of blueberries and a cup of kefir.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-04",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Two more eggs and fifty grams of butter.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-05",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "A teaspoon of baking powder and a pinch of salt.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-06",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "You can add a spoonful of honey.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-07",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Our cup is two hundred millilitres.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-08",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "An adult melts the butter. Let it cool.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-09",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Whisk the eggs and sugar together.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-10",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Add the kefir, butter, honey and salt. Mix it all.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-11",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Mix the flour and baking powder. Pour it into the batter.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-12",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Stir with a spoon until the lumps are gone.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-13",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Gently fold in the blueberries.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-14",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "An adult greases the tin and pours in the batter.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-15",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "An adult puts the pie in at 180 degrees.",
+   "tts": "An adult puts the pie in at one hundred and eighty degrees.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-16",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "The pie bakes for 35 to 40 minutes.",
+   "tts": "The pie bakes for thirty-five to forty minutes.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-17",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "An adult checks the pie with a wooden skewer. If it's dry, it's ready!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "ACT-C1-18",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "An adult takes out the hot tin. The pie is cooling.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-19",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "An adult slices the pie with a knife. Enjoy!",
+   "voiced": true,
+   "delivery": "cheerful"
+  },
+  {
+   "id": "ACT-C1-S01",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Knives, ovens and hot tins are only for adults.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-S02",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "The pie contains flour, eggs and dairy.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "ACT-C1-S03",
+   "rev": 1,
+   "kind": "activity",
+   "speaker": "narrator",
+   "text": "Have an allergy? Ask an adult first.",
+   "voiced": true,
+   "delivery": "neutral"
+  }
+ ],
+ "speakers": [],
+ "skills": [],
+ "scenes": [
+  {
+   "id": "C1-1",
+   "title": "Завязка: Пироговая улица",
+   "location": "pirogovaya-street",
+   "cast": [
+    "pudding",
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "dialogue",
+   "steps": [
+    {
+     "t": "dir",
+     "id": "C1-1-D01",
+     "text": "Пироговая улица. У пекарни стоит мэр-хомяк Пудинг. Рядом пустая скамейка.",
+     "actions": [
+      {
+       "op": "pose",
+       "actor": "pudding",
+       "expression": "worried",
+       "clip": "look-around"
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "line": "C1-1-01"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-02"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-03"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-04"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-05"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-06"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-07"
+    },
+    {
+     "t": "dir",
+     "id": "C1-1-D02",
+     "text": "Хвостс пускает пузыри.",
+     "actions": [
+      {
+       "op": "effect",
+       "effect": "bubbles",
+       "at": {
+        "x": 1300,
+        "y": 650
+       },
+       "duration": 2.5
+      },
+      {
+       "op": "sfx",
+       "asset": "sfx.bubbles",
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "line": "C1-1-08"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-09"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-10"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-11"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-12"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-13"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-14"
+    },
+    {
+     "t": "skill",
+     "skill": "notebook",
+     "first": [
+      {
+       "t": "dir",
+       "id": "C1-1-D03",
+       "text": "Блокнот раскрывается на три колонки.",
+       "actions": [
+        {
+         "op": "sfx",
+         "asset": "sfx.page-turn",
+         "gain": 0.6
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "line": "C1-1-15"
+      },
+      {
+       "t": "line",
+       "line": "C1-1-16"
+      }
+     ],
+     "known": [
+      {
+       "t": "dir",
+       "id": "C1-1-D03",
+       "text": "Блокнот раскрывается на три колонки.",
+       "actions": [
+        {
+         "op": "sfx",
+         "asset": "sfx.page-turn",
+         "gain": 0.6
+        }
+       ]
+      },
+      {
+       "t": "line",
+       "line": "C1-1-15"
+      },
+      {
+       "t": "line",
+       "line": "C1-1-16"
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "line": "C1-1-17"
+    },
+    {
+     "t": "line",
+     "line": "C1-1-18"
+    },
+    {
+     "t": "skill",
+     "skill": "klubki",
+     "first": [
+      {
+       "t": "line",
+       "line": "C1-1-19"
+      },
+      {
+       "t": "line",
+       "line": "C1-1-20"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C1-1-19"
+      },
+      {
+       "t": "line",
+       "line": "C1-1-20"
+      }
+     ]
+    },
+    {
+     "t": "goto",
+     "scene": "C1-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C1-HUB",
+   "title": "Пироговая улица: выбор",
+   "location": "pirogovaya-street",
+   "cast": [
+    "pudding",
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "hub",
+   "steps": [
+    {
+     "t": "if",
+     "when": {
+      "all": [
+       {
+        "clue": "c1-lupa"
+       },
+       {
+        "clue": "c1-cocoa"
+       },
+       {
+        "clue": "c1-tracks"
+       },
+       {
+        "not": {
+         "visited": "C1-6"
+        }
+       }
+      ]
+     },
+     "then": [
+      {
+       "t": "goto",
+       "scene": "C1-6"
+      }
+     ],
+     "else": []
+    },
+    {
+     "t": "menu",
+     "id": "C1-M",
+     "prompt": null,
+     "pageSize": 3,
+     "options": [
+      {
+       "id": "bench",
+       "label": "C1-1-B01",
+       "to": "C1-2",
+       "when": null,
+       "hideWhen": {
+        "visited": "C1-2"
+       },
+       "optional": false
+      },
+      {
+       "id": "tyopa",
+       "label": "C1-1-B02",
+       "to": "C1-3",
+       "when": null,
+       "hideWhen": {
+        "visited": "C1-3"
+       },
+       "optional": false
+      },
+      {
+       "id": "mayor",
+       "label": "C1-1-B03",
+       "to": "C1-4",
+       "when": null,
+       "hideWhen": {
+        "visited": "C1-4"
+       },
+       "optional": true
+      },
+      {
+       "id": "tracks",
+       "label": "C1-2-B01",
+       "to": "C1-5",
+       "when": {
+        "visited": "C1-2"
+       },
+       "hideWhen": {
+        "visited": "C1-5"
+       },
+       "optional": false
+      }
+     ],
+     "back": null
+    }
+   ]
+  },
+  {
+   "id": "C1-2",
+   "title": "Скамейка: «Лупа»",
+   "location": "bench",
+   "cast": [
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "minigame",
+   "steps": [
+    {
+     "t": "skill",
+     "skill": "magnifier",
+     "first": [
+      {
+       "t": "line",
+       "line": "C1-2-01"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C1-2-01"
+      }
+     ]
+    },
+    {
+     "t": "minigame",
+     "minigame": "c1l1-lupa"
+    },
+    {
+     "t": "dir",
+     "id": "C1-2-D01",
+     "text": "Игрок открывает коробку.",
+     "actions": [
+      {
+       "op": "sfx",
+       "asset": "sfx.pick-up",
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "line": "C1-2-05"
+    },
+    {
+     "t": "line",
+     "line": "C1-2-06"
+    },
+    {
+     "t": "line",
+     "line": "C1-2-07"
+    },
+    {
+     "t": "clue",
+     "clue": "c1-lupa"
+    },
+    {
+     "t": "goto",
+     "scene": "C1-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C1-3",
+   "title": "Мыловарня: «Чашка какао»",
+   "location": "soap-workshop",
+   "cast": [
+    "tyopa",
+    "fitilyok",
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "minigame",
+   "steps": [
+    {
+     "t": "dir",
+     "id": "C1-3-D01",
+     "text": "Тёпа сидит у котла и прячет синие лапы за спину. Рядом светлячок Фитилёк.",
+     "actions": [
+      {
+       "op": "pose",
+       "actor": "tyopa",
+       "expression": "worried",
+       "clip": "shrug-shy"
+      },
+      {
+       "op": "pose",
+       "actor": "fitilyok",
+       "clip": "hover"
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "line": "C1-3-01"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-02"
+    },
+    {
+     "t": "skill",
+     "skill": "cocoa",
+     "first": [
+      {
+       "t": "line",
+       "line": "C1-3-03"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C1-3-03"
+      }
+     ]
+    },
+    {
+     "t": "minigame",
+     "minigame": "c1l1-cocoa"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c1-heart-tyopa"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-12"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-13"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-14"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-15"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-16"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-17"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-18"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-19"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-20"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-21"
+    },
+    {
+     "t": "line",
+     "line": "C1-3-22"
+    },
+    {
+     "t": "clue",
+     "clue": "c1-cocoa"
+    },
+    {
+     "t": "goto",
+     "scene": "C1-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C1-4",
+   "title": "Разговор с мэром",
+   "location": "pirogovaya-street",
+   "cast": [
+    "pudding",
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "dialogue",
+   "steps": [
+    {
+     "t": "line",
+     "line": "C1-4-01"
+    },
+    {
+     "t": "line",
+     "line": "C1-4-02"
+    },
+    {
+     "t": "dir",
+     "id": "C1-4-D01",
+     "text": "Пудинг высыпает семечки в ладошку и смущённо собирает обратно.",
+     "actions": [
+      {
+       "op": "pose",
+       "actor": "pudding",
+       "expression": "surprised",
+       "clip": "shrug-shy"
+      },
+      {
+       "op": "sfx",
+       "asset": "sfx.pick-up",
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "line": "C1-4-03"
+    },
+    {
+     "t": "line",
+     "line": "C1-4-04"
+    },
+    {
+     "t": "clue",
+     "clue": "c1-mayor"
+    },
+    {
+     "t": "goto",
+     "scene": "C1-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C1-5",
+   "title": "По следам: «Кто наследил?»",
+   "location": "garden-path",
+   "cast": [
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "minigame",
+   "steps": [
+    {
+     "t": "skill",
+     "skill": "tracks",
+     "first": [
+      {
+       "t": "line",
+       "line": "C1-5-01"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C1-5-01"
+      }
+     ]
+    },
+    {
+     "t": "minigame",
+     "minigame": "c1l1-tracks"
+    },
+    {
+     "t": "dir",
+     "id": "C1-5-D01",
+     "text": "Следы ведут к сараю Картофана. Окно сарая мягко светится.",
+     "background": "bg.shed-exterior",
+     "actions": [
+      {
+       "op": "sfx",
+       "asset": "sfx.footsteps",
+       "gain": 0.5
+      }
+     ]
+    },
+    {
+     "t": "await",
+     "action": "hotspot",
+     "hotspot": "window"
+    },
+    {
+     "t": "dir",
+     "id": "C1-5-D02",
+     "text": "Окно сарая крупно: у коробки мэра в крышке окошко, в нём виден пирог.",
+     "background": "bg.shed-window",
+     "actions": [
+      {
+       "op": "sfx",
+       "asset": "sfx.magnifier-find",
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "line": "C1-5-05"
+    },
+    {
+     "t": "line",
+     "line": "C1-5-06"
+    },
+    {
+     "t": "line",
+     "line": "C1-5-07"
+    },
+    {
+     "t": "clue",
+     "clue": "c1-tracks"
+    },
+    {
+     "t": "goto",
+     "scene": "C1-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C1-6",
+   "title": "Версия: «Приглашу на разговор»",
+   "location": "pirogovaya-street",
+   "cast": [
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "dialogue",
+   "steps": [
+    {
+     "t": "skill",
+     "skill": "version",
+     "first": [
+      {
+       "t": "line",
+       "line": "C1-6-01"
+      },
+      {
+       "t": "line",
+       "line": "C1-6-02"
+      },
+      {
+       "t": "line",
+       "line": "C1-6-03"
+      },
+      {
+       "t": "line",
+       "line": "C1-6-04"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C1-6-01"
+      },
+      {
+       "t": "line",
+       "line": "C1-6-02"
+      },
+      {
+       "t": "line",
+       "line": "C1-6-03"
+      },
+      {
+       "t": "line",
+       "line": "C1-6-04"
+      }
+     ]
+    },
+    {
+     "t": "goto",
+     "scene": "C1-HUB"
+    }
+   ]
+  },
+  {
+   "id": "C1-7",
+   "title": "Разговор в сарае",
+   "location": "shed",
+   "cast": [
+    "kartofan",
+    "pudding",
+    "tyopa",
+    "fitilyok",
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "cutscene",
+   "steps": [
+    {
+     "t": "cutscene",
+     "cutscene": "c1.shed.l1"
+    },
+    {
+     "t": "goto",
+     "scene": "C1-8"
+    }
+   ]
+  },
+  {
+   "id": "C1-8",
+   "title": "Финал: «Пекарь»",
+   "location": "bakery",
+   "cast": [
+    "pudding",
+    "kartofan",
+    "tyopa",
+    "fitilyok",
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "minigame",
+   "steps": [
+    {
+     "t": "skill",
+     "skill": "baker",
+     "first": [
+      {
+       "t": "line",
+       "line": "C1-8-01"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C1-8-01"
+      }
+     ]
+    },
+    {
+     "t": "minigame",
+     "minigame": "c1l1-baker"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c1-heart-finale-l1"
+    },
+    {
+     "t": "cutscene",
+     "cutscene": "c1.oven.l1"
+    },
+    {
+     "t": "goto",
+     "scene": "C1-9"
+    }
+   ]
+  },
+  {
+   "id": "C1-9",
+   "title": "«А ты знал?»",
+   "location": "bakery",
+   "cast": [
+    "watsony"
+   ],
+   "presentation": "dialogue",
+   "steps": [
+    {
+     "t": "skill",
+     "skill": "encyclopedia",
+     "first": [
+      {
+       "t": "dir",
+       "id": "C1-9-D01",
+       "text": "Карточки в рамочке «Это правда» складываются в Энциклопедию.",
+       "actions": [
+        {
+         "op": "effect",
+         "effect": "sparkles",
+         "at": {
+          "x": 1280,
+          "y": 800
+         },
+         "duration": 1.5
+        },
+        {
+         "op": "sfx",
+         "asset": "sfx.sticker-check",
+         "gain": 0.6
+        }
+       ]
+      }
+     ],
+     "known": [
+      {
+       "t": "dir",
+       "id": "C1-9-D01",
+       "text": "Карточки в рамочке «Это правда» складываются в Энциклопедию.",
+       "actions": [
+        {
+         "op": "effect",
+         "effect": "sparkles",
+         "at": {
+          "x": 1280,
+          "y": 800
+         },
+         "duration": 1.5
+        },
+        {
+         "op": "sfx",
+         "asset": "sfx.sticker-check",
+         "gain": 0.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "line",
+     "line": "C1-9-01"
+    },
+    {
+     "t": "line",
+     "line": "C1-9-02"
+    },
+    {
+     "t": "line",
+     "line": "C1-9-03"
+    },
+    {
+     "t": "line",
+     "line": "C1-9-04"
+    },
+    {
+     "t": "goto",
+     "scene": "C1-10"
+    }
+   ]
+  },
+  {
+   "id": "C1-10",
+   "title": "Награда и переход",
+   "location": "office",
+   "cast": [
+    "khvosts",
+    "watsony"
+   ],
+   "presentation": "cutscene",
+   "steps": [
+    {
+     "t": "cutscene",
+     "cutscene": "c1.reward.l1"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c1-badge"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c1-buttons-l1"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c1-sticker-l1"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c1-decor-basket"
+    },
+    {
+     "t": "reward",
+     "reward": "rw-c1-activity"
+    },
+    {
+     "t": "dir",
+     "id": "C1-10-D01",
+     "text": "Новые слова в «Словарике сыщика»: улика, свидетель, версия.",
+     "actions": [
+      {
+       "op": "sfx",
+       "asset": "sfx.page-turn",
+       "gain": 0.6
+      }
+     ]
+    },
+    {
+     "t": "skill",
+     "skill": "cozy-day",
+     "first": [
+      {
+       "t": "line",
+       "line": "C1-10-03"
+      },
+      {
+       "t": "line",
+       "line": "C1-10-04"
+      },
+      {
+       "t": "await",
+       "action": "office.place"
+      }
+     ],
+     "known": [
+      {
+       "t": "line",
+       "line": "C1-10-03"
+      },
+      {
+       "t": "line",
+       "line": "C1-10-04"
+      },
+      {
+       "t": "await",
+       "action": "office.place"
+      }
+     ]
+    },
+    {
+     "t": "end"
+    }
+   ]
+  }
+ ],
+ "logic": {
+  "axes": [
+   {
+    "id": "who",
+    "title": "C1-AX-who",
+    "values": [
+     {
+      "id": "tyopa",
+      "label": "NM-tyopa"
+     },
+     {
+      "id": "kartofan",
+      "label": "NM-kartofan"
+     },
+     {
+      "id": "pudding",
+      "label": "NM-pudding"
+     }
+    ]
+   },
+   {
+    "id": "where",
+    "title": "C1-AX-where",
+    "values": [
+     {
+      "id": "bakery",
+      "label": "C1-AX-bakery"
+     },
+     {
+      "id": "soap",
+      "label": "C1-AX-soap"
+     },
+     {
+      "id": "shed",
+      "label": "C1-AX-shed"
+     }
+    ]
+   },
+   {
+    "id": "what",
+    "title": "C1-AX-what",
+    "values": [
+     {
+      "id": "eaten",
+      "label": "C1-AX-eaten"
+     },
+     {
+      "id": "mixed",
+      "label": "C1-AX-mixed"
+     },
+     {
+      "id": "cheeks",
+      "label": "C1-AX-cheeks"
+     }
+    ]
+   }
+  ],
+  "intended": {
+   "who": "kartofan",
+   "where": "shed",
+   "what": "mixed"
+  },
+  "clues": [
+   {
+    "id": "c1-lupa",
+    "title": "C1-CL-lupa",
+    "required": true,
+    "predicate": {
+     "op": "in",
+     "axis": "what",
+     "values": [
+      "eaten",
+      "mixed",
+      "cheeks"
+     ]
+    },
+    "requires": [],
+    "source": "C1-2",
+    "summary": "Под скамейкой такая же коробка, внутри рассада: коробку оставили взамен. Открывает следы."
+   },
+   {
+    "id": "c1-cocoa",
+    "title": "C1-CL-cocoa",
+    "required": true,
+    "predicate": {
+     "op": "and",
+     "terms": [
+      {
+       "op": "ne",
+       "axis": "who",
+       "value": "tyopa"
+      },
+      {
+       "op": "ne",
+       "axis": "where",
+       "value": "soap"
+      }
+     ]
+    },
+    "requires": [],
+    "source": "C1-3",
+    "summary": "Фитилёк — свидетель: Тёпа всё утро варил мыло; в котле пирога нет."
+   },
+   {
+    "id": "c1-tracks",
+    "title": "C1-CL-tracks",
+    "required": true,
+    "predicate": {
+     "op": "and",
+     "terms": [
+      {
+       "op": "eq",
+       "axis": "who",
+       "value": "kartofan"
+      },
+      {
+       "op": "eq",
+       "axis": "where",
+       "value": "shed"
+      },
+      {
+       "op": "ne",
+       "axis": "what",
+       "value": "eaten"
+      },
+      {
+       "op": "ne",
+       "axis": "what",
+       "value": "cheeks"
+      }
+     ]
+    },
+    "requires": [
+     "c1-lupa"
+    ],
+    "source": "C1-5",
+    "summary": "Кротовые следы ведут к сараю; в окне сарая коробка мэра, в её окошке виден несъеденный пирог (R03)."
+   },
+   {
+    "id": "c1-mayor",
+    "title": "C1-CL-mayor",
+    "required": false,
+    "predicate": {
+     "op": "ne",
+     "axis": "what",
+     "value": "cheeks"
+    },
+    "requires": [],
+    "source": "C1-4",
+    "summary": "В щеках у мэра семечки; пирог туда не влезет."
+   }
+  ],
+  "version": {
+   "button": "UI-hud.version",
+   "available": {
+    "visited": "C1-6"
+   },
+   "onSolved": "C1-7"
+  },
+  "wrongVersion": {
+   "intro": [
+    {
+     "line": "C1-6-05",
+     "when": null
+    }
+   ],
+   "byValue": [
+    {
+     "axis": "who",
+     "value": "tyopa",
+     "clues": [
+      "c1-cocoa"
+     ],
+     "lines": [
+      {
+       "line": "C1-6-06",
+       "when": null
+      }
+     ]
+    },
+    {
+     "axis": "who",
+     "value": "pudding",
+     "clues": [
+      "c1-tracks"
+     ],
+     "lines": [
+      {
+       "line": "C1-6-07",
+       "when": null
+      }
+     ]
+    },
+    {
+     "axis": "where",
+     "value": "bakery",
+     "clues": [
+      "c1-tracks"
+     ],
+     "lines": [
+      {
+       "line": "C1-6-08",
+       "when": null
+      }
+     ]
+    },
+    {
+     "axis": "where",
+     "value": "soap",
+     "clues": [
+      "c1-cocoa"
+     ],
+     "lines": [
+      {
+       "line": "C1-6-09",
+       "when": null
+      }
+     ]
+    },
+    {
+     "axis": "what",
+     "value": "eaten",
+     "clues": [
+      "c1-tracks"
+     ],
+     "lines": [
+      {
+       "line": "C1-6-10",
+       "when": null
+      }
+     ]
+    },
+    {
+     "axis": "what",
+     "value": "cheeks",
+     "clues": [
+      "c1-tracks"
+     ],
+     "lines": [
+      {
+       "line": "C1-6-11",
+       "when": null
+      }
+     ]
+    }
+   ],
+   "outro": [
+    {
+     "line": "C1-6-12",
+     "when": null
+    }
+   ]
+  },
+  "redHerrings": [
+   {
+    "id": "rh-c1-blue-paws",
+    "summary": "Синие лапы Тёпы похожи на чернику — это черничное мыло.",
+    "presentedBy": [
+     "C1-3-02"
+    ],
+    "explainedBy": [
+     "C1-3-12",
+     "C1-7-11"
+    ]
+   },
+   {
+    "id": "rh-c1-looks",
+    "summary": "Мэр подозревает Тёпу «по виду».",
+    "presentedBy": [
+     "C1-1-06",
+     "C1-1-07"
+    ],
+    "explainedBy": [
+     "C1-7-13",
+     "C1-7-14"
+    ]
+   },
+   {
+    "id": "rh-c1-cheeks",
+    "summary": "Полные щёки мэра — там семечки к празднику.",
+    "presentedBy": [
+     "C1-4-01"
+    ],
+    "explainedBy": [
+     "C1-7-12"
+    ]
+   }
+  ]
+ },
+ "deduction": {
+  "schema": 1,
+  "id": "case01-l1",
+  "axes": [
+   {
+    "id": "who",
+    "values": [
+     "tyopa",
+     "kartofan",
+     "pudding"
+    ]
+   },
+   {
+    "id": "where",
+    "values": [
+     "bakery",
+     "soap",
+     "shed"
+    ]
+   },
+   {
+    "id": "what",
+    "values": [
+     "eaten",
+     "mixed",
+     "cheeks"
+    ]
+   }
+  ],
+  "compatibility": null,
+  "intended": {
+   "who": "kartofan",
+   "where": "shed",
+   "what": "mixed"
+  },
+  "clues": [
+   {
+    "id": "c1-lupa",
+    "predicate": {
+     "op": "in",
+     "axis": "what",
+     "values": [
+      "eaten",
+      "mixed",
+      "cheeks"
+     ]
+    },
+    "requires": [],
+    "requiresAnswer": false,
+    "explanationKey": "C1-CL-lupa"
+   },
+   {
+    "id": "c1-cocoa",
+    "predicate": {
+     "op": "and",
+     "terms": [
+      {
+       "op": "ne",
+       "axis": "who",
+       "value": "tyopa"
+      },
+      {
+       "op": "ne",
+       "axis": "where",
+       "value": "soap"
+      }
+     ]
+    },
+    "requires": [],
+    "requiresAnswer": false,
+    "explanationKey": "C1-CL-cocoa"
+   },
+   {
+    "id": "c1-tracks",
+    "predicate": {
+     "op": "and",
+     "terms": [
+      {
+       "op": "eq",
+       "axis": "who",
+       "value": "kartofan"
+      },
+      {
+       "op": "eq",
+       "axis": "where",
+       "value": "shed"
+      },
+      {
+       "op": "ne",
+       "axis": "what",
+       "value": "eaten"
+      },
+      {
+       "op": "ne",
+       "axis": "what",
+       "value": "cheeks"
+      }
+     ]
+    },
+    "requires": [
+     "c1-lupa"
+    ],
+    "requiresAnswer": false,
+    "explanationKey": "C1-CL-tracks"
+   }
+  ],
+  "redHerrings": [
+   {
+    "id": "rh-c1-blue-paws",
+    "explanationKey": "C1-3-12"
+   },
+   {
+    "id": "rh-c1-looks",
+    "explanationKey": "C1-7-13"
+   },
+   {
+    "id": "rh-c1-cheeks",
+    "explanationKey": "C1-7-12"
+   }
+  ],
+  "maxCandidates": 27
+ },
+ "notebookHelp": {
+  "mode": "suggest",
+  "marks": [
+   {
+    "axis": "who",
+    "value": "tyopa",
+    "mark": "excluded",
+    "clues": [
+     "c1-cocoa"
+    ],
+    "line": "C1-6-06"
+   },
+   {
+    "axis": "where",
+    "value": "soap",
+    "mark": "excluded",
+    "clues": [
+     "c1-cocoa"
+    ],
+    "line": "C1-6-09"
+   },
+   {
+    "axis": "who",
+    "value": "kartofan",
+    "mark": "confirmed",
+    "clues": [
+     "c1-tracks"
+    ],
+    "line": "C1-NB-01"
+   },
+   {
+    "axis": "who",
+    "value": "pudding",
+    "mark": "excluded",
+    "clues": [
+     "c1-tracks"
+    ],
+    "line": "C1-6-07"
+   },
+   {
+    "axis": "where",
+    "value": "shed",
+    "mark": "confirmed",
+    "clues": [
+     "c1-tracks"
+    ],
+    "line": "C1-6-08"
+   },
+   {
+    "axis": "where",
+    "value": "bakery",
+    "mark": "excluded",
+    "clues": [
+     "c1-tracks"
+    ],
+    "line": "C1-6-08"
+   },
+   {
+    "axis": "what",
+    "value": "eaten",
+    "mark": "excluded",
+    "clues": [
+     "c1-tracks"
+    ],
+    "line": "C1-6-10"
+   },
+   {
+    "axis": "what",
+    "value": "cheeks",
+    "mark": "excluded",
+    "clues": [
+     "c1-mayor"
+    ],
+    "line": "C1-4-04"
+   },
+   {
+    "axis": "what",
+    "value": "cheeks",
+    "mark": "excluded",
+    "clues": [
+     "c1-tracks"
+    ],
+    "line": "C1-6-11"
+   },
+   {
+    "axis": "what",
+    "value": "mixed",
+    "mark": "confirmed",
+    "clues": [
+     "c1-lupa",
+     "c1-tracks"
+    ],
+    "line": "C1-NB-02"
+   }
+  ],
+  "pointers": [],
+  "nothing": "UI-notebook.nothing"
+ },
+ "hints": {
+  "klubok": {
+   "speaker": "khvosts",
+   "precision": "exact",
+   "allowance": 3,
+   "rules": [
+    {
+     "id": "C1-H-01",
+     "when": {
+      "not": {
+       "clue": "c1-lupa"
+      }
+     },
+     "cites": []
+    },
+    {
+     "id": "C1-H-02",
+     "when": {
+      "all": [
+       {
+        "clue": "c1-lupa"
+       },
+       {
+        "not": {
+         "clue": "c1-tracks"
+        }
+       }
+      ]
+     },
+     "cites": [
+      "c1-lupa"
+     ]
+    },
+    {
+     "id": "C1-H-03",
+     "when": {
+      "not": {
+       "clue": "c1-cocoa"
+      }
+     },
+     "cites": []
+    },
+    {
+     "id": "C1-H-04",
+     "when": {
+      "visited": "C1-6"
+     },
+     "cites": [
+      "c1-lupa",
+      "c1-cocoa",
+      "c1-tracks"
+     ]
+    }
+   ],
+   "review": "C1-H-05",
+   "exhausted": "UI-hint.klubokEmptyShell"
+  },
+  "shell": {
+   "speaker": "watsony",
+   "precision": "exact",
+   "allowance": null,
+   "rules": [
+    {
+     "id": "C1-R-01",
+     "when": {
+      "not": {
+       "clue": "c1-lupa"
+      }
+     },
+     "cites": []
+    },
+    {
+     "id": "C1-R-02",
+     "when": {
+      "all": [
+       {
+        "clue": "c1-lupa"
+       },
+       {
+        "not": {
+         "clue": "c1-tracks"
+        }
+       }
+      ]
+     },
+     "cites": [
+      "c1-lupa"
+     ]
+    },
+    {
+     "id": "C1-R-03",
+     "when": {
+      "not": {
+       "clue": "c1-cocoa"
+      }
+     },
+     "cites": []
+    },
+    {
+     "id": "C1-R-04",
+     "when": {
+      "visited": "C1-6"
+     },
+     "cites": [
+      "c1-lupa",
+      "c1-cocoa",
+      "c1-tracks"
+     ]
+    }
+   ],
+   "review": "C1-R-05",
+   "exhausted": null
+  }
+ },
+ "minigames": [
+  {
+   "id": "c1l1-lupa",
+   "skill": "magnifier",
+   "config": {
+    "kind": "magnifier",
+    "targets": [
+     {
+      "id": "box",
+      "label": "C1-2-B02",
+      "required": true,
+      "reply": [
+       "C1-2-02"
+      ]
+     },
+     {
+      "id": "soil",
+      "label": "C1-2-B03",
+      "required": true,
+      "reply": [
+       "C1-2-03"
+      ]
+     },
+     {
+      "id": "paw-print",
+      "label": "C1-2-B04",
+      "required": true,
+      "reply": [
+       "C1-2-04"
+      ]
+     }
+    ],
+    "afterFirst": [],
+    "afterFirstSkill": null,
+    "assistAfterMisses": 3
+   }
+  },
+  {
+   "id": "c1l1-cocoa",
+   "skill": "cocoa",
+   "config": {
+    "kind": "cocoa",
+    "rounds": [
+     {
+      "id": "r1",
+      "options": [
+       {
+        "id": "sort-out",
+        "label": "C1-3-B01",
+        "correct": true,
+        "reply": [
+         "C1-3-04"
+        ]
+       },
+       {
+        "id": "kind",
+        "label": "C1-3-B02",
+        "correct": true,
+        "reply": [
+         "C1-3-05"
+        ]
+       },
+       {
+        "id": "confess",
+        "label": "C1-3-B03",
+        "correct": false,
+        "reply": [
+         "C1-3-06"
+        ]
+       }
+      ],
+      "retry": [
+       "C1-3-07"
+      ]
+     },
+     {
+      "id": "r2",
+      "options": [
+       {
+        "id": "show",
+        "label": "C1-3-B04",
+        "correct": true,
+        "reply": [
+         "C1-3-08"
+        ]
+       },
+       {
+        "id": "sit",
+        "label": "C1-3-B05",
+        "correct": true,
+        "reply": [
+         "C1-3-09"
+        ]
+       },
+       {
+        "id": "paws",
+        "label": "C1-3-B06",
+        "correct": false,
+        "reply": [
+         "C1-3-10"
+        ]
+       }
+      ],
+      "retry": [
+       "C1-3-11"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "c1l1-tracks",
+   "skill": "tracks",
+   "config": {
+    "kind": "tracks",
+    "steps": [
+     {
+      "id": "wide",
+      "prompt": null,
+      "pageSize": 3,
+      "options": [
+       {
+        "id": "raccoon",
+        "label": "C1-5-B01",
+        "correct": false,
+        "reply": [
+         "C1-5-02"
+        ]
+       },
+       {
+        "id": "hamster",
+        "label": "C1-5-B02",
+        "correct": false,
+        "reply": [
+         "C1-5-03"
+        ]
+       },
+       {
+        "id": "mole",
+        "label": "C1-5-B03",
+        "correct": true,
+        "reply": [
+         "C1-5-04"
+        ]
+       }
+      ]
+     }
+    ],
+    "question": null
+   }
+  },
+  {
+   "id": "c1l1-baker",
+   "skill": "baker",
+   "config": {
+    "kind": "baker",
+    "measures": [
+     {
+      "id": "cup",
+      "label": "C1-8-B01",
+      "units": 8
+     },
+     {
+      "id": "half",
+      "label": "C1-8-B02",
+      "units": 4
+     },
+     {
+      "id": "spoon",
+      "label": "C1-8-B03",
+      "units": 1
+     }
+    ],
+    "steps": [
+     {
+      "id": "flour",
+      "prompt": "C1-8-02",
+      "target": 16,
+      "ideal": [
+       "cup"
+      ],
+      "afterWrong": []
+     },
+     {
+      "id": "sugar",
+      "prompt": "C1-8-03",
+      "target": 4,
+      "ideal": [
+       "half"
+      ],
+      "afterWrong": []
+     },
+     {
+      "id": "bilberry",
+      "prompt": "C1-8-04",
+      "target": 8,
+      "ideal": [
+       "cup"
+      ],
+      "afterWrong": []
+     }
+    ],
+    "tooMuch": [
+     "C1-8-05"
+    ],
+    "tooLittle": [
+     "C1-8-06"
+    ]
+   }
+  }
+ ],
+ "facts": [
+  {
+   "id": "fact-c1-moles",
+   "line": "C1-9-01"
+  },
+  {
+   "id": "fact-c1-bilberry",
+   "line": "C1-9-02"
+  },
+  {
+   "id": "fact-c1-raccoons",
+   "line": "C1-9-03"
+  }
+ ],
+ "glossary": [
+  {
+   "id": "evidence",
+   "word": "clue",
+   "definition": "GL-evidence-DEF",
+   "label": "GL-evidence",
+   "forms": [
+    "clue",
+    "clues"
+   ]
+  },
+  {
+   "id": "witness",
+   "word": "witness",
+   "definition": "GL-witness-DEF",
+   "label": "GL-witness",
+   "forms": [
+    "witness",
+    "witnesses"
+   ]
+  },
+  {
+   "id": "version",
+   "word": "theory",
+   "definition": "GL-version-DEF",
+   "label": "GL-version",
+   "forms": [
+    "theory",
+    "theories"
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "id": "rw-c1-heart-tyopa",
+   "kind": "hearts",
+   "label": "RW-heart",
+   "amount": 1,
+   "claimKey": "case01:heart:tyopa"
+  },
+  {
+   "id": "rw-c1-heart-finale-l1",
+   "kind": "hearts",
+   "label": "RW-heart",
+   "amount": 1,
+   "claimKey": "case01:l1:heart:finale"
+  },
+  {
+   "id": "rw-c1-badge",
+   "kind": "badge",
+   "label": "RW-c1-badge",
+   "amount": 1,
+   "claimKey": "case01:badge"
+  },
+  {
+   "id": "rw-c1-buttons-l1",
+   "kind": "buttons",
+   "label": "RW-buttons-10",
+   "amount": 10,
+   "claimKey": "case01:l1:buttons"
+  },
+  {
+   "id": "rw-c1-sticker-l1",
+   "kind": "sticker",
+   "label": "RW-c1-sticker-1",
+   "amount": 1,
+   "claimKey": "case01:l1:sticker"
+  },
+  {
+   "id": "rw-c1-decor-basket",
+   "kind": "decor",
+   "label": "RW-c1-decor-basket",
+   "amount": 1,
+   "claimKey": "case01:decor:basket"
+  },
+  {
+   "id": "rw-c1-activity",
+   "kind": "activity",
+   "label": "RW-c1-activity",
+   "amount": 1,
+   "claimKey": "case01:activity:pie"
+  }
+ ],
+ "collections": [],
+ "activities": [
+  {
+   "id": "act-c1-pie",
+   "title": "ACT-C1-TITLE",
+   "steps": [
+    {
+     "line": "ACT-C1-01",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-02",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-03",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-04",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-05",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-06",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-07",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-08",
+     "adultOnly": true
+    },
+    {
+     "line": "ACT-C1-09",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-10",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-11",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-12",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-13",
+     "adultOnly": false
+    },
+    {
+     "line": "ACT-C1-14",
+     "adultOnly": true
+    },
+    {
+     "line": "ACT-C1-15",
+     "adultOnly": true
+    },
+    {
+     "line": "ACT-C1-16",
+     "adultOnly": true
+    },
+    {
+     "line": "ACT-C1-17",
+     "adultOnly": true
+    },
+    {
+     "line": "ACT-C1-18",
+     "adultOnly": true
+    },
+    {
+     "line": "ACT-C1-19",
+     "adultOnly": true
+    }
+   ],
+   "safety": [
+    "ACT-C1-S01",
+    "ACT-C1-S02",
+    "ACT-C1-S03"
+   ],
+   "allergens": [
+    "gluten",
+    "eggs",
+    "milk"
+   ]
+  }
+ ],
+ "comfort": [],
+ "cutscenes": [
+  {
+   "id": "c1.shed.l1",
+   "scene": "C1-7",
+   "summary": "Разговор в сарае: Картофан нюхает коробку, понимает, что перепутал, открывает её — пирог съехал набок; разбор ложных следов, примирение мэра и Тёпы.",
+   "document": {
+    "format": "aegis-cutscene/1",
+    "id": "c1.shed.l1",
+    "revision": "1",
+    "advance": "input",
+    "cast": {
+     "kartofan": {
+      "rig": "kartofan"
+     },
+     "khvosts": {
+      "rig": "khvosts"
+     },
+     "watsony": {
+      "rig": "watsony"
+     },
+     "pudding": {
+      "rig": "pudding"
+     },
+     "tyopa": {
+      "rig": "tyopa"
+     },
+     "fitilyok": {
+      "rig": "fitilyok"
+     },
+     "player": {
+      "role": "avatar"
+     },
+     "box": {
+      "rig": "prop.box-pie-closed"
+     },
+     "boxOpen": {
+      "rig": "prop.box-pie-open"
+     }
+    },
+    "steps": [
+     {
+      "op": "background",
+      "asset": "bg.shed-interior",
+      "transition": {
+       "type": "cut"
+      }
+     },
+     {
+      "op": "music",
+      "asset": "music.heartfelt",
+      "fade": 1.5,
+      "comfort": {
+       "asset": "music.heartfelt-warm"
+      }
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "cut": true
+     },
+     {
+      "op": "enter",
+      "actor": "box",
+      "from": {
+       "x": 1500,
+       "y": 1520
+      },
+      "to": {
+       "x": 1500,
+       "y": 1520
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "box",
+      "clip": "present"
+     },
+     {
+      "op": "enter",
+      "actor": "kartofan",
+      "from": "right",
+      "to": {
+       "x": 1850,
+       "y": 1450
+      },
+      "duration": 0.8,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "watsony",
+      "from": "left",
+      "to": {
+       "x": 380,
+       "y": 1450
+      },
+      "duration": 1.2,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "player",
+      "from": "left",
+      "to": {
+       "x": 700,
+       "y": 1450
+      },
+      "duration": 1.2,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "khvosts",
+      "from": "left",
+      "to": {
+       "x": 1020,
+       "y": 1450
+      },
+      "duration": 1.2,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "pudding",
+      "from": "left",
+      "to": {
+       "x": 1300,
+       "y": 1450
+      },
+      "duration": 1.4,
+      "wait": false
+     },
+     {
+      "op": "join"
+     },
+     {
+      "op": "pose",
+      "actor": "kartofan",
+      "face": "left"
+     },
+     {
+      "op": "marker",
+      "id": "shed.arrive"
+     },
+     {
+      "op": "line",
+      "actor": "kartofan",
+      "line": "C1-7-01"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-7-02"
+     },
+     {
+      "op": "marker",
+      "id": "shed.sniff"
+     },
+     {
+      "op": "camera",
+      "preset": "close-right",
+      "duration": 1.2,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "move",
+      "actor": "kartofan",
+      "to": {
+       "x": 1700,
+       "y": 1450
+      },
+      "duration": 0.6
+     },
+     {
+      "op": "pose",
+      "actor": "kartofan",
+      "clip": "sniff",
+      "wait": true
+     },
+     {
+      "op": "pose",
+      "actor": "kartofan",
+      "expression": "surprised"
+     },
+     {
+      "op": "line",
+      "actor": "kartofan",
+      "line": "C1-7-03"
+     },
+     {
+      "op": "pose",
+      "actor": "kartofan",
+      "expression": "worried"
+     },
+     {
+      "op": "line",
+      "actor": "kartofan",
+      "line": "C1-7-04"
+     },
+     {
+      "op": "line",
+      "actor": "kartofan",
+      "line": "C1-7-05"
+     },
+     {
+      "op": "pose",
+      "actor": "kartofan",
+      "clip": "bow",
+      "wait": true
+     },
+     {
+      "op": "line",
+      "actor": "kartofan",
+      "line": "C1-7-06"
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "duration": 1.2,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "pose",
+      "actor": "pudding",
+      "expression": "happy"
+     },
+     {
+      "op": "line",
+      "actor": "pudding",
+      "line": "C1-7-07"
+     },
+     {
+      "op": "marker",
+      "id": "shed.box"
+     },
+     {
+      "op": "camera",
+      "preset": "close-right",
+      "duration": 1.2,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "pose",
+      "actor": "box",
+      "clip": "wobble",
+      "wait": true
+     },
+     {
+      "op": "exit",
+      "actor": "box",
+      "to": {
+       "x": 1500,
+       "y": 1520
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "enter",
+      "actor": "boxOpen",
+      "from": {
+       "x": 1500,
+       "y": 1520
+      },
+      "to": {
+       "x": 1500,
+       "y": 1520
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.pick-up",
+      "gain": 0.8
+     },
+     {
+      "op": "pose",
+      "actor": "pudding",
+      "expression": "surprised"
+     },
+     {
+      "op": "pose",
+      "actor": "kartofan",
+      "clip": "shrug-shy",
+      "wait": true
+     },
+     {
+      "op": "line",
+      "actor": "kartofan",
+      "line": "C1-7-08"
+     },
+     {
+      "op": "pose",
+      "actor": "pudding",
+      "expression": "neutral"
+     },
+     {
+      "op": "pose",
+      "actor": "kartofan",
+      "expression": "happy"
+     },
+     {
+      "op": "line",
+      "actor": "kartofan",
+      "line": "C1-7-09"
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "duration": 1.2,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "enter",
+      "actor": "tyopa",
+      "from": "right",
+      "to": {
+       "x": 2150,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "fitilyok",
+      "from": "right",
+      "to": {
+       "x": 2280,
+       "y": 950
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "join"
+     },
+     {
+      "op": "pose",
+      "actor": "fitilyok",
+      "clip": "hover",
+      "wait": false
+     },
+     {
+      "op": "marker",
+      "id": "shed.herrings"
+     },
+     {
+      "op": "effect",
+      "effect": "bubbles",
+      "at": {
+       "x": 1020,
+       "y": 650
+      },
+      "duration": 3,
+      "wait": false
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.bubbles",
+      "gain": 0.4
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-7-10"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-7-11"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-7-12"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-7-13"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-7-14"
+     },
+     {
+      "op": "emote",
+      "actor": "khvosts",
+      "emote": "nod"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-7-14a"
+     },
+     {
+      "op": "emote",
+      "actor": "player",
+      "emote": "joy"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-7-14b"
+     },
+     {
+      "op": "emote",
+      "actor": "fitilyok",
+      "emote": "joy"
+     },
+     {
+      "op": "pose",
+      "actor": "pudding",
+      "face": "right"
+     },
+     {
+      "op": "pose",
+      "actor": "pudding",
+      "clip": "bow",
+      "wait": true
+     },
+     {
+      "op": "line",
+      "actor": "pudding",
+      "line": "C1-7-15"
+     },
+     {
+      "op": "pose",
+      "actor": "tyopa",
+      "face": "left"
+     },
+     {
+      "op": "pose",
+      "actor": "tyopa",
+      "expression": "happy"
+     },
+     {
+      "op": "line",
+      "actor": "tyopa",
+      "line": "C1-7-16"
+     },
+     {
+      "op": "marker",
+      "id": "shed.solved"
+     },
+     {
+      "op": "pose",
+      "actor": "khvosts",
+      "expression": "happy"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-7-17"
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.success",
+      "gain": 0.8
+     },
+     {
+      "op": "effect",
+      "effect": "confetti",
+      "at": {
+       "x": 1280,
+       "y": 700
+      },
+      "duration": 2.5,
+      "wait": false
+     },
+     {
+      "op": "emote",
+      "actor": "player",
+      "emote": "joy"
+     },
+     {
+      "op": "marker",
+      "id": "shed.end"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c1.oven.l1",
+   "scene": "C1-8",
+   "summary": "Пирог в печи на медовой карамели, тёплый свет; Тёпа и мэр радуются. Ожидание декоративное, ролик можно пропустить.",
+   "document": {
+    "format": "aegis-cutscene/1",
+    "id": "c1.oven.l1",
+    "revision": "1",
+    "advance": "input",
+    "cast": {
+     "pudding": {
+      "rig": "pudding"
+     },
+     "tyopa": {
+      "rig": "tyopa"
+     },
+     "kartofan": {
+      "rig": "kartofan"
+     },
+     "player": {
+      "role": "avatar"
+     },
+     "pie": {
+      "rig": "prop.pie-baked"
+     }
+    },
+    "steps": [
+     {
+      "op": "background",
+      "asset": "bg.bakery-oven",
+      "transition": {
+       "type": "cut"
+      }
+     },
+     {
+      "op": "music",
+      "asset": "music.celebration-baking",
+      "fade": 1.5,
+      "comfort": {
+       "asset": "music.celebration-baking-warm"
+      }
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "cut": true
+     },
+     {
+      "op": "enter",
+      "actor": "pudding",
+      "from": "left",
+      "to": {
+       "x": 1000,
+       "y": 1450
+      },
+      "duration": 0.8,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "player",
+      "from": "left",
+      "to": {
+       "x": 1350,
+       "y": 1450
+      },
+      "duration": 0.8,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "kartofan",
+      "from": "right",
+      "to": {
+       "x": 1750,
+       "y": 1450
+      },
+      "duration": 0.8,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "tyopa",
+      "from": "right",
+      "to": {
+       "x": 2100,
+       "y": 1450
+      },
+      "duration": 0.8,
+      "wait": false
+     },
+     {
+      "op": "join"
+     },
+     {
+      "op": "marker",
+      "id": "oven.baking"
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.oven",
+      "gain": 0.6
+     },
+     {
+      "op": "camera",
+      "preset": "close-left",
+      "duration": 1.5,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "effect",
+      "effect": "glow",
+      "at": {
+       "x": 640,
+       "y": 820
+      },
+      "duration": 4,
+      "wait": false
+     },
+     {
+      "op": "effect",
+      "effect": "steam",
+      "at": {
+       "x": 640,
+       "y": 700
+      },
+      "duration": 4,
+      "wait": false
+     },
+     {
+      "op": "wait",
+      "seconds": 2.5
+     },
+     {
+      "op": "enter",
+      "actor": "pie",
+      "from": {
+       "x": 1500,
+       "y": 1400
+      },
+      "to": {
+       "x": 1500,
+       "y": 1400
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "pie",
+      "clip": "present"
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "duration": 1.2,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "pose",
+      "actor": "tyopa",
+      "face": "left"
+     },
+     {
+      "op": "pose",
+      "actor": "tyopa",
+      "expression": "happy"
+     },
+     {
+      "op": "line",
+      "actor": "tyopa",
+      "line": "C1-8-07"
+     },
+     {
+      "op": "pose",
+      "actor": "pudding",
+      "face": "right"
+     },
+     {
+      "op": "emote",
+      "actor": "pudding",
+      "emote": "joy"
+     },
+     {
+      "op": "line",
+      "actor": "pudding",
+      "line": "C1-8-08"
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.sparkle",
+      "gain": 0.8
+     },
+     {
+      "op": "effect",
+      "effect": "sparkles",
+      "at": {
+       "x": 1350,
+       "y": 900
+      },
+      "duration": 1.5,
+      "wait": false
+     },
+     {
+      "op": "marker",
+      "id": "oven.end"
+     }
+    ]
+   }
+  },
+  {
+   "id": "c1.reward.l1",
+   "scene": "C1-10",
+   "summary": "Награда в Конторе: значок-лапка «Пирог найден», стикер в альбом (звёздочки по сложности), корзинка черники. Сами награды выдаются шагами после ролика.",
+   "document": {
+    "format": "aegis-cutscene/1",
+    "id": "c1.reward.l1",
+    "revision": "1",
+    "advance": "input",
+    "cast": {
+     "khvosts": {
+      "rig": "khvosts"
+     },
+     "watsony": {
+      "rig": "watsony"
+     },
+     "player": {
+      "role": "avatar"
+     },
+     "badge": {
+      "rig": "prop.badge-pie-found"
+     },
+     "sticker": {
+      "rig": "prop.sticker-pie-1"
+     },
+     "basket": {
+      "rig": "prop.blueberry-basket"
+     }
+    },
+    "steps": [
+     {
+      "op": "background",
+      "asset": "bg.office",
+      "transition": {
+       "type": "cut"
+      }
+     },
+     {
+      "op": "music",
+      "asset": "music.celebration-baking",
+      "fade": 1.5,
+      "comfort": {
+       "asset": "music.celebration-baking-warm"
+      }
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "cut": true
+     },
+     {
+      "op": "enter",
+      "actor": "watsony",
+      "from": "left",
+      "to": {
+       "x": 600,
+       "y": 1450
+      },
+      "duration": 0.8,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "player",
+      "from": "left",
+      "to": {
+       "x": 1050,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "enter",
+      "actor": "khvosts",
+      "from": "right",
+      "to": {
+       "x": 1700,
+       "y": 1450
+      },
+      "duration": 1,
+      "wait": false
+     },
+     {
+      "op": "join"
+     },
+     {
+      "op": "pose",
+      "actor": "khvosts",
+      "face": "left"
+     },
+     {
+      "op": "marker",
+      "id": "reward.solved"
+     },
+     {
+      "op": "pose",
+      "actor": "khvosts",
+      "expression": "happy"
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-10-01"
+     },
+     {
+      "op": "marker",
+      "id": "reward.badge"
+     },
+     {
+      "op": "camera",
+      "preset": "close-center",
+      "duration": 1.2,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "enter",
+      "actor": "badge",
+      "from": {
+       "x": 1280,
+       "y": 900
+      },
+      "to": {
+       "x": 1280,
+       "y": 900
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "badge",
+      "clip": "present"
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.reward",
+      "gain": 0.8
+     },
+     {
+      "op": "effect",
+      "effect": "sparkles",
+      "at": {
+       "x": 1280,
+       "y": 900
+      },
+      "duration": 2,
+      "wait": false
+     },
+     {
+      "op": "line",
+      "actor": "khvosts",
+      "line": "C1-10-02"
+     },
+     {
+      "op": "emote",
+      "actor": "player",
+      "emote": "joy"
+     },
+     {
+      "op": "camera",
+      "preset": "wide",
+      "duration": 1.2,
+      "ease": "easeInOutSine"
+     },
+     {
+      "op": "marker",
+      "id": "reward.sticker"
+     },
+     {
+      "op": "enter",
+      "actor": "sticker",
+      "from": {
+       "x": 1650,
+       "y": 700
+      },
+      "to": {
+       "x": 1650,
+       "y": 700
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "sticker",
+      "clip": "present"
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.sticker-check",
+      "gain": 0.6
+     },
+     {
+      "op": "enter",
+      "actor": "basket",
+      "from": {
+       "x": 900,
+       "y": 1300
+      },
+      "to": {
+       "x": 900,
+       "y": 1300
+      },
+      "duration": 0.1,
+      "walk": false
+     },
+     {
+      "op": "pose",
+      "actor": "basket",
+      "clip": "present"
+     },
+     {
+      "op": "sfx",
+      "asset": "sfx.pick-up",
+      "gain": 0.5
+     },
+     {
+      "op": "emote",
+      "actor": "watsony",
+      "emote": "joy"
+     },
+     {
+      "op": "wait",
+      "seconds": 1.5
+     },
+     {
+      "op": "marker",
+      "id": "reward.end"
+     }
+    ]
+   }
+  }
+ ],
+ "plannedCutscenes": [],
+ "notebookPages": [],
+ "cozy": null,
+ "reserved": [],
+ "revision": "ad4f0f82c48eaa2411d0d2d4fc67b516d874d6f708c29a48be45d62902616d73"
+}

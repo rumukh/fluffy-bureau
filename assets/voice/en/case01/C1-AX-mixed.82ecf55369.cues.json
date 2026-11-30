@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "C1-AX-mixed.82ecf55369.mp3",
+  "duration": 1.515
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.12,
+   "value": "A"
+  },
+  {
+   "start": 0.12,
+   "end": 0.39,
+   "value": "B"
+  },
+  {
+   "start": 0.39,
+   "end": 0.66,
+   "value": "A"
+  },
+  {
+   "start": 0.66,
+   "end": 0.83,
+   "value": "D"
+  },
+  {
+   "start": 0.83,
+   "end": 0.9,
+   "value": "C"
+  },
+  {
+   "start": 0.9,
+   "end": 1.32,
+   "value": "B"
+  },
+  {
+   "start": 1.32,
+   "end": 1.48,
+   "value": "X"
+  }
+ ]
+}

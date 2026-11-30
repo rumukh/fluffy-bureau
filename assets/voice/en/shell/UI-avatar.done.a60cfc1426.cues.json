@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "UI-avatar.done.a60cfc1426.mp3",
+  "duration": 0.575
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.09,
+   "value": "B"
+  },
+  {
+   "start": 0.09,
+   "end": 0.49,
+   "value": "C"
+  },
+  {
+   "start": 0.49,
+   "end": 0.53,
+   "value": "X"
+  }
+ ]
+}

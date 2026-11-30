@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "C3-2-B02.8c55105e74.mp3",
+  "duration": 1.254
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.17,
+   "value": "B"
+  },
+  {
+   "start": 0.17,
+   "end": 0.24,
+   "value": "C"
+  },
+  {
+   "start": 0.24,
+   "end": 1.15,
+   "value": "B"
+  },
+  {
+   "start": 1.15,
+   "end": 1.21,
+   "value": "X"
+  }
+ ]
+}

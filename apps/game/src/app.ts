@@ -27,6 +27,7 @@ import { Assets } from './assets.js';
 import { Voice } from './audio.js';
 import { button, focusFirst, h, setErrorSink } from './dom.js';
 import { renderCozy, renderPages } from './cozy-ui.js';
+import { displayName, msg, type Locale } from './i18n/index.js';
 import { createLabels, type Label, type LabelLookup } from './labels.js';
 import { Offline } from './offline.js';
 import { avatarFigure, createPresenter, type Presenter } from './presenter.js';
@@ -42,6 +43,8 @@ export interface AppOptions {
   packs: FluffyPack[];
   assets: Assets;
   storage?: SaveStorage;
+  /** Language of the loaded packs, voices and interface (fixed for this page load). */
+  locale?: Locale;
 }
 
 export type Overlay =
@@ -68,6 +71,7 @@ export class App {
   readonly storage: SaveStorage;
   readonly assets: Assets;
   readonly library: PackLibrary;
+  readonly locale: Locale;
   device!: DeviceState;
   prefs: ProfilePrefs | null = null;
   session: ProfileSession | null = null;
@@ -97,6 +101,7 @@ export class App {
     this.root = options.root;
     this.assets = options.assets;
     this.library = options.library;
+    this.locale = options.locale ?? 'ru';
     this.storage = options.storage ?? new IndexedDbSaveStorage('fluffy-bureau');
     this.deviceRecord = deviceStore(this.storage);
     const shared = options.packs.find((p) => p.id === 'shared');
@@ -117,7 +122,7 @@ export class App {
     this.voice = new Voice(options.assets, options.baseUrl);
     this.voice.registerPacks(options.packs);
     this.voice.registerAudio();
-    this.offline = new Offline(options.baseUrl, options.buildId);
+    this.offline = new Offline(options.baseUrl, options.buildId, this.locale);
     this.screenNode = h('main', { class: 'screen', id: 'screen' });
     this.overlayNode = h('dialog', { class: 'overlay' });
     this.overlayNode.addEventListener('cancel', (event) => {
@@ -166,6 +171,10 @@ export class App {
       );
     }
     this.voice.setVolumes(this.device.volumes);
+    // The language this page runs in becomes the device's choice (a ?lang= link, or the browser
+    // language on a new device), so the next launch opens in it too.
+    if (this.device.locale !== this.locale)
+      void this.updateDevice((device) => void (device.locale = this.locale), false).catch(() => {});
     this.applyPrefs();
     matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', () =>
       this.applyPrefs(),
@@ -241,6 +250,20 @@ export class App {
     if (rerender) this.render();
   }
 
+  /**
+   * Switches the language (parent corner): saved on the device, then the app reloads in it. Packs,
+   * voices and labels belong to one language, so a run in progress restarts its current scene, as
+   * after a content update.
+   */
+  async setLanguage(locale: Locale): Promise<void> {
+    if (locale === this.locale) return;
+    await this.updateDevice((device) => void (device.locale = locale), false);
+    await this.closeSession();
+    const url = new URL(location.href);
+    url.searchParams.delete('lang');
+    location.replace(url.href);
+  }
+
   // ------------------------------------------------------------ profiles and sessions
 
   view(): GameView | null {
@@ -277,6 +300,7 @@ export class App {
       profileId,
       library: this.library,
       engineRevision: '17ed4bebd329',
+      defaultName: msg('name.default'),
     });
     if (result.kind === 'recovery') {
       this.recovery = result;
@@ -565,14 +589,14 @@ export class App {
       const avatar = this.assets.avatar(profile.species, profile.scarf);
       return button(
         {
-          label: profile.name || t('profile.new'),
+          label: profile.name ? displayName(profile.name) : t('profile.new'),
           class: 'profile-card',
           key: `profile-${profile.id}`,
           content: h(
             'span',
             { class: 'profile-card-body' },
             h('span', { class: 'profile-avatar' }, avatarFigure(avatar, profile.scarf)),
-            h('span', { class: 'label' }, profile.name || '…'),
+            h('span', { class: 'label' }, profile.name ? displayName(profile.name) : '…'),
           ),
         },
         () => this.openSession(profile.id),
@@ -630,25 +654,21 @@ export class App {
     return h(
       'section',
       { class: 'recovery-screen', role: 'alert', dataset: { testid: 'recovery' } },
-      h('h1', null, 'Сохранение не открывается'),
-      h(
-        'p',
-        null,
-        'Прогресс этого профиля не удалось прочитать. Ничего не удалено. Позовите взрослого.',
-      ),
+      h('h1', null, msg('recovery.title')),
+      h('p', null, msg('recovery.body')),
       recovery.original !== undefined
-        ? button({ label: 'Скачать файл сохранения как есть', key: 'rec-export' }, () =>
+        ? button({ label: msg('recovery.export'), key: 'rec-export' }, () =>
             downloadText(`fluffy-recovery-${profileId}.json`, recovery.original!),
           )
         : null,
       recovery.previous !== undefined
-        ? button({ label: 'Вернуть предыдущее сохранение', key: 'rec-prev' }, async () => {
+        ? button({ label: msg('recovery.previous'), key: 'rec-prev' }, async () => {
             await recovery.usePrevious();
             await done();
           })
         : null,
-      button({ label: 'Начать профиль заново (прогресс пропадёт)', key: 'rec-reset' }, async () => {
-        if (!confirm('Удалить прогресс этого профиля и начать заново?')) return;
+      button({ label: msg('recovery.reset'), key: 'rec-reset' }, async () => {
+        if (!confirm(msg('recovery.resetConfirm'))) return;
         await recovery.reset();
         await done();
       }),
@@ -777,7 +797,7 @@ export class App {
                     h(
                       'li',
                       { class: 'fact-card' },
-                      h('span', { class: 'truth' }, 'Это правда'),
+                      h('span', { class: 'truth' }, msg('fact.truth')),
                       h('p', null, fact.line.text),
                       this.earButton(fact.line, `fact-${fact.id}`),
                     ),
@@ -802,14 +822,18 @@ export class App {
                     h(
                       'li',
                       { class: step.adultOnly ? 'adult-only' : '' },
-                      step.adultOnly ? h('strong', null, '👩 Только взрослый: ') : null,
+                      step.adultOnly ? h('strong', null, `👩 ${msg('activity.adultOnly')} `) : null,
                       step.line.text,
                     ),
                   ),
                 ),
                 ...activity.safety.map((line) => h('p', { class: 'safety' }, '⚠ ', line.text)),
                 activity.allergens.length
-                  ? h('p', { class: 'allergens' }, `Аллергены: ${activity.allergens.join(', ')}.`)
+                  ? h(
+                      'p',
+                      { class: 'allergens' },
+                      msg('activity.allergens', { list: activity.allergens.join(', ') }),
+                    )
                   : null,
               ),
             ),
@@ -896,7 +920,7 @@ export class App {
       case 'parent-gate':
         return { title: t('parent.enter'), node: renderParentGate(this, close) };
       case 'parent':
-        return { title: 'Родительский уголок', node: renderParentCorner(this, close) };
+        return { title: msg('parent.title'), node: renderParentCorner(this, close) };
       case 'notebook':
         return { title: t('hud.notebook'), node: renderNotebook(this, close) };
       case 'cozy':

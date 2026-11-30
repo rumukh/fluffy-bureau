@@ -1,4 +1,5 @@
 // Content and asset loading for the browser app.
+import type { Locale } from '@fluffy/content';
 import { PackLibrary, type FluffyPack } from '@fluffy/game-core';
 import { EMPTY_MANIFEST, type AssetManifest } from './assets.js';
 
@@ -13,10 +14,16 @@ async function getJson<T>(url: string): Promise<T> {
   return (await response.json()) as T;
 }
 
+/** Content index of a language: Russian packs in content/, translations in content/<locale>/. */
+export function contentIndexPath(locale: Locale): string {
+  return locale === 'ru' ? 'content/index.json' : `content/${locale}/index.json`;
+}
+
 export async function loadContent(
   baseUrl: string,
+  locale: Locale = 'ru',
 ): Promise<{ library: PackLibrary; packs: FluffyPack[] }> {
-  const index = await getJson<ContentIndexFile>(new URL('content/index.json', baseUrl).href);
+  const index = await getJson<ContentIndexFile>(new URL(contentIndexPath(locale), baseUrl).href);
   const packs = await Promise.all(
     index.packs.map(async (ref) => {
       const pack = await getJson<FluffyPack>(new URL(ref.url, baseUrl).href);

@@ -12,6 +12,11 @@ export const MANIFEST_FORMAT = 'fluffy-voice-manifest' as const;
 export const NAME_PLACEHOLDER = '{имя}';
 export const NAME_TTS = 'пушинка';
 
+/** Content locales: the authored language and its translations (content/i18n/<locale>/). */
+export const LOCALES = ['ru', 'en'] as const;
+export type Locale = (typeof LOCALES)[number];
+export const SOURCE_LOCALE: Locale = 'ru';
+
 export type PackId = string; // shared | prologue | case01-l1 ... case08-l3
 export type LineId = string; // see docs/content/ID_PATTERNS.md
 export type SceneId = string;

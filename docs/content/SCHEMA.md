@@ -16,6 +16,9 @@
 | `docs/content/CHANGELOG_RU.md` | Every textual change: before → after, reason, R/T/D reference (generated from sources). |
 | `docs/content/VALIDATION_REPORT.md` | Validation report (generated). |
 | `docs/content/ID_PATTERNS.md` | ID rules. |
+| `content/i18n/<locale>/` | Translation overlays (English: `content/i18n/en`, see `docs/content/i18n/EN.md`). Each translated line records the Russian `rev` it translates. |
+| `packages/content/locales/<locale>/` | Generated per locale: `packs/<id>.json` (the released packs, compiled from the same sources with the overlay and validated with the same rules) and `voice-manifest.json`. `packsEn` in `@fluffy/content` exports the English packs. |
+| `docs/content/i18n/<locale>/<source>.md` | Side-by-side review tables (generated). |
 
 ## Pack
 

@@ -40,11 +40,15 @@ export interface ProfileEntry {
 
 export type BreakMinutes = 0 | 15 | 20 | 30 | 45;
 
+/** Interface and content language of the device (absent on devices set up before English). */
+export type DeviceLocale = 'ru' | 'en';
+
 export interface DeviceState {
   v: 1;
   profiles: ProfileEntry[];
   volumes: { narration: number; music: number; effects: number };
   breakMinutes: BreakMinutes;
+  locale?: DeviceLocale;
 }
 
 export const DEFAULT_DEVICE: DeviceState = {
@@ -68,6 +72,7 @@ export function isDeviceState(value: unknown): value is DeviceState {
   )
     return false;
   if (![0, 15, 20, 30, 45].includes(value.breakMinutes as number)) return false;
+  if (value.locale !== undefined && value.locale !== 'ru' && value.locale !== 'en') return false;
   const ids = new Set<string>();
   return value.profiles.every((p) => {
     if (!isRecord(p) || typeof p.id !== 'string' || !/^p-[a-z0-9]{4,32}$/.test(p.id)) return false;
@@ -255,6 +260,8 @@ export interface SessionOptions {
   profileId: string;
   library: PackLibrary;
   engineRevision: string;
+  /** How the content's language shows a player who kept the default name. */
+  defaultName?: string;
 }
 
 function metadata(profileId: string, engineRevision: string) {
@@ -304,7 +311,7 @@ export async function openProfile(options: SessionOptions): Promise<ProfileSessi
       async usePrevious() {
         if (!history.previous) throw new Error('No previous copy');
         const candidate = importSave(history.previous.payload, policy);
-        const probe = createGame(library);
+        const probe = createGame(library, { defaultName: options.defaultName });
         try {
           await adopt(probe, candidate);
         } finally {
@@ -329,6 +336,7 @@ export async function openProfile(options: SessionOptions): Promise<ProfileSessi
   const game = createGame(library, {
     checkpoint: createSaveCheckpoint(saves, metadata(profileId, engineRevision)),
     seed: profileId,
+    defaultName: options.defaultName,
   });
   let migrated = false;
   if (saved) {

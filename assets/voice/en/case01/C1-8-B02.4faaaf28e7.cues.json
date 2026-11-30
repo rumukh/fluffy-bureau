@@ -1,0 +1,43 @@
+{
+ "metadata": {
+  "soundFile": "C1-8-B02.4faaaf28e7.mp3",
+  "duration": 0.94
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.26,
+   "value": "C"
+  },
+  {
+   "start": 0.26,
+   "end": 0.33,
+   "value": "G"
+  },
+  {
+   "start": 0.33,
+   "end": 0.4,
+   "value": "B"
+  },
+  {
+   "start": 0.4,
+   "end": 0.61,
+   "value": "C"
+  },
+  {
+   "start": 0.61,
+   "end": 0.84,
+   "value": "A"
+  },
+  {
+   "start": 0.84,
+   "end": 0.89,
+   "value": "X"
+  }
+ ]
+}

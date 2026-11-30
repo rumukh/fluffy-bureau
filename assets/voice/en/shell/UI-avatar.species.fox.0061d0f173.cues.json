@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "UI-avatar.species.fox.0061d0f173.mp3",
+  "duration": 1.176
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.26,
+   "value": "G"
+  },
+  {
+   "start": 0.26,
+   "end": 0.4,
+   "value": "D"
+  },
+  {
+   "start": 0.4,
+   "end": 0.68,
+   "value": "B"
+  },
+  {
+   "start": 0.68,
+   "end": 1.03,
+   "value": "C"
+  },
+  {
+   "start": 1.03,
+   "end": 1.13,
+   "value": "X"
+  }
+ ]
+}

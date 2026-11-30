@@ -1,0 +1,78 @@
+{
+ "metadata": {
+  "soundFile": "ACT-C1-18.7f8ae4462d.mp3",
+  "duration": 2.926
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.18,
+   "value": "B"
+  },
+  {
+   "start": 0.18,
+   "end": 0.32,
+   "value": "C"
+  },
+  {
+   "start": 0.32,
+   "end": 0.39,
+   "value": "B"
+  },
+  {
+   "start": 0.39,
+   "end": 0.53,
+   "value": "C"
+  },
+  {
+   "start": 0.53,
+   "end": 1.49,
+   "value": "B"
+  },
+  {
+   "start": 1.49,
+   "end": 1.87,
+   "value": "X"
+  },
+  {
+   "start": 1.87,
+   "end": 1.93,
+   "value": "B"
+  },
+  {
+   "start": 1.93,
+   "end": 1.99,
+   "value": "A"
+  },
+  {
+   "start": 1.99,
+   "end": 2.18,
+   "value": "C"
+  },
+  {
+   "start": 2.18,
+   "end": 2.32,
+   "value": "B"
+  },
+  {
+   "start": 2.32,
+   "end": 2.53,
+   "value": "F"
+  },
+  {
+   "start": 2.53,
+   "end": 2.81,
+   "value": "B"
+  },
+  {
+   "start": 2.81,
+   "end": 2.88,
+   "value": "X"
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "metadata": {
+  "soundFile": "C2-L3-10-02.cddd19a097.mp3",
+  "duration": 2.299
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.12,
+   "value": "C"
+  },
+  {
+   "start": 0.12,
+   "end": 0.19,
+   "value": "B"
+  },
+  {
+   "start": 0.19,
+   "end": 0.33,
+   "value": "C"
+  },
+  {
+   "start": 0.33,
+   "end": 0.54,
+   "value": "A"
+  },
+  {
+   "start": 0.54,
+   "end": 0.59,
+   "value": "B"
+  },
+  {
+   "start": 0.59,
+   "end": 0.64,
+   "value": "C"
+  },
+  {
+   "start": 0.64,
+   "end": 0.92,
+   "value": "E"
+  },
+  {
+   "start": 0.92,
+   "end": 1.06,
+   "value": "F"
+  },
+  {
+   "start": 1.06,
+   "end": 1.2,
+   "value": "B"
+  },
+  {
+   "start": 1.2,
+   "end": 1.34,
+   "value": "C"
+  },
+  {
+   "start": 1.34,
+   "end": 1.41,
+   "value": "B"
+  },
+  {
+   "start": 1.41,
+   "end": 1.48,
+   "value": "C"
+  },
+  {
+   "start": 1.48,
+   "end": 1.83,
+   "value": "D"
+  },
+  {
+   "start": 1.83,
+   "end": 1.97,
+   "value": "E"
+  },
+  {
+   "start": 1.97,
+   "end": 2.18,
+   "value": "B"
+  },
+  {
+   "start": 2.18,
+   "end": 2.25,
+   "value": "X"
+  }
+ ]
+}

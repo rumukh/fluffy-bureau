@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "C1-AX-shed.2680d03474.mp3",
+  "duration": 1.149
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.07,
+   "value": "X"
+  },
+  {
+   "start": 0.07,
+   "end": 0.16,
+   "value": "B"
+  },
+  {
+   "start": 0.16,
+   "end": 0.24,
+   "value": "A"
+  },
+  {
+   "start": 0.24,
+   "end": 0.35,
+   "value": "C"
+  },
+  {
+   "start": 0.35,
+   "end": 0.7,
+   "value": "B"
+  },
+  {
+   "start": 0.7,
+   "end": 0.84,
+   "value": "C"
+  },
+  {
+   "start": 0.84,
+   "end": 1.05,
+   "value": "B"
+  },
+  {
+   "start": 1.05,
+   "end": 1.1,
+   "value": "X"
+  }
+ ]
+}

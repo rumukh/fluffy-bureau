@@ -1,4 +1,5 @@
 // Asset resolution: A's manifest (copied by the build) with generated SVG placeholders as fallback.
+import type { Locale } from '@fluffy/content';
 import type { Scarf, Species } from '@fluffy/game-core';
 
 export interface HotspotRect {
@@ -43,6 +44,16 @@ export interface AssetManifest {
   files: Record<string, string>;
   /** Animation documents by document ID: asset ID, format and (for rigs) atlas IDs. */
   documents: Record<string, { asset: string; format: string; atlases: string[] }>;
+  /** Per-language assets of translations: narration, mouth cues and art with lettering. */
+  locales?: Partial<Record<Locale, LocaleAssets>>;
+}
+
+/** A translation's own narration and the art it replaces (by asset ID or document file name). */
+export interface LocaleAssets {
+  voice: AssetManifest['voice'];
+  cueBundles: string[];
+  assets?: AssetManifest['assets'];
+  files?: Record<string, string>;
 }
 
 export interface PuppetDocuments {
@@ -177,10 +188,29 @@ function escapeXml(text: string): string {
 }
 
 export class Assets {
+  readonly manifest: AssetManifest;
+
+  /**
+   * A translation uses only its own narration (a line without a recording is text-only, never read
+   * in another language) and its own versions of art with lettering.
+   */
   constructor(
-    readonly manifest: AssetManifest,
+    manifest: AssetManifest,
     readonly baseUrl: string,
-  ) {}
+    readonly locale: Locale = 'ru',
+  ) {
+    const own = locale === 'ru' ? undefined : manifest.locales?.[locale];
+    this.manifest =
+      locale === 'ru'
+        ? manifest
+        : {
+            ...manifest,
+            voice: own?.voice ?? {},
+            cueBundles: own?.cueBundles ?? [],
+            assets: { ...manifest.assets, ...own?.assets },
+            files: { ...manifest.files, ...own?.files },
+          };
+  }
 
   url(path: string): string {
     return new URL(path, this.baseUrl).href;

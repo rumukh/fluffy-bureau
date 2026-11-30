@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "UI-hud.next.c6da133ca3.mp3",
+  "duration": 0.784
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.33,
+   "value": "C"
+  },
+  {
+   "start": 0.33,
+   "end": 0.68,
+   "value": "B"
+  },
+  {
+   "start": 0.68,
+   "end": 0.75,
+   "value": "X"
+  }
+ ]
+}

@@ -181,6 +181,17 @@ describe('profile sessions', () => {
     await expect(prefs.update((p) => ({ ...p, textScale: 3 }))).rejects.toThrow();
   });
 
+  it('remembers the device language and rejects unknown ones', async () => {
+    const storage = new MemorySaveStorage();
+    const device = deviceStore(storage);
+    expect((await device.load()).locale).toBeUndefined();
+    await device.update((d) => {
+      d.locale = 'en';
+    });
+    expect((await deviceStore(storage).load()).locale).toBe('en');
+    await expect(device.update((d) => ({ ...d, locale: 'de' as 'en' }))).rejects.toThrow();
+  });
+
   it('gives one window the profile lock and lets another take it over', async () => {
     const holders = new Map<string, () => void>();
     const locks: LockManagerLike = {

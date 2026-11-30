@@ -1,0 +1,58 @@
+{
+ "metadata": {
+  "soundFile": "RW-heart.db6c8a2299.mp3",
+  "duration": 1.228
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.19,
+   "value": "C"
+  },
+  {
+   "start": 0.19,
+   "end": 0.33,
+   "value": "B"
+  },
+  {
+   "start": 0.33,
+   "end": 0.54,
+   "value": "C"
+  },
+  {
+   "start": 0.54,
+   "end": 0.61,
+   "value": "B"
+  },
+  {
+   "start": 0.61,
+   "end": 0.75,
+   "value": "D"
+  },
+  {
+   "start": 0.75,
+   "end": 0.89,
+   "value": "B"
+  },
+  {
+   "start": 0.89,
+   "end": 1.02,
+   "value": "X"
+  },
+  {
+   "start": 1.02,
+   "end": 1.14,
+   "value": "B"
+  },
+  {
+   "start": 1.14,
+   "end": 1.18,
+   "value": "X"
+  }
+ ]
+}

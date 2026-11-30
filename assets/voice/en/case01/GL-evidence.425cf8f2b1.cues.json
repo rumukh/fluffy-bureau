@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "GL-evidence.425cf8f2b1.mp3",
+  "duration": 0.653
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.1,
+   "value": "B"
+  },
+  {
+   "start": 0.1,
+   "end": 0.57,
+   "value": "F"
+  },
+  {
+   "start": 0.57,
+   "end": 0.62,
+   "value": "X"
+  }
+ ]
+}

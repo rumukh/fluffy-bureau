@@ -1,0 +1,83 @@
+{
+ "metadata": {
+  "soundFile": "CZ-kartofan-INV.8d942edeb3.mp3",
+  "duration": 3.291
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.22,
+   "value": "C"
+  },
+  {
+   "start": 0.22,
+   "end": 0.31,
+   "value": "A"
+  },
+  {
+   "start": 0.31,
+   "end": 0.9,
+   "value": "B"
+  },
+  {
+   "start": 0.9,
+   "end": 0.97,
+   "value": "C"
+  },
+  {
+   "start": 0.97,
+   "end": 1.03,
+   "value": "B"
+  },
+  {
+   "start": 1.03,
+   "end": 1.11,
+   "value": "A"
+  },
+  {
+   "start": 1.11,
+   "end": 1.58,
+   "value": "B"
+  },
+  {
+   "start": 1.58,
+   "end": 1.66,
+   "value": "A"
+  },
+  {
+   "start": 1.66,
+   "end": 1.8,
+   "value": "G"
+  },
+  {
+   "start": 1.8,
+   "end": 1.94,
+   "value": "B"
+  },
+  {
+   "start": 1.94,
+   "end": 2.36,
+   "value": "C"
+  },
+  {
+   "start": 2.36,
+   "end": 2.57,
+   "value": "B"
+  },
+  {
+   "start": 2.57,
+   "end": 2.71,
+   "value": "G"
+  },
+  {
+   "start": 2.71,
+   "end": 3.2,
+   "value": "B"
+  },
+  {
+   "start": 3.2,
+   "end": 3.24,
+   "value": "X"
+  }
+ ]
+}

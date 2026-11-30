@@ -1,0 +1,88 @@
+{
+ "metadata": {
+  "soundFile": "RW-c3-sticker-1.3ed73108b6.mp3",
+  "duration": 2.429
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.09,
+   "value": "H"
+  },
+  {
+   "start": 0.09,
+   "end": 0.15,
+   "value": "C"
+  },
+  {
+   "start": 0.15,
+   "end": 0.22,
+   "value": "B"
+  },
+  {
+   "start": 0.22,
+   "end": 0.36,
+   "value": "C"
+  },
+  {
+   "start": 0.36,
+   "end": 0.43,
+   "value": "E"
+  },
+  {
+   "start": 0.43,
+   "end": 0.5,
+   "value": "B"
+  },
+  {
+   "start": 0.5,
+   "end": 0.58,
+   "value": "A"
+  },
+  {
+   "start": 0.58,
+   "end": 0.65,
+   "value": "D"
+  },
+  {
+   "start": 0.65,
+   "end": 1.14,
+   "value": "B"
+  },
+  {
+   "start": 1.14,
+   "end": 1.63,
+   "value": "E"
+  },
+  {
+   "start": 1.63,
+   "end": 1.84,
+   "value": "C"
+  },
+  {
+   "start": 1.84,
+   "end": 1.91,
+   "value": "B"
+  },
+  {
+   "start": 1.91,
+   "end": 2.05,
+   "value": "D"
+  },
+  {
+   "start": 2.05,
+   "end": 2.33,
+   "value": "B"
+  },
+  {
+   "start": 2.33,
+   "end": 2.38,
+   "value": "X"
+  }
+ ]
+}

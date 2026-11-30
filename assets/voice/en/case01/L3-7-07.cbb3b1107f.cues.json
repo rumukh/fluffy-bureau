@@ -1,0 +1,93 @@
+{
+ "metadata": {
+  "soundFile": "L3-7-07.cbb3b1107f.mp3",
+  "duration": 3.004
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.12,
+   "value": "B"
+  },
+  {
+   "start": 0.12,
+   "end": 0.18,
+   "value": "C"
+  },
+  {
+   "start": 0.18,
+   "end": 0.46,
+   "value": "B"
+  },
+  {
+   "start": 0.46,
+   "end": 0.54,
+   "value": "A"
+  },
+  {
+   "start": 0.54,
+   "end": 0.62,
+   "value": "C"
+  },
+  {
+   "start": 0.62,
+   "end": 0.76,
+   "value": "B"
+  },
+  {
+   "start": 0.76,
+   "end": 0.84,
+   "value": "A"
+  },
+  {
+   "start": 0.84,
+   "end": 1.0,
+   "value": "D"
+  },
+  {
+   "start": 1.0,
+   "end": 1.07,
+   "value": "C"
+  },
+  {
+   "start": 1.07,
+   "end": 1.7,
+   "value": "B"
+  },
+  {
+   "start": 1.7,
+   "end": 1.77,
+   "value": "C"
+  },
+  {
+   "start": 1.77,
+   "end": 2.25,
+   "value": "B"
+  },
+  {
+   "start": 2.25,
+   "end": 2.33,
+   "value": "A"
+  },
+  {
+   "start": 2.33,
+   "end": 2.76,
+   "value": "D"
+  },
+  {
+   "start": 2.76,
+   "end": 2.9,
+   "value": "B"
+  },
+  {
+   "start": 2.9,
+   "end": 2.97,
+   "value": "X"
+  }
+ ]
+}

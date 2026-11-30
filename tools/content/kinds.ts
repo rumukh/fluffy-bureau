@@ -116,7 +116,11 @@ export function kindAssets(c: MinigameConfig): string[] {
 }
 
 const samePattern = (a: LightPattern, b: LightPattern) => a.length === b.length && a.every((x, i) => x === b[i]);
-const STOP = new Set(['и', 'в', 'на', 'с', 'у', 'за', 'под', 'к', 'по', 'о', 'об', 'а', 'не']);
+// Function words never count as naming the answer (Russian sources and their English translation).
+const STOP = new Set([
+  'и', 'в', 'на', 'с', 'у', 'за', 'под', 'к', 'по', 'о', 'об', 'а', 'не',
+  'the', 'and', 'for', 'with', 'from', 'into', 'under', 'near', 'not', 'its', 'his', 'her', 'their', 'our', 'your',
+]);
 
 /**
  * Semantic checks. `labelText` resolves line IDs; `axisLabel(axis, value)` gives the notebook label

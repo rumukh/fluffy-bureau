@@ -1,0 +1,63 @@
+{
+ "metadata": {
+  "soundFile": "UI-hud.version.2dd8f75c1b.mp3",
+  "duration": 1.149
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.15,
+   "value": "B"
+  },
+  {
+   "start": 0.15,
+   "end": 0.22,
+   "value": "G"
+  },
+  {
+   "start": 0.22,
+   "end": 0.29,
+   "value": "C"
+  },
+  {
+   "start": 0.29,
+   "end": 0.43,
+   "value": "B"
+  },
+  {
+   "start": 0.43,
+   "end": 0.5,
+   "value": "G"
+  },
+  {
+   "start": 0.5,
+   "end": 0.57,
+   "value": "E"
+  },
+  {
+   "start": 0.57,
+   "end": 0.64,
+   "value": "B"
+  },
+  {
+   "start": 0.64,
+   "end": 0.85,
+   "value": "E"
+  },
+  {
+   "start": 0.85,
+   "end": 1.06,
+   "value": "C"
+  },
+  {
+   "start": 1.06,
+   "end": 1.1,
+   "value": "X"
+  }
+ ]
+}

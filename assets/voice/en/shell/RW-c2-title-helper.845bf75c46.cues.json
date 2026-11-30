@@ -1,0 +1,73 @@
+{
+ "metadata": {
+  "soundFile": "RW-c2-title-helper.845bf75c46.mp3",
+  "duration": 2.612
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.19,
+   "value": "B"
+  },
+  {
+   "start": 0.19,
+   "end": 0.26,
+   "value": "C"
+  },
+  {
+   "start": 0.26,
+   "end": 0.47,
+   "value": "B"
+  },
+  {
+   "start": 0.47,
+   "end": 1.13,
+   "value": "X"
+  },
+  {
+   "start": 1.13,
+   "end": 1.37,
+   "value": "B"
+  },
+  {
+   "start": 1.37,
+   "end": 1.44,
+   "value": "C"
+  },
+  {
+   "start": 1.44,
+   "end": 1.82,
+   "value": "B"
+  },
+  {
+   "start": 1.82,
+   "end": 1.9,
+   "value": "C"
+  },
+  {
+   "start": 1.9,
+   "end": 2.18,
+   "value": "B"
+  },
+  {
+   "start": 2.18,
+   "end": 2.32,
+   "value": "C"
+  },
+  {
+   "start": 2.32,
+   "end": 2.53,
+   "value": "B"
+  },
+  {
+   "start": 2.53,
+   "end": 2.58,
+   "value": "X"
+  }
+ ]
+}

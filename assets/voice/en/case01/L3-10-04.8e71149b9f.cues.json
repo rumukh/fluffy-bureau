@@ -1,0 +1,113 @@
+{
+ "metadata": {
+  "soundFile": "L3-10-04.8e71149b9f.mp3",
+  "duration": 3.422
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.1,
+   "value": "C"
+  },
+  {
+   "start": 0.1,
+   "end": 0.23,
+   "value": "B"
+  },
+  {
+   "start": 0.23,
+   "end": 0.3,
+   "value": "F"
+  },
+  {
+   "start": 0.3,
+   "end": 0.37,
+   "value": "B"
+  },
+  {
+   "start": 0.37,
+   "end": 0.79,
+   "value": "C"
+  },
+  {
+   "start": 0.79,
+   "end": 0.87,
+   "value": "A"
+  },
+  {
+   "start": 0.87,
+   "end": 1.02,
+   "value": "C"
+  },
+  {
+   "start": 1.02,
+   "end": 1.09,
+   "value": "G"
+  },
+  {
+   "start": 1.09,
+   "end": 1.17,
+   "value": "A"
+  },
+  {
+   "start": 1.17,
+   "end": 1.38,
+   "value": "F"
+  },
+  {
+   "start": 1.38,
+   "end": 1.46,
+   "value": "A"
+  },
+  {
+   "start": 1.46,
+   "end": 1.6,
+   "value": "C"
+  },
+  {
+   "start": 1.6,
+   "end": 2.25,
+   "value": "B"
+  },
+  {
+   "start": 2.25,
+   "end": 2.36,
+   "value": "C"
+  },
+  {
+   "start": 2.36,
+   "end": 2.43,
+   "value": "B"
+  },
+  {
+   "start": 2.43,
+   "end": 2.51,
+   "value": "A"
+  },
+  {
+   "start": 2.51,
+   "end": 2.82,
+   "value": "B"
+  },
+  {
+   "start": 2.82,
+   "end": 2.9,
+   "value": "A"
+  },
+  {
+   "start": 2.9,
+   "end": 3.33,
+   "value": "E"
+  },
+  {
+   "start": 3.33,
+   "end": 3.37,
+   "value": "X"
+  }
+ ]
+}

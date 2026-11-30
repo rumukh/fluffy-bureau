@@ -1,0 +1,506 @@
+{
+ "version": 1,
+ "language": "en-GB",
+ "engine": {
+  "name": "VoxCPM2",
+  "model": "openbmb/VoxCPM2",
+  "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+  "licence": "Apache-2.0",
+  "cfg": 2.0,
+  "steps": 10
+ },
+ "notes": "Local voices only. Each character's voice is designed once from a description (VoxCPM2 voice design), picked by tools/assets/voice/audition_en.py from scored candidates, then every line is cloned from that reference clip with the line's delivery as style guidance (controllable cloning), so the timbre stays the same across lines. References live outside the repo (masters); their SHA-256 is recorded here.",
+ "speakers": {
+  "narrator": {
+   "design": [
+    "A warm, calm British woman in her thirties, a gentle storyteller reading a bedtime story to a child, clear and soft",
+    "A kind, soothing female narrator with a light British accent, unhurried and friendly, like a children's audiobook reader",
+    "A gentle British woman with a smooth, warm voice, calm and reassuring, speaking clearly to a young child"
+   ],
+   "audition": [
+    "Once upon a time, in the cosy town of Fluffington, a new detective arrived at the Bureau.",
+    "Did you know? Bees dance to tell their friends where the flowers are."
+   ],
+   "target": {
+    "kind": "female",
+    "f0": [
+     150,
+     240
+    ],
+    "pace": "calm"
+   },
+   "reference": {
+    "candidate": "narrator-d1-s2003",
+    "description": "A kind, soothing female narrator with a light British accent, unhurried and friendly, like a children's audiobook reader",
+    "seed": 2003,
+    "file": "references/narrator.wav",
+    "text": "Once upon a time, in the cosy town of Fluffington, a new detective arrived at the Bureau.",
+    "sha256": "9213019436542a7be078bdb4051268b23775f36988d67fc487d7cfd69c65f1f3",
+    "scores": {
+     "wer": 0.0588,
+     "class": 0.82,
+     "shares": {
+      "male": 0.133,
+      "female": 0.82,
+      "child": 0.047
+     },
+     "f0": 218.2,
+     "pace": 2.824,
+     "clone_sim": 0.962,
+     "score": 2.838,
+     "nearest": 0.903
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  },
+  "khvosts": {
+   "design": [
+    "An elderly British gentleman with a kind, grandfatherly voice, slow and thoughtful, warm and slightly husky, like a wise old detective",
+    "A gentle old man with a deep, warm British voice, unhurried and wise, smiling as he speaks to a child",
+    "A kindly retired detective in his seventies, soft British accent, low warm voice, calm and patient"
+   ],
+   "audition": [
+    "Elementary, little fluff! A good detective trusts clues, not first impressions.",
+    "Hmm. Let me think about this for a little moment."
+   ],
+   "target": {
+    "kind": "male",
+    "f0": [
+     70,
+     140
+    ],
+    "pace": "slow"
+   },
+   "reference": {
+    "candidate": "khvosts-d1-s2003",
+    "description": "A gentle old man with a deep, warm British voice, unhurried and wise, smiling as he speaks to a child",
+    "seed": 2003,
+    "file": "references/khvosts.wav",
+    "text": "Elementary, little fluff! A good detective trusts clues, not first impressions.",
+    "sha256": "ccb159790b5585b97327a8eeffa2ec2b136db0fc62450c713aa9cc589a1539fa",
+    "scores": {
+     "wer": 0.0,
+     "class": 0.964,
+     "shares": {
+      "male": 0.964,
+      "female": 0.034,
+      "child": 0.001
+     },
+     "f0": 138.6,
+     "pace": 1.774,
+     "clone_sim": 0.981,
+     "score": 3.401,
+     "nearest": 0.89
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  },
+  "watsony": {
+   "design": [
+    "A cheerful, caring British woman in her forties with a light, friendly voice, slightly scatterbrained and always smiling",
+    "A warm, bubbly middle-aged woman with a soft British accent, kind and a little forgetful, chatty and sweet",
+    "A friendly, motherly British lady with a bright, gentle voice, caring and a bit absent-minded",
+    "A chatty, warm Englishwoman in her fifties with a rounded, slightly husky voice, kind and a little absent-minded",
+    "A cosy, bubbly middle-aged lady with a soft West Country accent, gentle and caring, a little forgetful",
+    "A friendly Welsh woman in her forties with a warm, lilting, sing-song voice, kind and scatterbrained"
+   ],
+   "audition": [
+    "Noted! Or at least, I think I wrote it down somewhere.",
+    "Oh dear, has anybody seen my glasses?"
+   ],
+   "target": {
+    "kind": "female",
+    "f0": [
+     170,
+     280
+    ],
+    "pace": "normal"
+   },
+   "reference": {
+    "candidate": "watsony-d5-s6020",
+    "description": "A friendly Welsh woman in her forties with a warm, lilting, sing-song voice, kind and scatterbrained",
+    "seed": 6020,
+    "file": "references/watsony.wav",
+    "text": "Noted! Or at least, I think I wrote it down somewhere.",
+    "sha256": "9c28f683185d9acd70347a39b90745d276ad38890a05bf9c749793399021027a",
+    "scores": {
+     "wer": 0.0,
+     "class": 0.801,
+     "shares": {
+      "male": 0.119,
+      "female": 0.801,
+      "child": 0.08
+     },
+     "f0": 291.5,
+     "pace": 2.91,
+     "clone_sim": 0.912,
+     "score": 2.805,
+     "nearest": 0.902
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  },
+  "pudding": {
+   "design": [
+    "A plump, middle-aged British man with a warm, round baritone voice, fussy and dramatic, easily flustered but good-natured",
+    "A pompous but kind town mayor, a portly British gentleman in his fifties with a full, rich male voice, speaking quickly when alarmed",
+    "A jolly, flustered middle-aged man with a deep, chubby, rumbling voice, theatrical and comical, cheerful underneath"
+   ],
+   "audition": [
+    "Disaster! My blueberry pie has vanished! Somebody do something!",
+    "As mayor of Fluffington, I demand an answer at once!"
+   ],
+   "target": {
+    "kind": "male",
+    "f0": [
+     110,
+     220
+    ],
+    "pace": "fast"
+   },
+   "reference": {
+    "candidate": "pudding-d0-s1054",
+    "description": "A plump, middle-aged British man with a warm, round baritone voice, fussy and dramatic, easily flustered but good-natured",
+    "seed": 1054,
+    "file": "references/pudding.wav",
+    "text": "Disaster! My blueberry pie has vanished! Somebody do something!",
+    "sha256": "c893d06e71da3c6b26a178a5b8a650e74d8b3c45b42f7954f26e58f4f59c92a2",
+    "scores": {
+     "wer": 0.0,
+     "class": 0.924,
+     "shares": {
+      "male": 0.924,
+      "female": 0.072,
+      "child": 0.005
+     },
+     "f0": 218.1,
+     "pace": 2.163,
+     "clone_sim": 0.911,
+     "score": 2.985,
+     "nearest": 0.89
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  },
+  "tyopa": {
+   "design": [
+    "A gentle, soft-spoken young man with a warm, timid voice, sensitive and kind, speaking softly",
+    "A shy, tender young British man with a quiet, cosy voice, a little sad but very kind",
+    "A soft, mellow young male voice, gentle and easily hurt, warm-hearted and polite"
+   ],
+   "audition": [
+    "Do you think it was me too? Everyone keeps looking at my paws.",
+    "Thank you. I feel much warmer now."
+   ],
+   "target": {
+    "kind": "male",
+    "f0": [
+     95,
+     180
+    ],
+    "pace": "normal"
+   },
+   "reference": {
+    "candidate": "tyopa-d2-s3020",
+    "description": "A soft, mellow young male voice, gentle and easily hurt, warm-hearted and polite",
+    "seed": 3020,
+    "file": "references/tyopa.wav",
+    "text": "Do you think it was me too? Everyone keeps looking at my paws.",
+    "sha256": "0898f792a4ef5538bafb957c84bd2b1e56254a1413363ad991e4bf6935b990b6",
+    "scores": {
+     "wer": 0.0,
+     "class": 0.947,
+     "shares": {
+      "male": 0.947,
+      "female": 0.051,
+      "child": 0.002
+     },
+     "f0": 112.0,
+     "pace": 3.171,
+     "clone_sim": 0.954,
+     "score": 3.325,
+     "nearest": 0.929
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  },
+  "fitilyok": {
+   "design": [
+    "A bright, quick, bubbly young voice, energetic and playful, like a cheerful little magician showing a trick",
+    "A lively, sparkly young boy with a high, ringing voice, fast and excited",
+    "An excitable young performer with a light, chirpy voice, quick and full of fun",
+    "A cheerful boy of about ten with a bright, clear voice, quick and playful, like a little stage magician",
+    "A confident, cheeky young boy with a warm, lively voice, fast-talking and full of fun",
+    "A playful boy with a clear, friendly voice, excited and quick, proud of his magic tricks"
+   ],
+   "audition": [
+    "Ta-da! Watch closely, there's nothing up my sleeves!",
+    "It's true! I was shining for him all morning long!"
+   ],
+   "target": {
+    "kind": "child",
+    "f0": [
+     200,
+     360
+    ],
+    "pace": "fast"
+   },
+   "reference": {
+    "candidate": "fitilyok-d4-s5037",
+    "description": "A confident, cheeky young boy with a warm, lively voice, fast-talking and full of fun",
+    "seed": 5037,
+    "file": "references/fitilyok.wav",
+    "text": "Ta-da! Watch closely, there's nothing up my sleeves!",
+    "sha256": "09a14d87646c1dead30694397c60f407e5d451f0f9ee4a549521ed2d6cf445ea",
+    "scores": {
+     "wer": 0.0,
+     "class": 0.214,
+     "shares": {
+      "male": 0.62,
+      "female": 0.166,
+      "child": 0.214
+     },
+     "f0": 269.5,
+     "pace": 2.381,
+     "clone_sim": 0.948,
+     "score": 1.7,
+     "nearest": 0.929
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  },
+  "kartofan": {
+   "design": [
+    "A slow-speaking older man with a deep, soft, mumbly voice, shy and absent-minded, kind and a little embarrassed",
+    "A gentle, sleepy gardener with a low, earthy British voice, speaking slowly and hesitantly",
+    "A shy, slow country gardener with a deep, warm voice, kindly and a bit muddled"
+   ],
+   "audition": [
+    "Oh... hello there. I'm just watering my seedlings.",
+    "Did I... take the wrong box? Oh dear me."
+   ],
+   "target": {
+    "kind": "male",
+    "f0": [
+     65,
+     135
+    ],
+    "pace": "slow"
+   },
+   "reference": {
+    "candidate": "kartofan-d0-s1003",
+    "description": "A slow-speaking older man with a deep, soft, mumbly voice, shy and absent-minded, kind and a little embarrassed",
+    "seed": 1003,
+    "file": "references/kartofan.wav",
+    "text": "Oh... hello there. I'm just watering my seedlings.",
+    "sha256": "a2793214fce1bcef6b1f4969bd3e40d5aad5ee312c9ee8abd1e9c7a6d45199ae",
+    "scores": {
+     "wer": 0.0,
+     "class": 0.974,
+     "shares": {
+      "male": 0.974,
+      "female": 0.023,
+      "child": 0.003
+     },
+     "f0": 88.9,
+     "pace": 1.887,
+     "clone_sim": 0.959,
+     "score": 3.386,
+     "nearest": 0.853
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  },
+  "stella": {
+   "design": [
+    "A cheerful British woman in her late twenties with a warm, low-pitched alto voice, talking fast and confidently",
+    "A friendly adult postwoman with a clear, mature female voice in a natural mid-low register, lively and quick but calm in tone",
+    "A brisk, chatty adult woman with a smooth, slightly husky British voice, upbeat and honest, speaking quickly",
+    "A cheerful young Scottish woman with a bright, clear mid-range voice and a soft lilting accent, chatty and quick",
+    "A lively young woman from the north of England with a warm, friendly mid-range voice, talking fast and cheerfully",
+    "A bubbly young Irish woman with a light, musical mid-range voice, quick-talking and honest"
+   ],
+   "audition": [
+    "Letters, letters, letters! I deliver every single one, quick as a wink!",
+    "Honestly, I would never take something that isn't mine!"
+   ],
+   "target": {
+    "kind": "female",
+    "f0": [
+     180,
+     300
+    ],
+    "pace": "fast"
+   },
+   "reference": {
+    "candidate": "stella-d1-s2003",
+    "description": "A friendly adult postwoman with a clear, mature female voice in a natural mid-low register, lively and quick but calm in tone",
+    "seed": 2003,
+    "file": "references/stella.wav",
+    "text": "Letters, letters, letters! I deliver every single one, quick as a wink!",
+    "sha256": "66747499d7c7baa3c8e197d4e526a184872b8cd342e522ef2b51094584c30bc9",
+    "scores": {
+     "wer": 0.0,
+     "class": 0.692,
+     "shares": {
+      "male": 0.096,
+      "female": 0.692,
+      "child": 0.212
+     },
+     "f0": 333.2,
+     "pace": 2.586,
+     "clone_sim": 0.889,
+     "score": 2.198,
+     "nearest": 0.891
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  },
+  "mouse": {
+   "design": [
+    "A tiny, timid little child with a very soft, high voice, shy and quiet",
+    "A small, nervous young child speaking in a thin, gentle, high-pitched voice",
+    "A very shy little kid with a soft, squeaky, whispery voice"
+   ],
+   "audition": [
+    "Um... excuse me... I saw something last night.",
+    "Please don't be cross with us."
+   ],
+   "target": {
+    "kind": "child",
+    "f0": [
+     230,
+     420
+    ],
+    "pace": "normal"
+   },
+   "reference": {
+    "candidate": "mouse-d1-s2020",
+    "description": "A small, nervous young child speaking in a thin, gentle, high-pitched voice",
+    "seed": 2020,
+    "file": "references/mouse.wav",
+    "text": "Um... excuse me... I saw something last night.",
+    "sha256": "c7609991367e4e1c4cd4a589de8b5f48ae2700e868e34696987506fad491a822",
+    "scores": {
+     "wer": 0.0,
+     "class": 0.908,
+     "shares": {
+      "male": 0.028,
+      "female": 0.065,
+      "child": 0.908
+     },
+     "f0": 362.3,
+     "pace": 1.739,
+     "clone_sim": 0.95,
+     "score": 3.031,
+     "nearest": 0.852
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  },
+  "damka": {
+   "design": [
+    "A warm, practical, confident British woman in her forties, businesslike and kind, with a clear, steady voice",
+    "A capable engineer and lighthouse keeper, a no-nonsense woman with a friendly, firm voice",
+    "A sturdy, cheerful woman with a clear, brisk voice, practical and warm-hearted",
+    "A sturdy Scottish woman in her forties with a low, firm, warm voice, practical and kind, a lighthouse keeper",
+    "A no-nonsense Yorkshire woman with a deep, steady alto voice, capable and friendly",
+    "A calm, confident engineer, a woman in her fifties with a rich, low, slightly gravelly voice and a kind smile"
+   ],
+   "audition": [
+    "Right then. The lighthouse lamp needs checking before dark.",
+    "Good work. Now pass me that spanner, please."
+   ],
+   "target": {
+    "kind": "female",
+    "f0": [
+     150,
+     250
+    ],
+    "pace": "normal"
+   },
+   "reference": {
+    "candidate": "damka-d1-s2037",
+    "description": "A capable engineer and lighthouse keeper, a no-nonsense woman with a friendly, firm voice",
+    "seed": 2037,
+    "file": "references/damka.wav",
+    "text": "Right then. The lighthouse lamp needs checking before dark.",
+    "sha256": "d64e2d4f8478246f7145ea06c19ec2a91cdbfafd0f440df64ede17b16e65c9e3",
+    "scores": {
+     "wer": 0.0,
+     "class": 0.708,
+     "shares": {
+      "male": 0.163,
+      "female": 0.708,
+      "child": 0.129
+     },
+     "f0": 306.6,
+     "pace": 2.761,
+     "clone_sim": 0.966,
+     "score": 1.958,
+     "nearest": 0.888
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  },
+  "pukhlik": {
+   "design": [
+    "A quiet, shy young child with a soft, breathy voice, gentle and hesitant",
+    "A little owlet of a child, sleepy and shy, speaking softly and slowly in a high, gentle voice",
+    "A timid young child with a soft, sweet voice, a little nervous, speaking quietly"
+   ],
+   "audition": [
+    "I... I didn't mean to frighten anyone.",
+    "Can I tell you a secret? Please don't laugh."
+   ],
+   "target": {
+    "kind": "child",
+    "f0": [
+     220,
+     400
+    ],
+    "pace": "slow"
+   },
+   "reference": {
+    "candidate": "pukhlik-d1-s2020",
+    "description": "A little owlet of a child, sleepy and shy, speaking softly and slowly in a high, gentle voice",
+    "seed": 2020,
+    "file": "references/pukhlik.wav",
+    "text": "I... I didn't mean to frighten anyone.",
+    "sha256": "eed164c44a9b2e8e1eae240de99fe85978c27d134f2f8907808ee883b6506ef8",
+    "scores": {
+     "wer": 0.0,
+     "class": 0.834,
+     "shares": {
+      "male": 0.012,
+      "female": 0.153,
+      "child": 0.834
+     },
+     "f0": 377.7,
+     "pace": 1.613,
+     "clone_sim": 0.806,
+     "score": 2.878,
+     "nearest": 0.903
+    },
+    "selectedAt": "2026-11-30T19:08:21+00:00"
+   }
+  }
+ },
+ "delivery": {
+  "neutral": "",
+  "cheerful": "cheerful, upbeat",
+  "excited": "excited, energetic",
+  "worried": "worried, anxious",
+  "sad": "sad, quiet",
+  "shy": "shy, soft and hesitant",
+  "thinking": "thoughtful, slow",
+  "whisper": "whispering softly",
+  "warm": "warm and gentle"
+ },
+ "postprocess": {
+  "targetLufs": -18.0,
+  "truePeakDb": -1.5,
+  "mp3Bitrate": "96k",
+  "sampleRate": 44100
+ }
+}

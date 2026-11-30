@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "UI-profile.choose.45a40ad474.mp3",
+  "duration": 1.071
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.23,
+   "value": "F"
+  },
+  {
+   "start": 0.23,
+   "end": 0.37,
+   "value": "B"
+  },
+  {
+   "start": 0.37,
+   "end": 0.45,
+   "value": "A"
+  },
+  {
+   "start": 0.45,
+   "end": 0.57,
+   "value": "H"
+  },
+  {
+   "start": 0.57,
+   "end": 0.64,
+   "value": "C"
+  },
+  {
+   "start": 0.64,
+   "end": 0.99,
+   "value": "B"
+  },
+  {
+   "start": 0.99,
+   "end": 1.04,
+   "value": "X"
+  }
+ ]
+}

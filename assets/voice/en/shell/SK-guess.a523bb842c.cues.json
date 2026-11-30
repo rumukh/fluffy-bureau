@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "SK-guess.a523bb842c.mp3",
+  "duration": 0.731
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.31,
+   "value": "C"
+  },
+  {
+   "start": 0.31,
+   "end": 0.66,
+   "value": "B"
+  },
+  {
+   "start": 0.66,
+   "end": 0.7,
+   "value": "X"
+  }
+ ]
+}

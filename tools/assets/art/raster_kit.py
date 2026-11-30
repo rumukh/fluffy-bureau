@@ -80,7 +80,7 @@ def button(color: str, holes: int, shape: str, s: int = 120) -> Image.Image:
     return out
 
 
-def cipher_poster(n: int = 16) -> Image.Image:
+def cipher_poster(n: int = 16, glyphs: list[tuple[str, str, int, str]] = GLYPHS) -> Image.Image:
     W, H = 1200, 1500
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
@@ -96,7 +96,7 @@ def cipher_poster(n: int = 16) -> Image.Image:
     cols = 4
     cw, ch = 250, 270
     x0, y0 = (W - cols * cw) / 2, 330
-    for i, (letter, color, holes, shape) in enumerate(GLYPHS[:n]):
+    for i, (letter, color, holes, shape) in enumerate(glyphs[:n]):
         cx, cy = x0 + (i % cols) * cw, y0 + (i // cols) * ch
         d.rounded_rectangle([cx + 14, cy + 10, cx + cw - 14, cy + ch - 14], radius=26, fill=(255, 250, 240, 255),
                             outline=(201, 141, 42, 255), width=3)
@@ -174,8 +174,18 @@ def save(im: Image.Image, name: str, note: str) -> None:
         "createdAt": datetime.now(timezone.utc).isoformat(timespec="seconds")}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def english_glyphs() -> list[tuple[str, str, int, str]]:
+    """The same sixteen buttons with their English letters, in table order, from the compiled English
+    pack (content/i18n/en/cipher.ts), so the poster always shows the cipher the game checks."""
+    pack = json.loads((REPO / "packages/content/locales/en/packs/case02-l3.json").read_text(encoding="utf-8"))
+    table = next(m["config"]["table"] for m in pack["minigames"] if m["config"]["kind"] == "cipher")
+    return [(g["letter"], g["colour"], g["holes"], g["shape"]) for g in table]
+
+
 def main() -> None:
     save(cipher_poster(16), "cipher-poster", "Case 2 reward poster: the full 16-glyph button cipher (content/case02/mechanics.ts).")
+    save(cipher_poster(16, english_glyphs()), "cipher-poster-en",
+         "Case 2 reward poster, English letters (content/i18n/en/cipher.ts), same buttons and layout.")
     save(signal_strip(), "light-signal-strip", "Case 3 «Азбука огоньков» signal rail (sample pattern dot-dot-dash-dot-dash-dash).")
     for k in ("stripes", "dots", "hearts", "stars"):
         save(pattern(k), f"scarf-pattern-{k}", "Tileable 256 px overlay for the tinted avatar scarf (T29 shop).")

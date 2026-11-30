@@ -1,0 +1,108 @@
+{
+ "metadata": {
+  "soundFile": "C4-1-03.cddd78f691.mp3",
+  "duration": 3.448
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.08,
+   "value": "X"
+  },
+  {
+   "start": 0.08,
+   "end": 0.29,
+   "value": "E"
+  },
+  {
+   "start": 0.29,
+   "end": 0.43,
+   "value": "F"
+  },
+  {
+   "start": 0.43,
+   "end": 0.53,
+   "value": "A"
+  },
+  {
+   "start": 0.53,
+   "end": 0.81,
+   "value": "B"
+  },
+  {
+   "start": 0.81,
+   "end": 0.9,
+   "value": "A"
+  },
+  {
+   "start": 0.9,
+   "end": 1.04,
+   "value": "C"
+  },
+  {
+   "start": 1.04,
+   "end": 1.53,
+   "value": "B"
+  },
+  {
+   "start": 1.53,
+   "end": 1.74,
+   "value": "F"
+  },
+  {
+   "start": 1.74,
+   "end": 2.01,
+   "value": "B"
+  },
+  {
+   "start": 2.01,
+   "end": 2.22,
+   "value": "E"
+  },
+  {
+   "start": 2.22,
+   "end": 2.29,
+   "value": "F"
+  },
+  {
+   "start": 2.29,
+   "end": 2.36,
+   "value": "B"
+  },
+  {
+   "start": 2.36,
+   "end": 2.43,
+   "value": "C"
+  },
+  {
+   "start": 2.43,
+   "end": 2.57,
+   "value": "B"
+  },
+  {
+   "start": 2.57,
+   "end": 2.78,
+   "value": "X"
+  },
+  {
+   "start": 2.78,
+   "end": 3.03,
+   "value": "B"
+  },
+  {
+   "start": 3.03,
+   "end": 3.1,
+   "value": "C"
+  },
+  {
+   "start": 3.1,
+   "end": 3.38,
+   "value": "B"
+  },
+  {
+   "start": 3.38,
+   "end": 3.41,
+   "value": "X"
+  }
+ ]
+}

@@ -1,0 +1,707 @@
+{
+ "UI-title.play": {
+  "rev": 1,
+  "text": "Play"
+ },
+ "UI-profile.choose": {
+  "rev": 1,
+  "text": "Who is playing?"
+ },
+ "UI-profile.new": {
+  "rev": 1,
+  "text": "New detective"
+ },
+ "UI-profile.full": {
+  "rev": 1,
+  "text": "No more spots left"
+ },
+ "UI-avatar.species.kitten": {
+  "rev": 1,
+  "text": "Kitten"
+ },
+ "UI-avatar.species.fox": {
+  "rev": 1,
+  "text": "Fox cub"
+ },
+ "UI-avatar.species.mouse": {
+  "rev": 1,
+  "text": "Mouse"
+ },
+ "UI-avatar.species.squirrel": {
+  "rev": 1,
+  "text": "Squirrel"
+ },
+ "UI-avatar.species.puppy": {
+  "rev": 1,
+  "text": "Puppy"
+ },
+ "UI-avatar.name.prompt": {
+  "rev": 1,
+  "text": "Write your name"
+ },
+ "UI-avatar.name.default": {
+  "rev": 1,
+  "text": "Trainee"
+ },
+ "UI-avatar.skip": {
+  "rev": 1,
+  "text": "Skip"
+ },
+ "UI-avatar.done": {
+  "rev": 1,
+  "text": "Done"
+ },
+ "UI-scarf.honey": {
+  "rev": 1,
+  "text": "Honey"
+ },
+ "UI-scarf.sage": {
+  "rev": 1,
+  "text": "Sage"
+ },
+ "UI-scarf.rose": {
+  "rev": 1,
+  "text": "Rose"
+ },
+ "UI-scarf.sky": {
+  "rev": 1,
+  "text": "Sky Blue"
+ },
+ "UI-scarf.berry": {
+  "rev": 1,
+  "text": "Berry"
+ },
+ "UI-scarf.mint": {
+  "rev": 1,
+  "text": "Mint"
+ },
+ "UI-hud.pause": {
+  "rev": 1,
+  "text": "Pause"
+ },
+ "UI-hud.notebook": {
+  "rev": 1,
+  "text": "Notebook"
+ },
+ "UI-hud.map": {
+  "rev": 1,
+  "text": "Map"
+ },
+ "UI-hud.lamp": {
+  "rev": 1,
+  "text": "Courage Lamp"
+ },
+ "UI-hud.replay": {
+  "rev": 1,
+  "text": "Replay"
+ },
+ "UI-hud.next": {
+  "rev": 1,
+  "text": "Next"
+ },
+ "UI-hud.klubok": {
+  "rev": 1,
+  "text": "Yarn Ball"
+ },
+ "UI-hud.shell": {
+  "rev": 1,
+  "text": "Shell Phone"
+ },
+ "UI-hud.help": {
+  "rev": 1,
+  "text": "Help me fill it in"
+ },
+ "UI-hud.version": {
+  "rev": 1,
+  "text": "Invite for a talk"
+ },
+ "UI-hud.guess": {
+  "rev": 1,
+  "text": "Tell my guess"
+ },
+ "UI-hud.back": {
+  "rev": 1,
+  "text": "Back"
+ },
+ "UI-hud.close": {
+  "rev": 1,
+  "text": "Close"
+ },
+ "UI-hud.ear": {
+  "rev": 1,
+  "text": "Listen"
+ },
+ "UI-pause.title": {
+  "rev": 1,
+  "text": "Pause"
+ },
+ "UI-pause.continue": {
+  "rev": 1,
+  "text": "Continue"
+ },
+ "UI-pause.settings": {
+  "rev": 1,
+  "text": "Settings"
+ },
+ "UI-pause.restartCase": {
+  "rev": 1,
+  "text": "Restart case"
+ },
+ "UI-pause.restartConfirm": {
+  "rev": 1,
+  "text": "Restart case? Clues will be lost."
+ },
+ "UI-pause.yes": {
+  "rev": 1,
+  "text": "Yes"
+ },
+ "UI-pause.no": {
+  "rev": 1,
+  "text": "No"
+ },
+ "UI-pause.menu": {
+  "rev": 1,
+  "text": "Main menu"
+ },
+ "UI-pause.encyclopedia": {
+  "rev": 1,
+  "text": "Encyclopedia"
+ },
+ "UI-pause.glossary": {
+  "rev": 1,
+  "text": "Detective Dictionary"
+ },
+ "UI-pause.album": {
+  "rev": 1,
+  "text": "Album"
+ },
+ "UI-notebook.title": {
+  "rev": 1,
+  "text": "Detective's Notebook"
+ },
+ "UI-notebook.confirmed": {
+  "rev": 1,
+  "text": "Definitely yes"
+ },
+ "UI-notebook.excluded": {
+  "rev": 1,
+  "text": "Definitely not"
+ },
+ "UI-notebook.unknown": {
+  "rev": 1,
+  "text": "Not sure yet"
+ },
+ "UI-notebook.clear": {
+  "rev": 1,
+  "text": "Remove sticker"
+ },
+ "UI-notebook.clues": {
+  "rev": 1,
+  "text": "Clues"
+ },
+ "UI-notebook.nothing": {
+  "rev": 1,
+  "text": "Nothing to write yet. Let's find more clues!"
+ },
+ "UI-notebook.allDone": {
+  "rev": 1,
+  "text": "All filled in! The Notebook is in perfect order."
+ },
+ "UI-difficulty.title": {
+  "rev": 1,
+  "text": "Choose difficulty"
+ },
+ "UI-difficulty.1": {
+  "rev": 1,
+  "text": "Easy"
+ },
+ "UI-difficulty.1.desc": {
+  "rev": 1,
+  "text": "Three clues, and the Shell Phone will help."
+ },
+ "UI-difficulty.2": {
+  "rev": 1,
+  "text": "Medium"
+ },
+ "UI-difficulty.2.desc": {
+  "rev": 1,
+  "text": "Four clues, and the Shell Phone only hints."
+ },
+ "UI-difficulty.3": {
+  "rev": 1,
+  "text": "Hard"
+ },
+ "UI-difficulty.3.desc": {
+  "rev": 1,
+  "text": "Five clues and only three yarn balls."
+ },
+ "UI-difficulty.start": {
+  "rev": 1,
+  "text": "Start case"
+ },
+ "UI-settings.title": {
+  "rev": 1,
+  "text": "Settings"
+ },
+ "UI-settings.voice": {
+  "rev": 1,
+  "text": "Voice"
+ },
+ "UI-settings.music": {
+  "rev": 1,
+  "text": "Music"
+ },
+ "UI-settings.effects": {
+  "rev": 1,
+  "text": "Sound effects"
+ },
+ "UI-settings.textSize": {
+  "rev": 1,
+  "text": "Text size"
+ },
+ "UI-settings.readable": {
+  "rev": 1,
+  "text": "Reading font"
+ },
+ "UI-settings.calm": {
+  "rev": 1,
+  "text": "Calm animation"
+ },
+ "UI-settings.readChoices": {
+  "rev": 1,
+  "text": "Read choices aloud"
+ },
+ "UI-settings.on": {
+  "rev": 1,
+  "text": "On"
+ },
+ "UI-settings.off": {
+  "rev": 1,
+  "text": "Off"
+ },
+ "UI-rotate": {
+  "rev": 1,
+  "text": "Rotate your tablet"
+ },
+ "UI-break.title": {
+  "rev": 1,
+  "text": "Time for a break!"
+ },
+ "UI-break.body": {
+  "rev": 1,
+  "text": "We've saved everything."
+ },
+ "UI-break.rest": {
+  "rev": 1,
+  "text": "Rest"
+ },
+ "UI-break.more": {
+  "rev": 1,
+  "text": "A little more"
+ },
+ "UI-parent.enter": {
+  "rev": 1,
+  "text": "For adults"
+ },
+ "UI-parent.hold": {
+  "rev": 1,
+  "text": "Press and hold"
+ },
+ "UI-save.saved": {
+  "rev": 1,
+  "text": "Saved"
+ },
+ "UI-save.failed": {
+  "rev": 1,
+  "text": "Couldn't save. Try again?"
+ },
+ "UI-save.retry": {
+  "rev": 1,
+  "text": "Try again"
+ },
+ "UI-save.otherTab": {
+  "rev": 1,
+  "text": "The game is open in another window."
+ },
+ "UI-save.useHere": {
+  "rev": 1,
+  "text": "Play here"
+ },
+ "UI-rewards.buttons": {
+  "rev": 1,
+  "text": "Buttons"
+ },
+ "UI-rewards.hearts": {
+  "rev": 1,
+  "text": "Kindness hearts"
+ },
+ "UI-rewards.rank": {
+  "rev": 1,
+  "text": "Rank"
+ },
+ "UI-rewards.newWord": {
+  "rev": 1,
+  "text": "A new word for your Detective Dictionary!"
+ },
+ "UI-rewards.newFact": {
+  "rev": 1,
+  "text": "A new card for your Encyclopedia!"
+ },
+ "UI-office.place": {
+  "rev": 1,
+  "text": "Place here"
+ },
+ "UI-office.title": {
+  "rev": 1,
+  "text": "the Bureau"
+ },
+ "UI-album.empty": {
+  "rev": 1,
+  "text": "The album is empty. Start your first case!"
+ },
+ "UI-encyclopedia.title": {
+  "rev": 1,
+  "text": "Encyclopedia of Fluffy Knowledge"
+ },
+ "UI-encyclopedia.true": {
+  "rev": 1,
+  "text": "That's true"
+ },
+ "UI-encyclopedia.empty": {
+  "rev": 1,
+  "text": "Fact cards will appear here."
+ },
+ "UI-glossary.title": {
+  "rev": 1,
+  "text": "Detective Dictionary"
+ },
+ "UI-glossary.empty": {
+  "rev": 1,
+  "text": "Detective words will appear here."
+ },
+ "UI-activity.title": {
+  "rev": 1,
+  "text": "Real Case"
+ },
+ "UI-activity.withAdult": {
+  "rev": 1,
+  "text": "With an adult"
+ },
+ "UI-activity.adultStep": {
+  "rev": 1,
+  "text": "An adult is doing this."
+ },
+ "UI-map.locked": {
+  "rev": 1,
+  "text": "Too early for this"
+ },
+ "UI-hint.klubokEmptyShell": {
+  "rev": 1,
+  "text": "No more yarn balls. Call Watsony!"
+ },
+ "UI-hint.klubokEmpty": {
+  "rev": 1,
+  "text": "No more yarn balls. Shall we check the Notebook together?"
+ },
+ "UI-hint.shellRing": {
+  "rev": 1,
+  "text": "Calling Watsony..."
+ },
+ "UI-case.complete": {
+  "rev": 1,
+  "text": "Case closed!"
+ },
+ "UI-cutscene.skip": {
+  "rev": 1,
+  "text": "Skip video"
+ },
+ "UI-cutscene.replay": {
+  "rev": 1,
+  "text": "Watch again"
+ },
+ "UI-family.solo": {
+  "rev": 1,
+  "text": "Playing alone"
+ },
+ "UI-family.family": {
+  "rev": 1,
+  "text": "Playing with family"
+ },
+ "UI-family.howMany": {
+  "rev": 1,
+  "text": "How many players?"
+ },
+ "UI-family.chooseKeeper": {
+  "rev": 1,
+  "text": "Who will be the Keeper?"
+ },
+ "UI-family.passKeeper": {
+  "rev": 1,
+  "text": "Pass the device to the Keeper"
+ },
+ "UI-family.passOthers": {
+  "rev": 1,
+  "text": "Pass the device to others"
+ },
+ "UI-family.itIsMe": {
+  "rev": 1,
+  "text": "It's me"
+ },
+ "UI-family.ready": {
+  "rev": 1,
+  "text": "Got it, hiding now"
+ },
+ "UI-family.hide": {
+  "rev": 1,
+  "text": "Hide"
+ },
+ "UI-family.ask": {
+  "rev": 1,
+  "text": "Ask a question"
+ },
+ "UI-family.guess": {
+  "rev": 1,
+  "text": "Make a guess"
+ },
+ "UI-family.yes": {
+  "rev": 1,
+  "text": "Yes"
+ },
+ "UI-family.no": {
+  "rev": 1,
+  "text": "No"
+ },
+ "UI-family.win": {
+  "rev": 1,
+  "text": "Everyone wins!"
+ },
+ "UI-notebook.secretNotes": {
+  "rev": 1,
+  "text": "Secret Notes"
+ },
+ "UI-notebook.cipherPoster": {
+  "rev": 1,
+  "text": "Fluffington Post Cipher"
+ },
+ "UI-offline.caseLater": {
+  "rev": 1,
+  "text": "This case is still downloading. It will open when you're online."
+ },
+ "UI-cozy.title": {
+  "rev": 1,
+  "text": "Cosy Day"
+ },
+ "UI-cozy.shop": {
+  "rev": 1,
+  "text": "Shop"
+ },
+ "UI-cozy.buy": {
+  "rev": 1,
+  "text": "Buy"
+ },
+ "UI-cozy.return": {
+  "rev": 1,
+  "text": "Return"
+ },
+ "UI-cozy.owned": {
+  "rev": 1,
+  "text": "Already yours"
+ },
+ "UI-cozy.wear": {
+  "rev": 1,
+  "text": "Wear"
+ },
+ "UI-cozy.place": {
+  "rev": 1,
+  "text": "Place"
+ },
+ "UI-cozy.tea": {
+  "rev": 1,
+  "text": "Invite for tea"
+ },
+ "UI-cozy.hats": {
+  "rev": 1,
+  "text": "Hats"
+ },
+ "UI-cozy.scarves": {
+  "rev": 1,
+  "text": "Scarves"
+ },
+ "UI-cozy.decor": {
+  "rev": 1,
+  "text": "Decorations"
+ },
+ "UI-rank.new": {
+  "rev": 1,
+  "text": "New rank!"
+ },
+ "SK-inspect": {
+  "rev": 1,
+  "text": "Inspect"
+ },
+ "SK-replay": {
+  "rev": 1,
+  "text": "Ear: replay"
+ },
+ "SK-lamp": {
+  "rev": 1,
+  "text": "Courage Lamp"
+ },
+ "SK-notebook": {
+  "rev": 1,
+  "text": "Notebook"
+ },
+ "SK-guess": {
+  "rev": 1,
+  "text": "Guess"
+ },
+ "SK-shell": {
+  "rev": 1,
+  "text": "Shell Phone"
+ },
+ "SK-pause": {
+  "rev": 1,
+  "text": "Pause"
+ },
+ "SK-map": {
+  "rev": 1,
+  "text": "Map"
+ },
+ "SK-klubki": {
+  "rev": 1,
+  "text": "Yarn balls"
+ },
+ "SK-magnifier": {
+  "rev": 1,
+  "text": "Magnifying Glass"
+ },
+ "SK-cocoa": {
+  "rev": 1,
+  "text": "Cup of Cocoa"
+ },
+ "SK-tracks": {
+  "rev": 1,
+  "text": "Who Left Tracks?"
+ },
+ "SK-version": {
+  "rev": 1,
+  "text": "Theory"
+ },
+ "SK-baker": {
+  "rev": 1,
+  "text": "Baker"
+ },
+ "SK-encyclopedia": {
+  "rev": 1,
+  "text": "Encyclopedia"
+ },
+ "SK-cozy-day": {
+  "rev": 1,
+  "text": "Cosy Day"
+ },
+ "SK-timeline": {
+  "rev": 1,
+  "text": "Timeline"
+ },
+ "SK-scent-pairs": {
+  "rev": 1,
+  "text": "Scent Pairs"
+ },
+ "SK-intro": {
+  "rev": 1,
+  "text": "Introduction"
+ },
+ "NM-khvosts": {
+  "rev": 1,
+  "text": "Sherlock Tails"
+ },
+ "NM-watsony": {
+  "rev": 1,
+  "text": "Dr Watsony"
+ },
+ "NM-pudding": {
+  "rev": 1,
+  "text": "Mayor Pudding"
+ },
+ "NM-tyopa": {
+  "rev": 1,
+  "text": "Toasty the raccoon"
+ },
+ "NM-fitilyok": {
+  "rev": 1,
+  "text": "Flicker the firefly"
+ },
+ "NM-kartofan": {
+  "rev": 1,
+  "text": "Spud the mole"
+ },
+ "NM-stella": {
+  "rev": 1,
+  "text": "Stella the magpie"
+ },
+ "NM-mouse": {
+  "rev": 1,
+  "text": "The Rustles"
+ },
+ "NM-narrator": {
+  "rev": 1,
+  "text": "Narrator"
+ },
+ "RW-badge-intern": {
+  "rev": 1,
+  "text": "Trainee paw badge"
+ },
+ "RW-title-intern": {
+  "rev": 1,
+  "text": "Rank: Trainee"
+ },
+ "RW-buttons-5": {
+  "rev": 1,
+  "text": "Five buttons!"
+ },
+ "RW-buttons-10": {
+  "rev": 1,
+  "text": "Ten buttons!"
+ },
+ "RW-buttons-15": {
+  "rev": 1,
+  "text": "Fifteen buttons!"
+ },
+ "RW-buttons-20": {
+  "rev": 1,
+  "text": "Twenty buttons!"
+ },
+ "RW-heart": {
+  "rev": 1,
+  "text": "Kindness heart!"
+ },
+ "RW-c1-badge": {
+  "rev": 1,
+  "text": "“Pie found” paw badge",
+  "tts": "Pie found paw badge"
+ },
+ "RW-c1-sticker-1": {
+  "rev": 1,
+  "text": "“Pie found” sticker, one star",
+  "tts": "Pie found sticker, one star"
+ },
+ "RW-c1-sticker-2": {
+  "rev": 1,
+  "text": "“Pie found” sticker, two stars",
+  "tts": "Pie found sticker, two stars"
+ },
+ "RW-c1-sticker-3": {
+  "rev": 1,
+  "text": "“Pie found” sticker, three stars",
+  "tts": "Pie found sticker, three stars"
+ },
+ "RW-c1-decor-basket": {
+  "rev": 1,
+  "text": "Blueberry basket for the Bureau"
+ },
+ "RW-c1-activity": {
+  "rev": 1,
+  "text": "“Mayor Pudding’s pie recipe” card",
+  "tts": "Mayor Pudding’s pie recipe card"
+ }
+}

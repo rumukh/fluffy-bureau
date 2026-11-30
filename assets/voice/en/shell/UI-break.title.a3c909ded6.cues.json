@@ -1,0 +1,63 @@
+{
+ "metadata": {
+  "soundFile": "UI-break.title.a3c909ded6.mp3",
+  "duration": 1.437
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "B"
+  },
+  {
+   "start": 0.04,
+   "end": 0.22,
+   "value": "C"
+  },
+  {
+   "start": 0.22,
+   "end": 0.29,
+   "value": "B"
+  },
+  {
+   "start": 0.29,
+   "end": 0.37,
+   "value": "A"
+  },
+  {
+   "start": 0.37,
+   "end": 0.43,
+   "value": "G"
+  },
+  {
+   "start": 0.43,
+   "end": 0.63,
+   "value": "E"
+  },
+  {
+   "start": 0.63,
+   "end": 0.78,
+   "value": "A"
+  },
+  {
+   "start": 0.78,
+   "end": 0.89,
+   "value": "B"
+  },
+  {
+   "start": 0.89,
+   "end": 0.96,
+   "value": "C"
+  },
+  {
+   "start": 0.96,
+   "end": 1.17,
+   "value": "B"
+  },
+  {
+   "start": 1.17,
+   "end": 1.4,
+   "value": "X"
+  }
+ ]
+}

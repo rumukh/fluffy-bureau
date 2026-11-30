@@ -1,0 +1,98 @@
+{
+ "metadata": {
+  "soundFile": "L2-4-06.c48cee46c8.mp3",
+  "duration": 2.351
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.09,
+   "value": "B"
+  },
+  {
+   "start": 0.09,
+   "end": 0.15,
+   "value": "F"
+  },
+  {
+   "start": 0.15,
+   "end": 0.29,
+   "value": "B"
+  },
+  {
+   "start": 0.29,
+   "end": 0.36,
+   "value": "C"
+  },
+  {
+   "start": 0.36,
+   "end": 0.5,
+   "value": "B"
+  },
+  {
+   "start": 0.5,
+   "end": 0.57,
+   "value": "E"
+  },
+  {
+   "start": 0.57,
+   "end": 0.7,
+   "value": "A"
+  },
+  {
+   "start": 0.7,
+   "end": 0.87,
+   "value": "D"
+  },
+  {
+   "start": 0.87,
+   "end": 0.94,
+   "value": "C"
+  },
+  {
+   "start": 0.94,
+   "end": 1.35,
+   "value": "B"
+  },
+  {
+   "start": 1.35,
+   "end": 1.41,
+   "value": "C"
+  },
+  {
+   "start": 1.41,
+   "end": 1.46,
+   "value": "B"
+  },
+  {
+   "start": 1.46,
+   "end": 1.53,
+   "value": "F"
+  },
+  {
+   "start": 1.53,
+   "end": 1.67,
+   "value": "B"
+  },
+  {
+   "start": 1.67,
+   "end": 1.74,
+   "value": "F"
+  },
+  {
+   "start": 1.74,
+   "end": 2.23,
+   "value": "B"
+  },
+  {
+   "start": 2.23,
+   "end": 2.31,
+   "value": "X"
+  }
+ ]
+}

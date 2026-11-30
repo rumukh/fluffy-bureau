@@ -1,0 +1,68 @@
+{
+ "metadata": {
+  "soundFile": "C2-3-G08.bdb570bf01.mp3",
+  "duration": 2.508
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.08,
+   "value": "X"
+  },
+  {
+   "start": 0.08,
+   "end": 0.18,
+   "value": "C"
+  },
+  {
+   "start": 0.18,
+   "end": 0.74,
+   "value": "B"
+  },
+  {
+   "start": 0.74,
+   "end": 0.93,
+   "value": "D"
+  },
+  {
+   "start": 0.93,
+   "end": 0.98,
+   "value": "C"
+  },
+  {
+   "start": 0.98,
+   "end": 1.16,
+   "value": "B"
+  },
+  {
+   "start": 1.16,
+   "end": 1.93,
+   "value": "X"
+  },
+  {
+   "start": 1.93,
+   "end": 1.99,
+   "value": "F"
+  },
+  {
+   "start": 1.99,
+   "end": 2.12,
+   "value": "C"
+  },
+  {
+   "start": 2.12,
+   "end": 2.26,
+   "value": "E"
+  },
+  {
+   "start": 2.26,
+   "end": 2.33,
+   "value": "F"
+  },
+  {
+   "start": 2.33,
+   "end": 2.48,
+   "value": "X"
+  }
+ ]
+}

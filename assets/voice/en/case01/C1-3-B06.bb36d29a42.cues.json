@@ -1,0 +1,58 @@
+{
+ "metadata": {
+  "soundFile": "C1-3-B06.bb36d29a42.mp3",
+  "duration": 2.351
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.08,
+   "value": "X"
+  },
+  {
+   "start": 0.08,
+   "end": 0.56,
+   "value": "B"
+  },
+  {
+   "start": 0.56,
+   "end": 0.7,
+   "value": "C"
+  },
+  {
+   "start": 0.7,
+   "end": 0.77,
+   "value": "G"
+  },
+  {
+   "start": 0.77,
+   "end": 0.85,
+   "value": "C"
+  },
+  {
+   "start": 0.85,
+   "end": 0.93,
+   "value": "A"
+  },
+  {
+   "start": 0.93,
+   "end": 1.25,
+   "value": "F"
+  },
+  {
+   "start": 1.25,
+   "end": 1.46,
+   "value": "B"
+  },
+  {
+   "start": 1.46,
+   "end": 2.23,
+   "value": "F"
+  },
+  {
+   "start": 2.23,
+   "end": 2.31,
+   "value": "X"
+  }
+ ]
+}

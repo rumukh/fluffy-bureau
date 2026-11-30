@@ -1,0 +1,43 @@
+{
+ "metadata": {
+  "soundFile": "UI-avatar.species.squirrel.04ed1acccb.mp3",
+  "duration": 0.888
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.29,
+   "value": "B"
+  },
+  {
+   "start": 0.29,
+   "end": 0.36,
+   "value": "F"
+  },
+  {
+   "start": 0.36,
+   "end": 0.5,
+   "value": "E"
+  },
+  {
+   "start": 0.5,
+   "end": 0.57,
+   "value": "C"
+  },
+  {
+   "start": 0.57,
+   "end": 0.78,
+   "value": "H"
+  },
+  {
+   "start": 0.78,
+   "end": 0.84,
+   "value": "X"
+  }
+ ]
+}

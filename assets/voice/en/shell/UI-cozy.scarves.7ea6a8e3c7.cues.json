@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "UI-cozy.scarves.7ea6a8e3c7.mp3",
+  "duration": 1.045
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.2,
+   "value": "B"
+  },
+  {
+   "start": 0.2,
+   "end": 0.66,
+   "value": "D"
+  },
+  {
+   "start": 0.66,
+   "end": 0.73,
+   "value": "C"
+  },
+  {
+   "start": 0.73,
+   "end": 0.97,
+   "value": "B"
+  },
+  {
+   "start": 0.97,
+   "end": 1.01,
+   "value": "X"
+  }
+ ]
+}

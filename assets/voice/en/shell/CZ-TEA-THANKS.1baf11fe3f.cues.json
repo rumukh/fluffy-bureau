@@ -1,0 +1,88 @@
+{
+ "metadata": {
+  "soundFile": "CZ-TEA-THANKS.1baf11fe3f.mp3",
+  "duration": 2.456
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.1,
+   "value": "H"
+  },
+  {
+   "start": 0.1,
+   "end": 0.21,
+   "value": "C"
+  },
+  {
+   "start": 0.21,
+   "end": 0.28,
+   "value": "G"
+  },
+  {
+   "start": 0.28,
+   "end": 1.12,
+   "value": "B"
+  },
+  {
+   "start": 1.12,
+   "end": 1.38,
+   "value": "X"
+  },
+  {
+   "start": 1.38,
+   "end": 1.43,
+   "value": "B"
+  },
+  {
+   "start": 1.43,
+   "end": 1.48,
+   "value": "C"
+  },
+  {
+   "start": 1.48,
+   "end": 1.62,
+   "value": "B"
+  },
+  {
+   "start": 1.62,
+   "end": 1.69,
+   "value": "G"
+  },
+  {
+   "start": 1.69,
+   "end": 1.76,
+   "value": "B"
+  },
+  {
+   "start": 1.76,
+   "end": 1.97,
+   "value": "C"
+  },
+  {
+   "start": 1.97,
+   "end": 2.05,
+   "value": "A"
+  },
+  {
+   "start": 2.05,
+   "end": 2.15,
+   "value": "C"
+  },
+  {
+   "start": 2.15,
+   "end": 2.36,
+   "value": "B"
+  },
+  {
+   "start": 2.36,
+   "end": 2.42,
+   "value": "X"
+  }
+ ]
+}

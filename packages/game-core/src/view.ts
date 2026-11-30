@@ -14,7 +14,7 @@ import {
 import type { StageAction } from '@fluffy/content';
 import { currentStep, evaluate, visibleOptions, type AwaitAction } from './interpreter.js';
 import { minigameDefinition } from './minigames.js';
-import { rankOf, type Avatar, type ProfileState, type QueueSource } from './state.js';
+import { DEFAULT_NAME, rankOf, type Avatar, type ProfileState, type QueueSource } from './state.js';
 import { isUnlocked, SHARED_PACK, type GameRules } from './rules.js';
 import { canAfford, isOnSale, newRank, rankFor, residentsAvailable } from './cozy.js';
 
@@ -200,7 +200,7 @@ export function projectProfile(
   rules: GameRules,
   contentIndex: ContentIndex,
 ): GameView {
-  const name = state.avatar.name;
+  const name = state.avatar.name === DEFAULT_NAME ? rules.defaultName : state.avatar.name;
   const shared = rules.shared(contentIndex);
   const packs = contentIndex.packs.map((ref) => rules.library.get(ref));
   const findLine = (id: string): LineView => {
@@ -343,7 +343,7 @@ function projectRun(state: ProfileState, rules: GameRules, contentIndex: Content
   const run = state.run!;
   const index = rules.pack(contentIndex, run.pack);
   const shared = rules.shared(contentIndex);
-  const name = state.avatar.name;
+  const name = state.avatar.name === DEFAULT_NAME ? rules.defaultName : state.avatar.name;
   const line = (id: string) => makeLine(index, shared, id, name);
   const scene = sceneOf(index, run.scene);
   const step = currentStep(index, run);

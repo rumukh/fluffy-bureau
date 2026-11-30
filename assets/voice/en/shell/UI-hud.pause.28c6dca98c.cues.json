@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "UI-hud.pause.28c6dca98c.mp3",
+  "duration": 0.888
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.08,
+   "value": "A"
+  },
+  {
+   "start": 0.08,
+   "end": 0.51,
+   "value": "E"
+  },
+  {
+   "start": 0.51,
+   "end": 0.79,
+   "value": "B"
+  },
+  {
+   "start": 0.79,
+   "end": 0.85,
+   "value": "X"
+  }
+ ]
+}

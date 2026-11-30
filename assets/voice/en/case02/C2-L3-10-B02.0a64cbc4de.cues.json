@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "C2-L3-10-B02.0a64cbc4de.mp3",
+  "duration": 2.194
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.01,
+   "value": "X"
+  },
+  {
+   "start": 0.01,
+   "end": 0.09,
+   "value": "A"
+  },
+  {
+   "start": 0.09,
+   "end": 0.2,
+   "value": "D"
+  },
+  {
+   "start": 0.2,
+   "end": 0.9,
+   "value": "B"
+  },
+  {
+   "start": 0.9,
+   "end": 1.76,
+   "value": "X"
+  },
+  {
+   "start": 1.76,
+   "end": 1.98,
+   "value": "B"
+  },
+  {
+   "start": 1.98,
+   "end": 2.12,
+   "value": "G"
+  },
+  {
+   "start": 2.12,
+   "end": 2.16,
+   "value": "X"
+  }
+ ]
+}

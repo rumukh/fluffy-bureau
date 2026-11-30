@@ -1,0 +1,128 @@
+{
+ "metadata": {
+  "soundFile": "CZ-stella-INV.0f5d3eedee.mp3",
+  "duration": 4.493
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.29,
+   "value": "B"
+  },
+  {
+   "start": 0.29,
+   "end": 0.5,
+   "value": "F"
+  },
+  {
+   "start": 0.5,
+   "end": 0.85,
+   "value": "X"
+  },
+  {
+   "start": 0.85,
+   "end": 1.09,
+   "value": "B"
+  },
+  {
+   "start": 1.09,
+   "end": 1.18,
+   "value": "A"
+  },
+  {
+   "start": 1.18,
+   "end": 1.33,
+   "value": "G"
+  },
+  {
+   "start": 1.33,
+   "end": 1.47,
+   "value": "H"
+  },
+  {
+   "start": 1.47,
+   "end": 1.54,
+   "value": "C"
+  },
+  {
+   "start": 1.54,
+   "end": 2.03,
+   "value": "B"
+  },
+  {
+   "start": 2.03,
+   "end": 2.44,
+   "value": "X"
+  },
+  {
+   "start": 2.44,
+   "end": 2.67,
+   "value": "B"
+  },
+  {
+   "start": 2.67,
+   "end": 2.75,
+   "value": "A"
+  },
+  {
+   "start": 2.75,
+   "end": 2.86,
+   "value": "C"
+  },
+  {
+   "start": 2.86,
+   "end": 3.0,
+   "value": "G"
+  },
+  {
+   "start": 3.0,
+   "end": 3.07,
+   "value": "B"
+  },
+  {
+   "start": 3.07,
+   "end": 3.14,
+   "value": "C"
+  },
+  {
+   "start": 3.14,
+   "end": 3.42,
+   "value": "F"
+  },
+  {
+   "start": 3.42,
+   "end": 3.5,
+   "value": "A"
+  },
+  {
+   "start": 3.5,
+   "end": 3.59,
+   "value": "C"
+  },
+  {
+   "start": 3.59,
+   "end": 3.67,
+   "value": "A"
+  },
+  {
+   "start": 3.67,
+   "end": 3.81,
+   "value": "E"
+  },
+  {
+   "start": 3.81,
+   "end": 4.3,
+   "value": "F"
+  },
+  {
+   "start": 4.3,
+   "end": 4.45,
+   "value": "X"
+  }
+ ]
+}

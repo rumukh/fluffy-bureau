@@ -1,0 +1,1901 @@
+{
+ "format": "fluffy-content-pack",
+ "schema": 1,
+ "id": "shared",
+ "kind": "shared",
+ "title": null,
+ "case": null,
+ "requires": [],
+ "start": null,
+ "lines": [
+  {
+   "id": "UI-title.play",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Play",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-profile.choose",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Who is playing?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-profile.new",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "New detective",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-profile.full",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "No more spots left",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-avatar.species.kitten",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Kitten",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-avatar.species.fox",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Fox cub",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-avatar.species.mouse",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Mouse",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-avatar.species.squirrel",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Squirrel",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-avatar.species.puppy",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Puppy",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-avatar.name.prompt",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Write your name",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-avatar.name.default",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Trainee",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-avatar.skip",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Skip",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-avatar.done",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Done",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-scarf.honey",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Honey",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-scarf.sage",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Sage",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-scarf.rose",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Rose",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-scarf.sky",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Sky Blue",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-scarf.berry",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Berry",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-scarf.mint",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Mint",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.pause",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Pause",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.notebook",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Notebook",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.map",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Map",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.lamp",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Courage Lamp",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.replay",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Replay",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.next",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Next",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.klubok",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Yarn Ball",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.shell",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Shell Phone",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.help",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Help me fill it in",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.version",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Invite for a talk",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.guess",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Tell my guess",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.back",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Back",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.close",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Close",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hud.ear",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Listen",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.title",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Pause",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.continue",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Continue",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.settings",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Settings",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.restartCase",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Restart case",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.restartConfirm",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Restart case? Clues will be lost.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.yes",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Yes",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.no",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "No",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.menu",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Main menu",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.encyclopedia",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Encyclopedia",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.glossary",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Detective Dictionary",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-pause.album",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Album",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-notebook.title",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Detective's Notebook",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-notebook.confirmed",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Definitely yes",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-notebook.excluded",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Definitely not",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-notebook.unknown",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Not sure yet",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-notebook.clear",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Remove sticker",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-notebook.clues",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Clues",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-notebook.nothing",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "watsony",
+   "text": "Nothing to write yet. Let's find more clues!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-notebook.allDone",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "watsony",
+   "text": "All filled in! The Notebook is in perfect order.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-difficulty.title",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Choose difficulty",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-difficulty.1",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Easy",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-difficulty.1.desc",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Three clues, and the Shell Phone will help.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-difficulty.2",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Medium",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-difficulty.2.desc",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Four clues, and the Shell Phone only hints.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-difficulty.3",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Hard",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-difficulty.3.desc",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Five clues and only three yarn balls.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-difficulty.start",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Start case",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-settings.title",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Settings",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-settings.voice",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Voice",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-settings.music",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Music",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-settings.effects",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Sound effects",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-settings.textSize",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Text size",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-settings.readable",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Reading font",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-settings.calm",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Calm animation",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-settings.readChoices",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Read choices aloud",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-settings.on",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "On",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-settings.off",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Off",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-rotate",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Rotate your tablet",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-break.title",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Time for a break!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-break.body",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "We've saved everything.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-break.rest",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Rest",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-break.more",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "A little more",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-parent.enter",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "For adults",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-parent.hold",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Press and hold",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-save.saved",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Saved",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-save.failed",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Couldn't save. Try again?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-save.retry",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Try again",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-save.otherTab",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "The game is open in another window.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-save.useHere",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Play here",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-rewards.buttons",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Buttons",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-rewards.hearts",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Kindness hearts",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-rewards.rank",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Rank",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-rewards.newWord",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "A new word for your Detective Dictionary!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-rewards.newFact",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "A new card for your Encyclopedia!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-office.place",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Place here",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-office.title",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "the Bureau",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-album.empty",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "The album is empty. Start your first case!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-encyclopedia.title",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Encyclopedia of Fluffy Knowledge",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-encyclopedia.true",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "That's true",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-encyclopedia.empty",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Fact cards will appear here.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-glossary.title",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Detective Dictionary",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-glossary.empty",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Detective words will appear here.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-activity.title",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Real Case",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-activity.withAdult",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "With an adult",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-activity.adultStep",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "An adult is doing this.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-map.locked",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Too early for this",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hint.klubokEmptyShell",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "khvosts",
+   "text": "No more yarn balls. Call Watsony!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hint.klubokEmpty",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "khvosts",
+   "text": "No more yarn balls. Shall we check the Notebook together?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-hint.shellRing",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Calling Watsony...",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-case.complete",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Case closed!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cutscene.skip",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Skip video",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cutscene.replay",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Watch again",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.solo",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Playing alone",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.family",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Playing with family",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.howMany",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "How many players?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.chooseKeeper",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Who will be the Keeper?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.passKeeper",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Pass the device to the Keeper",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.passOthers",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Pass the device to others",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.itIsMe",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "It's me",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.ready",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Got it, hiding now",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.hide",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Hide",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.ask",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Ask a question",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.guess",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Make a guess",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.yes",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Yes",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.no",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "No",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-family.win",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Everyone wins!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-notebook.secretNotes",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Secret Notes",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-notebook.cipherPoster",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Fluffington Post Cipher",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-offline.caseLater",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "This case is still downloading. It will open when you're online.",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.title",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Cosy Day",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.shop",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Shop",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.buy",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Buy",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.return",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Return",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.owned",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Already yours",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.wear",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Wear",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.place",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Place",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.tea",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Invite for tea",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.hats",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Hats",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.scarves",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Scarves",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-cozy.decor",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Decorations",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "UI-rank.new",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "New rank!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-inspect",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Inspect",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-replay",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Ear: replay",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-lamp",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Courage Lamp",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-notebook",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Notebook",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-guess",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Guess",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-shell",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Shell Phone",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-pause",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Pause",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-map",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Map",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-klubki",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Yarn balls",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-magnifier",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Magnifying Glass",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-cocoa",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Cup of Cocoa",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-tracks",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Who Left Tracks?",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-version",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Theory",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-baker",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Baker",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-encyclopedia",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Encyclopedia",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-cozy-day",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Cosy Day",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-timeline",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Timeline",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-scent-pairs",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Scent Pairs",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "SK-intro",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Introduction",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "NM-khvosts",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Sherlock Tails",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "NM-watsony",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Dr Watsony",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "NM-pudding",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Mayor Pudding",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "NM-tyopa",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Toasty the raccoon",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "NM-fitilyok",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Flicker the firefly",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "NM-kartofan",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Spud the mole",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "NM-stella",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Stella the magpie",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "NM-mouse",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "The Rustles",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "NM-narrator",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Narrator",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-badge-intern",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Trainee paw badge",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-title-intern",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Rank: Trainee",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-buttons-5",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Five buttons!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-buttons-10",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Ten buttons!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-buttons-15",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Fifteen buttons!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-buttons-20",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Twenty buttons!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-heart",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Kindness heart!",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-c1-badge",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "“Pie found” paw badge",
+   "tts": "Pie found paw badge",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-c1-sticker-1",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "“Pie found” sticker, one star",
+   "tts": "Pie found sticker, one star",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-c1-sticker-2",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "“Pie found” sticker, two stars",
+   "tts": "Pie found sticker, two stars",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-c1-sticker-3",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "“Pie found” sticker, three stars",
+   "tts": "Pie found sticker, three stars",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-c1-decor-basket",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "Blueberry basket for the Bureau",
+   "voiced": true,
+   "delivery": "neutral"
+  },
+  {
+   "id": "RW-c1-activity",
+   "rev": 1,
+   "kind": "label",
+   "speaker": "narrator",
+   "text": "“Mayor Pudding’s pie recipe” card",
+   "tts": "Mayor Pudding’s pie recipe card",
+   "voiced": true,
+   "delivery": "neutral"
+  }
+ ],
+ "speakers": [
+  {
+   "id": "narrator",
+   "name": "Narrator",
+   "nameLabel": "NM-narrator",
+   "species": "—",
+   "voiceNote": "Тёплый спокойный рассказчик; читает подписи, факты, словарик, карточки."
+  },
+  {
+   "id": "khvosts",
+   "name": "Sherlock Tails",
+   "nameLabel": "NM-khvosts",
+   "species": "барсук, дедушка",
+   "voiceNote": "Пожилой, добрый, неторопливый; «Элементарно, пушинка!»; пускает пузыри, когда думает."
+  },
+  {
+   "id": "watsony",
+   "name": "Dr Watsony",
+   "nameLabel": "NM-watsony",
+   "species": "ежиха",
+   "voiceNote": "Заботливая, чуть забывчивая, улыбчивая; «Записала!.. кажется»."
+  },
+  {
+   "id": "pudding",
+   "name": "Mayor Pudding",
+   "nameLabel": "NM-pudding",
+   "species": "хомяк",
+   "voiceNote": "Суетливый, громкий, добродушный; щёки набиты."
+  },
+  {
+   "id": "tyopa",
+   "name": "Toasty",
+   "nameLabel": "NM-tyopa",
+   "species": "енот",
+   "voiceNote": "Мягкий добряк-мыловар; легко расстраивается, быстро оттаивает."
+  },
+  {
+   "id": "fitilyok",
+   "name": "Flicker",
+   "nameLabel": "NM-fitilyok",
+   "species": "светлячок",
+   "voiceNote": "Звонкий, быстрый, фокусник."
+  },
+  {
+   "id": "kartofan",
+   "name": "Spud",
+   "nameLabel": "NM-kartofan",
+   "species": "крот",
+   "voiceNote": "Рассеянный садовник, говорит медленно, по-доброму смущается."
+  },
+  {
+   "id": "stella",
+   "name": "Stella",
+   "nameLabel": "NM-stella",
+   "species": "сорока",
+   "voiceNote": "Бойкая почтальонша, тараторит, честная."
+  },
+  {
+   "id": "mouse",
+   "name": "Rustle",
+   "nameLabel": "NM-mouse",
+   "species": "мышонок",
+   "voiceNote": "Тоненький робкий голосок."
+  },
+  {
+   "id": "damka",
+   "name": "Bev",
+   "nameLabel": "NM-damka",
+   "species": "бобёрша",
+   "voiceNote": "Смотритель Медового маяка и инженер; деловитая, тёплая (D20)."
+  },
+  {
+   "id": "pukhlik",
+   "name": "Fluffkin",
+   "nameLabel": "NM-pukhlik",
+   "species": "совёнок",
+   "voiceNote": "Ночной стажёр; тихий, застенчивый, хранит секрет (D07, D09)."
+  },
+  {
+   "id": "all",
+   "name": "Everyone",
+   "nameLabel": "NM-all",
+   "species": "хор",
+   "voiceNote": "Все герои хором."
+  }
+ ],
+ "skills": [
+  {
+   "id": "inspect",
+   "title": "SK-inspect"
+  },
+  {
+   "id": "replay",
+   "title": "SK-replay"
+  },
+  {
+   "id": "lamp",
+   "title": "SK-lamp"
+  },
+  {
+   "id": "notebook",
+   "title": "SK-notebook"
+  },
+  {
+   "id": "guess",
+   "title": "SK-guess"
+  },
+  {
+   "id": "shell",
+   "title": "SK-shell"
+  },
+  {
+   "id": "pause",
+   "title": "SK-pause"
+  },
+  {
+   "id": "map",
+   "title": "SK-map"
+  },
+  {
+   "id": "klubki",
+   "title": "SK-klubki"
+  },
+  {
+   "id": "magnifier",
+   "title": "SK-magnifier"
+  },
+  {
+   "id": "cocoa",
+   "title": "SK-cocoa"
+  },
+  {
+   "id": "tracks",
+   "title": "SK-tracks"
+  },
+  {
+   "id": "version",
+   "title": "SK-version"
+  },
+  {
+   "id": "baker",
+   "title": "SK-baker"
+  },
+  {
+   "id": "encyclopedia",
+   "title": "SK-encyclopedia"
+  },
+  {
+   "id": "cozy-day",
+   "title": "SK-cozy-day"
+  },
+  {
+   "id": "timeline",
+   "title": "SK-timeline"
+  },
+  {
+   "id": "scent-pairs",
+   "title": "SK-scent-pairs"
+  },
+  {
+   "id": "intro",
+   "title": "SK-intro"
+  }
+ ],
+ "scenes": [],
+ "logic": null,
+ "deduction": null,
+ "notebookHelp": null,
+ "hints": null,
+ "minigames": [],
+ "facts": [],
+ "glossary": [],
+ "rewards": [
+  {
+   "id": "rw-prologue-badge",
+   "kind": "badge",
+   "label": "RW-badge-intern",
+   "amount": 1,
+   "claimKey": "prologue:badge"
+  },
+  {
+   "id": "rw-prologue-title",
+   "kind": "title",
+   "label": "RW-title-intern",
+   "amount": 1,
+   "claimKey": "prologue:title"
+  },
+  {
+   "id": "rw-prologue-buttons",
+   "kind": "buttons",
+   "label": "RW-buttons-5",
+   "amount": 5,
+   "claimKey": "prologue:buttons"
+  },
+  {
+   "id": "rw-c1-heart-tyopa",
+   "kind": "hearts",
+   "label": "RW-heart",
+   "amount": 1,
+   "claimKey": "case01:heart:tyopa"
+  },
+  {
+   "id": "rw-c1-heart-tyopa-l2",
+   "kind": "hearts",
+   "label": "RW-heart",
+   "amount": 1,
+   "claimKey": "case01:l2:heart:tyopa"
+  },
+  {
+   "id": "rw-c1-heart-tyopa-l3",
+   "kind": "hearts",
+   "label": "RW-heart",
+   "amount": 1,
+   "claimKey": "case01:l3:heart:tyopa"
+  },
+  {
+   "id": "rw-c1-heart-finale-l1",
+   "kind": "hearts",
+   "label": "RW-heart",
+   "amount": 1,
+   "claimKey": "case01:l1:heart:finale"
+  },
+  {
+   "id": "rw-c1-heart-finale-l2",
+   "kind": "hearts",
+   "label": "RW-heart",
+   "amount": 1,
+   "claimKey": "case01:l2:heart:finale"
+  },
+  {
+   "id": "rw-c1-heart-finale-l3",
+   "kind": "hearts",
+   "label": "RW-heart",
+   "amount": 1,
+   "claimKey": "case01:l3:heart:finale"
+  },
+  {
+   "id": "rw-c1-badge",
+   "kind": "badge",
+   "label": "RW-c1-badge",
+   "amount": 1,
+   "claimKey": "case01:badge"
+  },
+  {
+   "id": "rw-c1-buttons-l1",
+   "kind": "buttons",
+   "label": "RW-buttons-10",
+   "amount": 10,
+   "claimKey": "case01:l1:buttons"
+  },
+  {
+   "id": "rw-c1-buttons-l2",
+   "kind": "buttons",
+   "label": "RW-buttons-15",
+   "amount": 15,
+   "claimKey": "case01:l2:buttons"
+  },
+  {
+   "id": "rw-c1-buttons-l3",
+   "kind": "buttons",
+   "label": "RW-buttons-20",
+   "amount": 20,
+   "claimKey": "case01:l3:buttons"
+  },
+  {
+   "id": "rw-c1-sticker-l1",
+   "kind": "sticker",
+   "label": "RW-c1-sticker-1",
+   "amount": 1,
+   "claimKey": "case01:l1:sticker"
+  },
+  {
+   "id": "rw-c1-sticker-l2",
+   "kind": "sticker",
+   "label": "RW-c1-sticker-2",
+   "amount": 1,
+   "claimKey": "case01:l2:sticker"
+  },
+  {
+   "id": "rw-c1-sticker-l3",
+   "kind": "sticker",
+   "label": "RW-c1-sticker-3",
+   "amount": 1,
+   "claimKey": "case01:l3:sticker"
+  },
+  {
+   "id": "rw-c1-decor-basket",
+   "kind": "decor",
+   "label": "RW-c1-decor-basket",
+   "amount": 1,
+   "claimKey": "case01:decor:basket"
+  },
+  {
+   "id": "rw-c1-activity",
+   "kind": "activity",
+   "label": "RW-c1-activity",
+   "amount": 1,
+   "claimKey": "case01:activity:pie"
+  }
+ ],
+ "collections": [],
+ "activities": [],
+ "comfort": [],
+ "cutscenes": [],
+ "plannedCutscenes": [],
+ "notebookPages": [],
+ "cozy": null,
+ "reserved": [],
+ "revision": "971955d56cae3801a9b606cf4c0bf54cc82211549f9f875e1d26010929d35b17"
+}

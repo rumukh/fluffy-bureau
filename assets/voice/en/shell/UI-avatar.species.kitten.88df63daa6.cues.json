@@ -1,0 +1,23 @@
+{
+ "metadata": {
+  "soundFile": "UI-avatar.species.kitten.88df63daa6.mp3",
+  "duration": 0.522
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.42,
+   "value": "B"
+  },
+  {
+   "start": 0.42,
+   "end": 0.48,
+   "value": "X"
+  }
+ ]
+}

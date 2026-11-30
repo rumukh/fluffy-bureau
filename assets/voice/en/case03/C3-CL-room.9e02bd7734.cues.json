@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "C3-CL-room.9e02bd7734.mp3",
+  "duration": 1.097
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.16,
+   "value": "H"
+  },
+  {
+   "start": 0.16,
+   "end": 0.29,
+   "value": "C"
+  },
+  {
+   "start": 0.29,
+   "end": 0.36,
+   "value": "B"
+  },
+  {
+   "start": 0.36,
+   "end": 0.57,
+   "value": "E"
+  },
+  {
+   "start": 0.57,
+   "end": 0.85,
+   "value": "F"
+  },
+  {
+   "start": 0.85,
+   "end": 1.0,
+   "value": "A"
+  },
+  {
+   "start": 1.0,
+   "end": 1.06,
+   "value": "X"
+  }
+ ]
+}

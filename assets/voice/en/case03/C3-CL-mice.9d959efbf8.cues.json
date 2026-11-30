@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "C3-CL-mice.9d959efbf8.mp3",
+  "duration": 1.384
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.16,
+   "value": "A"
+  },
+  {
+   "start": 0.16,
+   "end": 0.31,
+   "value": "C"
+  },
+  {
+   "start": 0.31,
+   "end": 0.38,
+   "value": "E"
+  },
+  {
+   "start": 0.38,
+   "end": 0.66,
+   "value": "B"
+  },
+  {
+   "start": 0.66,
+   "end": 1.01,
+   "value": "E"
+  },
+  {
+   "start": 1.01,
+   "end": 1.29,
+   "value": "B"
+  },
+  {
+   "start": 1.29,
+   "end": 1.35,
+   "value": "X"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "metadata": {
+  "soundFile": "CZ-damka-S1-03.759def7a3b.mp3",
+  "duration": 2.064
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.13,
+   "value": "B"
+  },
+  {
+   "start": 0.13,
+   "end": 0.19,
+   "value": "C"
+  },
+  {
+   "start": 0.19,
+   "end": 0.26,
+   "value": "B"
+  },
+  {
+   "start": 0.26,
+   "end": 0.4,
+   "value": "E"
+  },
+  {
+   "start": 0.4,
+   "end": 0.47,
+   "value": "B"
+  },
+  {
+   "start": 0.47,
+   "end": 0.68,
+   "value": "F"
+  },
+  {
+   "start": 0.68,
+   "end": 0.82,
+   "value": "G"
+  },
+  {
+   "start": 0.82,
+   "end": 0.96,
+   "value": "B"
+  },
+  {
+   "start": 0.96,
+   "end": 1.1,
+   "value": "H"
+  },
+  {
+   "start": 1.1,
+   "end": 1.17,
+   "value": "C"
+  },
+  {
+   "start": 1.17,
+   "end": 1.24,
+   "value": "B"
+  },
+  {
+   "start": 1.24,
+   "end": 1.38,
+   "value": "E"
+  },
+  {
+   "start": 1.38,
+   "end": 1.45,
+   "value": "C"
+  },
+  {
+   "start": 1.45,
+   "end": 1.94,
+   "value": "F"
+  },
+  {
+   "start": 1.94,
+   "end": 2.03,
+   "value": "X"
+  }
+ ]
+}

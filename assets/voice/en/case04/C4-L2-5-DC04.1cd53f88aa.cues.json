@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "C4-L2-5-DC04.1cd53f88aa.mp3",
+  "duration": 1.019
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.08,
+   "value": "X"
+  },
+  {
+   "start": 0.08,
+   "end": 0.16,
+   "value": "C"
+  },
+  {
+   "start": 0.16,
+   "end": 0.46,
+   "value": "X"
+  },
+  {
+   "start": 0.46,
+   "end": 0.54,
+   "value": "C"
+  },
+  {
+   "start": 0.54,
+   "end": 0.62,
+   "value": "A"
+  },
+  {
+   "start": 0.62,
+   "end": 0.83,
+   "value": "E"
+  },
+  {
+   "start": 0.83,
+   "end": 0.9,
+   "value": "F"
+  },
+  {
+   "start": 0.9,
+   "end": 0.99,
+   "value": "X"
+  }
+ ]
+}

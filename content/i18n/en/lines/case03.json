@@ -1,0 +1,1171 @@
+{
+ "C3-0-01": {
+  "rev": 1,
+  "text": "It's evening. Our night trainee will wake up soon."
+ },
+ "C3-0-02": {
+  "rev": 1,
+  "text": "That's Fluffkin, the owlet. He sleeps by day and works at night."
+ },
+ "C3-0-03": {
+  "rev": 2,
+  "text": "You haven't met him yet, {имя}."
+ },
+ "C3-0-04": {
+  "rev": 1,
+  "text": "Someone is wandering near the Honey Lighthouse!"
+ },
+ "C3-0-05": {
+  "rev": 1,
+  "text": "A light is flashing up there. And something is rustling."
+ },
+ "C3-0-06": {
+  "rev": 1,
+  "text": "Everyone says it's a ghost!"
+ },
+ "C3-0-07": {
+  "rev": 1,
+  "text": "A ghost? I've been a detective for years. I've never met a ghost."
+ },
+ "C3-0-08": {
+  "rev": 1,
+  "text": "But I've met many mysteries. Let's go check!"
+ },
+ "C3-0-09": {
+  "rev": 1,
+  "text": "Let's take our torches. And the Courage Lamp, just in case."
+ },
+ "C3-1-01": {
+  "rev": 1,
+  "text": "Look! It's flashing again. Right at the very top!"
+ },
+ "C3-1-02": {
+  "rev": 1,
+  "text": "It flashes every night. And it rustles!"
+ },
+ "C3-1-03": {
+  "rev": 1,
+  "text": "They say Flicker the firefly is playing. He does glow, after all."
+ },
+ "C3-1-04": {
+  "rev": 1,
+  "text": "I saw a magpie by the pond. Her wings were rustling!"
+ },
+ "C3-1-05": {
+  "rev": 1,
+  "text": "Let's not jump to conclusions. We need to find clues first."
+ },
+ "C3-1-06": {
+  "rev": 1,
+  "text": "If you feel scared, remember the Courage Lamp?"
+ },
+ "C3-1-07": {
+  "rev": 1,
+  "text": "Who is flashing? Where? What happened here?"
+ },
+ "C3-1-08": {
+  "rev": 1,
+  "text": "Maybe the lantern broke. Or someone is practising."
+ },
+ "C3-1-09": {
+  "rev": 1,
+  "text": "Or maybe it's a ghost!"
+ },
+ "C3-1-10": {
+  "rev": 1,
+  "text": "Then we'll note that down too. We'll check everything fairly."
+ },
+ "C3-1-B01": {
+  "rev": 1,
+  "text": "Listen to night sounds"
+ },
+ "C3-1-B02": {
+  "rev": 1,
+  "text": "Go to the lighthouse door"
+ },
+ "C3-1-B03": {
+  "rev": 1,
+  "text": "Ask about Flicker"
+ },
+ "C3-1-B04": {
+  "rev": 1,
+  "text": "Go upstairs"
+ },
+ "C3-1-B05": {
+  "rev": 1,
+  "text": "Check the stairs"
+ },
+ "SK-sound-diff": {
+  "rev": 1,
+  "text": "Hear the Difference"
+ },
+ "C3-2-01": {
+  "rev": 1,
+  "text": "The Shell Phone heard the night. Let's listen!"
+ },
+ "C3-2-02": {
+  "rev": 1,
+  "text": "Compare the night sound to the samples. Which one matches?"
+ },
+ "C3-2-06": {
+  "rev": 1,
+  "text": "I don't hear any wing flaps. Not at all."
+ },
+ "C3-2-07": {
+  "rev": 1,
+  "text": "Someone is flying very, very quietly. How interesting..."
+ },
+ "C3-2-08": {
+  "rev": 1,
+  "text": "And no books are being flipped. Not a single one."
+ },
+ "C3-2-09": {
+  "rev": 1,
+  "text": "A new clue! I've noted it down in a whisper."
+ },
+ "C3-3-01": {
+  "rev": 1,
+  "text": "I'll open it now. I have the key; I'm the keeper."
+ },
+ "C3-3-02": {
+  "rev": 1,
+  "text": "Oh! My oar. It was broken yesterday."
+ },
+ "C3-3-03": {
+  "rev": 1,
+  "text": "And now it's fixed! And there's a daisy tied to it."
+ },
+ "C3-3-04": {
+  "rev": 1,
+  "text": "Someone fixed the oar during the night. And they didn't say a word."
+ },
+ "C3-3-05": {
+  "rev": 1,
+  "text": "It's the Grey Shadow! They fix things at night."
+ },
+ "C3-3-06": {
+  "rev": 2,
+  "text": "Who it is remains a secret. A kind secret for our town."
+ },
+ "C3-3-07": {
+  "rev": 1,
+  "text": "Smell the daisy, {имя}. What does it smell like?"
+ },
+ "C3-3-08": {
+  "rev": 1,
+  "text": "The scent of daisies. Write that in your Secret Notes."
+ },
+ "SK-secret-notes": {
+  "rev": 1,
+  "text": "Secret Notes"
+ },
+ "C3-3-09": {
+  "rev": 1,
+  "text": "We'll solve the Shadow's mystery later. First, let's check the lighthouse."
+ },
+ "C3-4-01": {
+  "rev": 1,
+  "text": "Mr Mayor, where was Flicker last night?"
+ },
+ "C3-4-02": {
+  "rev": 1,
+  "text": "On Pie Street. He lit the lanterns until morning."
+ },
+ "C3-4-03": {
+  "rev": 1,
+  "text": "I saw him myself. Oh... so it wasn't him?"
+ },
+ "C3-4-04": {
+  "rev": 1,
+  "text": "Noted! Flicker was on the street all night."
+ },
+ "C3-5-01": {
+  "rev": 1,
+  "text": "That's why the light is blinking. Use a magnifying glass!"
+ },
+ "C3-5-06": {
+  "rev": 1,
+  "text": "The lantern is working fine. I checked it myself."
+ },
+ "C3-5-07": {
+  "rev": 1,
+  "text": "Someone is learning to send light signals here."
+ },
+ "C3-5-08": {
+  "rev": 1,
+  "text": "A clue! Noted... from the very first lesson."
+ },
+ "C3-6-01": {
+  "rev": 1,
+  "text": "There are tracks in the dust! Compare them with the cards."
+ },
+ "C3-6-05": {
+  "rev": 1,
+  "text": "An owl... Quiet flight, night work..."
+ },
+ "C3-6-06": {
+  "rev": 1,
+  "text": "A clue! Noted... and I've had a yawn."
+ },
+ "C3-7-01": {
+  "rev": 1,
+  "text": "The clues are gathered. Now, deduction!"
+ },
+ "C3-7-02": {
+  "rev": 1,
+  "text": "Deduction is finding the truth, step by step, using clues."
+ },
+ "C3-7-03": {
+  "rev": 1,
+  "text": "Choose: who, where, and what happened."
+ },
+ "C3-8-01": {
+  "rev": 1,
+  "text": "Fluffkin? Come out, we aren't angry."
+ },
+ "C3-8-02": {
+  "rev": 1,
+  "text": "It was me blinking. And rustling."
+ },
+ "C3-8-03": {
+  "rev": 1,
+  "text": "I'm learning Light Signals. At night."
+ },
+ "C3-8-04": {
+  "rev": 1,
+  "text": "I wanted to learn them and surprise you."
+ },
+ "C3-8-05": {
+  "rev": 1,
+  "text": "I didn't think everyone would be scared. Sorry!"
+ },
+ "C3-8-06": {
+  "rev": 1,
+  "text": "Learning is a good thing, Fluffkin."
+ },
+ "C3-8-07": {
+  "rev": 1,
+  "text": "But it's better to tell friends about secret lessons."
+ },
+ "C3-8-08": {
+  "rev": 1,
+  "text": "I'll tell everyone. Right now!"
+ },
+ "C3-8-09": {
+  "rev": 1,
+  "text": "Let's look at our false clues."
+ },
+ "C3-8-10": {
+  "rev": 1,
+  "text": "Flicker glows. But he was lighting lanterns all night."
+ },
+ "C3-8-11": {
+  "rev": 1,
+  "text": "Stella rustles her wings. But these were rustling pages."
+ },
+ "C3-8-12": {
+  "rev": 1,
+  "text": "And a ghost is a rustle and a blink. No ghost."
+ },
+ "C3-8-13": {
+  "rev": 1,
+  "text": "Your deduction worked, {имя}! The theory is correct."
+ },
+ "C3-8-14": {
+  "rev": 1,
+  "text": "Elementary, little fluff! The case is closed!"
+ },
+ "C3-8-15": {
+  "rev": 2,
+  "text": "Are you from the Bureau? Hello, {имя}!"
+ },
+ "C3-8-16": {
+  "rev": 1,
+  "text": "I work the night shift. You work the day!"
+ },
+ "C3-9-01": {
+  "rev": 1,
+  "text": "Let's say hello to the town together!"
+ },
+ "C3-9-02": {
+  "rev": 1,
+  "text": "A short light is a dot. A long light is a dash."
+ },
+ "C3-9-03": {
+  "rev": 1,
+  "text": "Repeat after me. Pull the string!"
+ },
+ "SK-light-code": {
+  "rev": 1,
+  "text": "Light Signals"
+ },
+ "C3-9-05": {
+  "rev": 1,
+  "text": "We did it! The town is waving back!"
+ },
+ "C3-9-06": {
+  "rev": 1,
+  "text": "So that's our \"ghost\"! It's not scary at all."
+ },
+ "C3-9-07": {
+  "rev": 1,
+  "text": "Fluffkin, will you teach us to blink too?"
+ },
+ "C3-9-08": {
+  "rev": 1,
+  "text": "Of course! Come by this evening. Just be quiet."
+ },
+ "C3-10-01": {
+  "rev": 1,
+  "text": "Fireflies glow with a cold light. It's almost not warm."
+ },
+ "C3-10-02": {
+  "rev": 2,
+  "text": "Many bats \"see\" with their ears. They listen to the echo of a squeak."
+ },
+ "C3-10-03": {
+  "rev": 1,
+  "text": "Owls fly almost silently. Their soft feathers help them."
+ },
+ "C3-10-04": {
+  "rev": 1,
+  "text": "I've noted that in the Encyclopedia. Very, very quiet."
+ },
+ "C3-11-01": {
+  "rev": 1,
+  "text": "The third case is solved, {имя}!"
+ },
+ "C3-11-02": {
+  "rev": 1,
+  "text": "Here is your “Lighthouse Light” paw badge.",
+  "tts": "Here is your Lighthouse Light paw badge."
+ },
+ "C3-11-03": {
+  "rev": 1,
+  "text": "And Bev's oar... Who is the Grey Shadow?"
+ },
+ "C3-11-04": {
+  "rev": 1,
+  "text": "Everything in its own time, little fluff. The note is recorded."
+ },
+ "C3-TITLE": {
+  "rev": 1,
+  "text": "A Shadow in the Honey Lighthouse"
+ },
+ "C3-AX-who": {
+  "rev": 1,
+  "text": "Who?"
+ },
+ "C3-AX-pukhlik": {
+  "rev": 1,
+  "text": "Fluffkin the owlet"
+ },
+ "C3-AX-fitilyok": {
+  "rev": 1,
+  "text": "Flicker the firefly"
+ },
+ "C3-AX-stella": {
+  "rev": 1,
+  "text": "Stella the magpie"
+ },
+ "C3-AX-where": {
+  "rev": 1,
+  "text": "Where is the light blinking?"
+ },
+ "C3-AX-top": {
+  "rev": 1,
+  "text": "At the top of the lighthouse"
+ },
+ "C3-AX-shed": {
+  "rev": 1,
+  "text": "The boat shed"
+ },
+ "C3-AX-reeds": {
+  "rev": 1,
+  "text": "Reeds by the shore"
+ },
+ "C3-AX-what": {
+  "rev": 1,
+  "text": "What happened?"
+ },
+ "C3-AX-training": {
+  "rev": 1,
+  "text": "Signal training"
+ },
+ "C3-AX-broken": {
+  "rev": 1,
+  "text": "The lantern broke"
+ },
+ "C3-AX-ghost": {
+  "rev": 1,
+  "text": "A ghost is wandering"
+ },
+ "C3-CL-sounds": {
+  "rev": 1,
+  "text": "Nighttime rustles"
+ },
+ "C3-CL-room": {
+  "rev": 1,
+  "text": "Lantern room"
+ },
+ "C3-CL-tracks": {
+  "rev": 1,
+  "text": "Owlet tracks"
+ },
+ "C3-CL-fitilyok": {
+  "rev": 1,
+  "text": "Flicker outside"
+ },
+ "C3-COL-secret-note": {
+  "rev": 1,
+  "text": "Secret Note: chamomile scent"
+ },
+ "C3-7-04": {
+  "rev": 1,
+  "text": "That theory didn't work! But let's remember something."
+ },
+ "C3-7-05": {
+  "rev": 1,
+  "text": "A firefly leaves pollen. But there are tracks on the stairs."
+ },
+ "C3-7-06": {
+  "rev": 1,
+  "text": "A magpie has three toes pointing forward. But here, there are two."
+ },
+ "C3-7-07": {
+  "rev": 1,
+  "text": "It's blinking at the very top. The shed is down below."
+ },
+ "C3-7-08": {
+  "rev": 1,
+  "text": "A latch drawstring is up high, in the lantern room."
+ },
+ "C3-7-09": {
+  "rev": 1,
+  "text": "Bev checked: the lantern is working. They are blinking at it."
+ },
+ "C3-7-10": {
+  "rev": 1,
+  "text": "Ghosts don't flip through books. But someone did here."
+ },
+ "C3-7-11": {
+  "rev": 1,
+  "text": "A grand effort! Let's write it down and think."
+ },
+ "C3-NB-01": {
+  "rev": 1,
+  "text": "The owlet tracks point to Fluffkin."
+ },
+ "C3-NB-02": {
+  "rev": 1,
+  "text": "It's not Flicker: there are tracks on the stairs."
+ },
+ "C3-NB-03": {
+  "rev": 1,
+  "text": "It's not Stella: there are only two toes."
+ },
+ "C3-NB-04": {
+  "rev": 1,
+  "text": "The light is coming from the top of the lighthouse."
+ },
+ "C3-NB-05": {
+  "rev": 1,
+  "text": "The drawstring is up high, so it's not the shed."
+ },
+ "C3-NB-06": {
+  "rev": 1,
+  "text": "The room is at the top, not the reeds."
+ },
+ "C3-NB-07": {
+  "rev": 1,
+  "text": "The book and the drawstring look like practice."
+ },
+ "C3-NB-08": {
+  "rev": 1,
+  "text": "The lantern is working. It's not a breakdown."
+ },
+ "C3-NB-09": {
+  "rev": 1,
+  "text": "Ghosts don't flip through books."
+ },
+ "C3-H-01": {
+  "rev": 1,
+  "text": "Start with the Shell Phone. What did it hear?"
+ },
+ "C3-H-02": {
+  "rev": 1,
+  "text": "Bev will open the lighthouse. Go to the door."
+ },
+ "C3-H-03": {
+  "rev": 1,
+  "text": "The light is blinking at the top. Go up there."
+ },
+ "C3-H-04": {
+  "rev": 1,
+  "text": "The stairs are dusty. Maybe there are tracks?"
+ },
+ "C3-H-05": {
+  "rev": 1,
+  "text": "Read your Notebook again. Where is the question?"
+ },
+ "C3-R-01": {
+  "rev": 1,
+  "text": "Compare the sounds. Is the rustle like pages?"
+ },
+ "C3-R-02": {
+  "rev": 1,
+  "text": "There is a drawstring up high. Pull it and see!"
+ },
+ "C3-R-03": {
+  "rev": 1,
+  "text": "Count the finger marks on the tracks. How many forward?"
+ },
+ "C3-2-03": {
+  "rev": 1,
+  "text": "The rustle of pages! Someone is flipping through a book."
+ },
+ "C3-2-05": {
+  "rev": 1,
+  "text": "Click — the lantern shutter! Someone is blocking the light."
+ },
+ "C3-2-04": {
+  "rev": 1,
+  "text": "Listen again. Is the rustle steady or in bursts?"
+ },
+ "C3-2-B01": {
+  "rev": 1,
+  "text": "Rustling pages"
+ },
+ "C3-2-B02": {
+  "rev": 1,
+  "text": "Rustling reeds"
+ },
+ "C3-2-B03": {
+  "rev": 1,
+  "text": "Flapping wings"
+ },
+ "C3-2-B04": {
+  "rev": 1,
+  "text": "Shutter click"
+ },
+ "C3-2-B05": {
+  "rev": 1,
+  "text": "Door creak"
+ },
+ "C3-2-B06": {
+  "rev": 1,
+  "text": "Woodpecker tap"
+ },
+ "C3-5-B01": {
+  "rev": 1,
+  "text": "Shutter drawstring"
+ },
+ "C3-5-02": {
+  "rev": 1,
+  "text": "Pull the drawstring, and the shutter will block the light."
+ },
+ "C3-5-03": {
+  "rev": 1,
+  "text": "That means the lantern isn't blinking on its own. Someone is blinking it!"
+ },
+ "C3-5-B02": {
+  "rev": 1,
+  "text": "Book with a bookmark"
+ },
+ "C3-5-04": {
+  "rev": 1,
+  "text": "The “Light Signals” book. A bookmark is on lesson one.",
+  "tts": "The Light Signals book. A bookmark is on lesson one."
+ },
+ "C3-5-B03": {
+  "rev": 1,
+  "text": "Wax drops"
+ },
+ "C3-5-05": {
+  "rev": 1,
+  "text": "Wax drops. Someone was reading here by candlelight."
+ },
+ "C3-6-B01": {
+  "rev": 1,
+  "text": "Magpie track"
+ },
+ "C3-6-02": {
+  "rev": 1,
+  "text": "A magpie has three toes pointing forward. But here, there are only two."
+ },
+ "C3-6-B02": {
+  "rev": 1,
+  "text": "Firefly track"
+ },
+ "C3-6-03": {
+  "rev": 1,
+  "text": "A firefly leaves pollen, not tracks."
+ },
+ "C3-6-B03": {
+  "rev": 1,
+  "text": "Owl track"
+ },
+ "C3-6-04": {
+  "rev": 1,
+  "text": "Two forward, two back! That is how an owl walks."
+ },
+ "C3-9-04": {
+  "rev": 1,
+  "text": "Almost! Look at the stripe again."
+ },
+ "C3-L3-7-B01": {
+  "rev": 1,
+  "text": "Hello"
+ },
+ "C3-L3-7-B02": {
+  "rev": 1,
+  "text": "Friends"
+ },
+ "C3-9-B03": {
+  "rev": 1,
+  "text": "Goodnight"
+ },
+ "GL-deduction-DEF": {
+  "rev": 1,
+  "text": "Deduction is when you find the truth, clue by clue."
+ },
+ "GL-deduction": {
+  "rev": 1,
+  "text": "Deduction"
+ },
+ "RW-c3-secret-note": {
+  "rev": 1,
+  "text": "“Secret Notes” page",
+  "tts": "Secret Notes page"
+ },
+ "RW-c3-badge": {
+  "rev": 1,
+  "text": "“Lighthouse Sparkle” paw badge",
+  "tts": "Lighthouse Sparkle paw badge"
+ },
+ "RW-c3-sticker-1": {
+  "rev": 1,
+  "text": "“Lighthouse Sparkle” sticker, one star",
+  "tts": "Lighthouse Sparkle sticker, one star"
+ },
+ "RW-c3-decor-lamp": {
+  "rev": 1,
+  "text": "Firefly lantern for the Bureau"
+ },
+ "RW-c3-activity": {
+  "rev": 1,
+  "text": "“Smell and Guess” card",
+  "tts": "Smell and Guess card"
+ },
+ "C3-COL-secret-note-L": {
+  "rev": 1,
+  "text": "Bev's oar smells like chamomile."
+ },
+ "ACT-C3-TITLE": {
+  "rev": 1,
+  "text": "Smell and Guess"
+ },
+ "ACT-C3-01": {
+  "rev": 1,
+  "text": "Ask an adult to prepare three cups."
+ },
+ "ACT-C3-02": {
+  "rev": 1,
+  "text": "Put chamomile in one."
+ },
+ "ACT-C3-03": {
+  "rev": 1,
+  "text": "Put mint in the second."
+ },
+ "ACT-C3-04": {
+  "rev": 1,
+  "text": "Put cinnamon in the third."
+ },
+ "ACT-C3-05": {
+  "rev": 1,
+  "text": "Close your eyes and smell carefully."
+ },
+ "ACT-C3-06": {
+  "rev": 1,
+  "text": "Name the scent and check the card."
+ },
+ "ACT-C3-S01": {
+  "rev": 1,
+  "text": "Don't taste the herbs."
+ },
+ "ACT-C3-S02": {
+  "rev": 1,
+  "text": "If a scent is unpleasant, move the cup away."
+ },
+ "ACT-C3-S03": {
+  "rev": 1,
+  "text": "An adult must check for allergies."
+ },
+ "C3-L-01": {
+  "rev": 1,
+  "text": "Look, it's just a quiet evening by the pond. Everyone is a friend."
+ },
+ "C3-L-02": {
+  "rev": 1,
+  "text": "It's warm and bright here. Do you see the city lights?"
+ },
+ "C3-L2-1-01": {
+  "rev": 1,
+  "text": "Only Bev has the lighthouse key!"
+ },
+ "C3-L2-1-02": {
+  "rev": 1,
+  "text": "I have the key. But I was home last night!"
+ },
+ "C3-L2-1-03": {
+  "rev": 1,
+  "text": "Let's check. The clues will tell us more."
+ },
+ "C3-L2-1-04": {
+  "rev": 1,
+  "text": "Or maybe Bev fixes things at night."
+ },
+ "C3-1-B06": {
+  "rev": 1,
+  "text": "Lighthouse keeper's log"
+ },
+ "C3-L2-2-02": {
+  "rev": 2,
+  "text": "That's just a sound. Let's check the tools."
+ },
+ "C3-L2-3-01": {
+  "rev": 1,
+  "text": "Everything is locked up upstairs. And I closed the window!"
+ },
+ "C3-L2-4-01": {
+  "rev": 1,
+  "text": "There are five small things here. Find them all!"
+ },
+ "C3-L2-4-05": {
+  "rev": 1,
+  "text": "And here is the lighthouse keeper's log. Bev writes everything down."
+ },
+ "C3-L2-6-01": {
+  "rev": 1,
+  "text": "The log pages are scattered. Let's put them in order."
+ },
+ "C3-L2-6-02": {
+  "rev": 1,
+  "text": "Look at the time on each page."
+ },
+ "C3-L2-6-03": {
+  "rev": 1,
+  "text": "The timeline again! Look at the clock hands."
+ },
+ "C3-L2-6-04": {
+  "rev": 1,
+  "text": "It flashed at nine. But Bev was home."
+ },
+ "C3-L2-6-05": {
+  "rev": 1,
+  "text": "The door was locked from seven. Someone flew in the window!"
+ },
+ "C3-L2-6-06": {
+  "rev": 1,
+  "text": "Another clue! I've noted it down by time."
+ },
+ "C3-L2-8-01": {
+  "rev": 1,
+  "text": "Bev has the key. But Fluffkin flew in the window."
+ },
+ "C3-L2-8-02": {
+  "rev": 1,
+  "text": "I thought I closed the window! I'll check again!"
+ },
+ "C3-AX-damka": {
+  "rev": 1,
+  "text": "Bev the beaver"
+ },
+ "C3-AX-pier": {
+  "rev": 1,
+  "text": "Pier lamp"
+ },
+ "C3-AX-repair": {
+  "rev": 1,
+  "text": "Night repair"
+ },
+ "C3-CL-l2-sounds": {
+  "rev": 1,
+  "text": "Drips instead of hammers"
+ },
+ "C3-CL-l2-room": {
+  "rev": 1,
+  "text": "Window and dusty tools"
+ },
+ "C3-CL-log": {
+  "rev": 1,
+  "text": "Keeper's log"
+ },
+ "C3-L2-7-01": {
+  "rev": 1,
+  "text": "When it blinked, Bev was home. That's what the log says."
+ },
+ "C3-L2-7-02": {
+  "rev": 1,
+  "text": "The latch cord is up high, not at the pier."
+ },
+ "C3-L2-7-03": {
+  "rev": 2,
+  "text": "The tools are dusty. The log says no repairs were made."
+ },
+ "C3-NB-10": {
+  "rev": 1,
+  "text": "The log left Bev at home."
+ },
+ "C3-NB-11": {
+  "rev": 1,
+  "text": "The cord is up high, not at the pier."
+ },
+ "C3-NB-12": {
+  "rev": 1,
+  "text": "Dust and the log rule out repairs."
+ },
+ "C3-L2-H-01": {
+  "rev": 1,
+  "text": "Start with the Shell Phone. What did it hear?"
+ },
+ "C3-L2-H-02": {
+  "rev": 1,
+  "text": "Bev will open the lighthouse. Go to the door."
+ },
+ "C3-L2-H-03": {
+  "rev": 1,
+  "text": "There are five small things up high. Check the window too."
+ },
+ "C3-L2-H-04": {
+  "rev": 1,
+  "text": "The keeper's log remembers where Bev was."
+ },
+ "C3-L2-H-05": {
+  "rev": 1,
+  "text": "The stairs are dusty. Maybe there are tracks?"
+ },
+ "C3-L2-H-06": {
+  "rev": 1,
+  "text": "Read your Notebook again. What else is a question?"
+ },
+ "C3-L2-R-01": {
+  "rev": 1,
+  "text": "Something was tapping... or dripping? Listen again."
+ },
+ "C3-L2-R-02": {
+  "rev": 1,
+  "text": "The windows! I always forget the windows."
+ },
+ "C3-L2-R-03": {
+  "rev": 1,
+  "text": "Bev writes everything down. Not like me!"
+ },
+ "C3-L2-2-01": {
+  "rev": 1,
+  "text": "Those are drips from the roof. No hammer sounds."
+ },
+ "C3-2-B07": {
+  "rev": 1,
+  "text": "Hammer tapping"
+ },
+ "C3-2-B08": {
+  "rev": 1,
+  "text": "Drips from the roof"
+ },
+ "C3-5-B04": {
+  "rev": 1,
+  "text": "Open window"
+ },
+ "C3-L2-4-02": {
+  "rev": 1,
+  "text": "The window is open! Someone could fly in."
+ },
+ "C3-L2-4-03": {
+  "rev": 1,
+  "text": "Oh... I didn't close it. My mistake!"
+ },
+ "C3-5-B05": {
+  "rev": 1,
+  "text": "Dusty tools"
+ },
+ "C3-L2-4-04": {
+  "rev": 1,
+  "text": "The tools are dusty. They haven't been used for ages."
+ },
+ "C3-6-B04": {
+  "rev": 1,
+  "text": "Beaver track"
+ },
+ "C3-L2-5-01": {
+  "rev": 1,
+  "text": "Beavers have wide, webbed paws. These tracks are different."
+ },
+ "C3-L2-6-B01": {
+  "rev": 1,
+  "text": "7:00 pm — lighthouse locked",
+  "tts": "seven p.m. — lighthouse locked"
+ },
+ "C3-L2-6-B02": {
+  "rev": 1,
+  "text": "8:00 pm — lanterns lit",
+  "tts": "eight p.m. — lanterns lit"
+ },
+ "C3-L2-6-B03": {
+  "rev": 1,
+  "text": "9:00 pm — blinking upstairs",
+  "tts": "nine p.m. — blinking upstairs"
+ },
+ "C3-L2-6-B04": {
+  "rev": 1,
+  "text": "10:00 pm — Bev is home",
+  "tts": "ten p.m. — Bev is home"
+ },
+ "C3-L2-6-W01": {
+  "rev": 1,
+  "text": "Almost. Put the earliest time first."
+ },
+ "C3-9-B04": {
+  "rev": 1,
+  "text": "Lighthouse"
+ },
+ "RW-c3-sticker-2": {
+  "rev": 1,
+  "text": "“Lighthouse Flame” sticker, two stars",
+  "tts": "Lighthouse Flame sticker, two stars"
+ },
+ "C3-L3-1-01": {
+  "rev": 1,
+  "text": "Toasty was making soap by the pond this evening."
+ },
+ "C3-L3-1-02": {
+  "rev": 1,
+  "text": "The bubbles over the pond were so shiny!"
+ },
+ "C3-1-B07": {
+  "rev": 1,
+  "text": "Ask the mice"
+ },
+ "C3-1-B08": {
+  "rev": 1,
+  "text": "Read the blinks"
+ },
+ "C3-L3-4-01": {
+  "rev": 1,
+  "text": "We drew how it blinked at night. Look!"
+ },
+ "C3-L3-4-02": {
+  "rev": 1,
+  "text": "It blinked five times. Definitely!"
+ },
+ "C3-L3-4-03": {
+  "rev": 1,
+  "text": "Shall we count together? There are three lights here."
+ },
+ "C3-L3-4-04": {
+  "rev": 1,
+  "text": "Oops… we were counting together and got lost. Three!"
+ },
+ "C3-L3-4-05": {
+  "rev": 1,
+  "text": "Thank you for correcting yourselves."
+ },
+ "C3-L3-4-06": {
+  "rev": 1,
+  "text": "The drawing will be useful. Let's find its meaning."
+ },
+ "C3-L3-5-02": {
+  "rev": 1,
+  "text": "They are blinking from up there. But why? That's a mystery."
+ },
+ "SK-read-blink": {
+  "rev": 1,
+  "text": "Read the blinks"
+ },
+ "C3-L3-7-01": {
+  "rev": 1,
+  "text": "Let's compare the drawing to the lessons in the book."
+ },
+ "C3-L3-7-02": {
+  "rev": 1,
+  "text": "A dot is a short light. A dash is a long one."
+ },
+ "C3-L3-7-04": {
+  "rev": 1,
+  "text": "Lesson one: \"Hello!\" Someone is learning the alphabet."
+ },
+ "C3-L3-7-05": {
+  "rev": 1,
+  "text": "A broken lantern doesn't blink words."
+ },
+ "C3-L3-7-06": {
+  "rev": 1,
+  "text": "A clue! I've noted it... dot, dot, dash."
+ },
+ "C3-L3-8-01": {
+  "rev": 1,
+  "text": "And Toasty's cauldron went out before the blinking."
+ },
+ "C3-L3-10-01": {
+  "rev": 1,
+  "text": "Toasty's bubbles were sparkling this evening. But it blinked at night."
+ },
+ "C3-L3-10-02": {
+  "rev": 1,
+  "text": "My bubbles only sparkle. They can't blink!"
+ },
+ "C3-AX-tyopa": {
+  "rev": 1,
+  "text": "Toasty the raccoon"
+ },
+ "C3-AX-cauldron": {
+  "rev": 1,
+  "text": "Soap cauldron"
+ },
+ "C3-CL-l3-room": {
+  "rev": 1,
+  "text": "Closed book"
+ },
+ "C3-CL-l3-log": {
+  "rev": 1,
+  "text": "Log time"
+ },
+ "C3-CL-blink": {
+  "rev": 1,
+  "text": "“Hello” lesson",
+  "tts": "Hello lesson"
+ },
+ "C3-CL-mice": {
+  "rev": 1,
+  "text": "Mouse drawing"
+ },
+ "C3-L3-9-01": {
+  "rev": 1,
+  "text": "There are owl tracks on the stairs, not raccoon ones."
+ },
+ "C3-L3-9-02": {
+  "rev": 1,
+  "text": "The cauldron went out at half past eight. The blinking was later."
+ },
+ "C3-L3-9-03": {
+  "rev": 1,
+  "text": "The blinking is the “Hello” lesson. The lantern can't do that.",
+  "tts": "The blinking is the Hello lesson. The lantern can't do that."
+ },
+ "C3-NB-14": {
+  "rev": 1,
+  "text": "The tracks aren't from a raccoon."
+ },
+ "C3-NB-13": {
+  "rev": 1,
+  "text": "The cauldron went out before the blinking."
+ },
+ "C3-NB-15": {
+  "rev": 1,
+  "text": "The drawing matches the “Hello” lesson.",
+  "tts": "The drawing matches the Hello lesson."
+ },
+ "C3-NB-16": {
+  "rev": 1,
+  "text": "A broken lantern doesn't show lessons."
+ },
+ "C3-L3-NB-01": {
+  "rev": 1,
+  "text": "Go back to the night rustle."
+ },
+ "C3-L3-NB-02": {
+  "rev": 1,
+  "text": "Go back to the lantern room."
+ },
+ "C3-L3-NB-03": {
+  "rev": 1,
+  "text": "Go back to the tracks on the stairs."
+ },
+ "C3-L3-NB-04": {
+  "rev": 1,
+  "text": "Go back to the keeper's log."
+ },
+ "C3-L3-NB-06": {
+  "rev": 1,
+  "text": "Go back to the “Hello” lesson.",
+  "tts": "Go back to the Hello lesson."
+ },
+ "C3-L3-H-01": {
+  "rev": 1,
+  "text": "Start with the Shell Phone. Listen for the smoother sound."
+ },
+ "C3-L3-H-02": {
+  "rev": 1,
+  "text": "The mice drew something. Talk to them."
+ },
+ "C3-L3-H-03": {
+  "rev": 1,
+  "text": "The book upstairs will help you read the mice's drawing."
+ },
+ "C3-L3-H-04": {
+  "rev": 1,
+  "text": "The keeper's log remembers who left and when."
+ },
+ "C3-L3-H-05": {
+  "rev": 1,
+  "text": "The stairs are dusty. Compare the tracks."
+ },
+ "C3-L3-H-06": {
+  "rev": 1,
+  "text": "Read the Notebook again. Where is there still a question?"
+ },
+ "C3-L3-2-01": {
+  "rev": 1,
+  "text": "The pages and the reeds sound similar. Listen for the smoother sound."
+ },
+ "C3-2-B09": {
+  "rev": 1,
+  "text": "Wing rustle"
+ },
+ "C3-5-B06": {
+  "rev": 1,
+  "text": "Closed book"
+ },
+ "C3-L3-5-01": {
+  "rev": 1,
+  "text": "The book is closed. It's the “Light Signals” book. Let's take it with us.",
+  "tts": "The book is closed. It's the Light Signals book. Let's take it with us."
+ },
+ "C3-6-B05": {
+  "rev": 1,
+  "text": "Raccoon track"
+ },
+ "C3-L3-6-01": {
+  "rev": 1,
+  "text": "A raccoon's paw is like a little hand. Five little fingers."
+ },
+ "C3-L3-7-03": {
+  "rev": 1,
+  "text": "Check each light one by one. From left to right."
+ },
+ "C3-L3-7-B03": {
+  "rev": 1,
+  "text": "Night"
+ },
+ "C3-L3-8-B01": {
+  "rev": 1,
+  "text": "8:30 pm — the cauldron went out",
+  "tts": "eight thirty in the evening — the cauldron went out"
+ },
+ "C3-L3-11-01": {
+  "rev": 1,
+  "text": "Now, invent your own signal for the town!"
+ },
+ "C3-L3-11-02": {
+  "rev": 1,
+  "text": "Beautiful! That will be your signal, {имя}."
+ },
+ "C3-L3-11-03": {
+  "rev": 1,
+  "text": "If I see it from the lighthouse, I'll wave."
+ },
+ "RW-c3-sticker-3": {
+  "rev": 1,
+  "text": "“Lighthouse Sparkle” sticker, three stars"
+ }
+}

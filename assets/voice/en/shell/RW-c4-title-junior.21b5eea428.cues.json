@@ -1,0 +1,63 @@
+{
+ "metadata": {
+  "soundFile": "RW-c4-title-junior.21b5eea428.mp3",
+  "duration": 2.664
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.1,
+   "value": "X"
+  },
+  {
+   "start": 0.1,
+   "end": 0.21,
+   "value": "B"
+  },
+  {
+   "start": 0.21,
+   "end": 0.42,
+   "value": "C"
+  },
+  {
+   "start": 0.42,
+   "end": 0.63,
+   "value": "B"
+  },
+  {
+   "start": 0.63,
+   "end": 1.45,
+   "value": "X"
+  },
+  {
+   "start": 1.45,
+   "end": 1.74,
+   "value": "F"
+  },
+  {
+   "start": 1.74,
+   "end": 2.02,
+   "value": "B"
+  },
+  {
+   "start": 2.02,
+   "end": 2.16,
+   "value": "C"
+  },
+  {
+   "start": 2.16,
+   "end": 2.51,
+   "value": "B"
+  },
+  {
+   "start": 2.51,
+   "end": 2.58,
+   "value": "G"
+  },
+  {
+   "start": 2.58,
+   "end": 2.63,
+   "value": "X"
+  }
+ ]
+}

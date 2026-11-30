@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "SHOP-scarf-stars.dae763d69f.mp3",
+  "duration": 1.176
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.25,
+   "value": "B"
+  },
+  {
+   "start": 0.25,
+   "end": 0.39,
+   "value": "C"
+  },
+  {
+   "start": 0.39,
+   "end": 0.67,
+   "value": "B"
+  },
+  {
+   "start": 0.67,
+   "end": 0.74,
+   "value": "C"
+  },
+  {
+   "start": 0.74,
+   "end": 1.02,
+   "value": "D"
+  },
+  {
+   "start": 1.02,
+   "end": 1.09,
+   "value": "B"
+  },
+  {
+   "start": 1.09,
+   "end": 1.13,
+   "value": "X"
+  }
+ ]
+}

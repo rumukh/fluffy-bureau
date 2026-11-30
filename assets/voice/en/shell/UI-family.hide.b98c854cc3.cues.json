@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "UI-family.hide.b98c854cc3.mp3",
+  "duration": 0.601
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.26,
+   "value": "D"
+  },
+  {
+   "start": 0.26,
+   "end": 0.31,
+   "value": "C"
+  },
+  {
+   "start": 0.31,
+   "end": 0.49,
+   "value": "B"
+  },
+  {
+   "start": 0.49,
+   "end": 0.56,
+   "value": "X"
+  }
+ ]
+}

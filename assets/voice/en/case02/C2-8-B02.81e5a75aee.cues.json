@@ -1,0 +1,38 @@
+{
+ "metadata": {
+  "soundFile": "C2-8-B02.81e5a75aee.mp3",
+  "duration": 0.836
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.06,
+   "value": "X"
+  },
+  {
+   "start": 0.06,
+   "end": 0.19,
+   "value": "C"
+  },
+  {
+   "start": 0.19,
+   "end": 0.26,
+   "value": "E"
+  },
+  {
+   "start": 0.26,
+   "end": 0.33,
+   "value": "B"
+  },
+  {
+   "start": 0.33,
+   "end": 0.75,
+   "value": "F"
+  },
+  {
+   "start": 0.75,
+   "end": 0.79,
+   "value": "X"
+  }
+ ]
+}

@@ -3,12 +3,17 @@
 // playable offline — and the later cases in the background. The worker pins exact revisions, never
 // skips waiting and never reloads a running case; a newly installed build takes over on the next
 // launch. While online, media of a case still downloading streams from the same site.
+// Translations keep their narration in their own packs (`en-shell`, `en-prologue`, `en-case01`, …):
+// a device installs the shared packs and only its own language's, the core ones right after the
+// shared core.
+import type { Locale } from '@fluffy/content';
 import {
   createInstallationRequest,
   OfflinePackStore,
   type OfflinePack,
 } from '@aegis/browser/offline';
 import { registerOfflineWorker } from '@aegis/browser/offline/worker';
+import { msg } from './i18n/index.js';
 
 export interface OfflineIndex {
   format: 'fluffy-offline-index/1';
@@ -18,6 +23,11 @@ export interface OfflineIndex {
 
 /** Packs that make the game usable offline; the worker only activates once these are stored. */
 export const CORE_PACKS = ['shell', 'prologue', 'case01'] as const;
+
+/** The language of a translation's own pack (`en-case01` → en), or null for shared packs. */
+export function packLocale(packId: string): string | null {
+  return /^([a-z]{2})-/.exec(packId)?.[1] ?? null;
+}
 
 export type OfflineStatus =
   | { state: 'unsupported'; reason: string }
@@ -35,11 +45,6 @@ export type OfflineStatus =
 
 export const NAMESPACE = 'fluffy-bureau';
 
-function priority(id: string): number {
-  const core = (CORE_PACKS as readonly string[]).indexOf(id);
-  return core >= 0 ? core : CORE_PACKS.length;
-}
-
 export class Offline {
   private store: OfflinePackStore | null = null;
   private listeners = new Set<(status: OfflineStatus) => void>();
@@ -48,14 +53,21 @@ export class Offline {
   private installing: Promise<void> | null = null;
   /** Offline packs of the running build that are stored (by pack ID). */
   readonly installed = new Set<string>();
-  /** All offline packs of the running build, in install order. */
+  /** The offline packs of the running build this device installs, in install order. */
   packs: { id: string; bytes: number }[] = [];
   status: OfflineStatus = { state: 'checking' };
+  /** Core packs: the shared core, then this language's narration for it. */
+  private readonly core: string[];
 
   constructor(
     private readonly baseUrl: string,
     private readonly buildId: string,
+    private readonly locale: Locale = 'ru',
   ) {
+    this.core = [
+      ...CORE_PACKS,
+      ...(locale === 'ru' ? [] : CORE_PACKS.map((id) => `${locale}-${id}`)),
+    ];
     const reason = this.unsupportedReason();
     if (reason) this.set({ state: 'unsupported', reason });
     // Eight parallel requests: the release has thousands of small files.
@@ -63,11 +75,23 @@ export class Offline {
   }
 
   private unsupportedReason(): string | null {
-    if (!window.isSecureContext) return 'Нужен защищённый адрес (HTTPS или localhost).';
-    if (!('serviceWorker' in navigator)) return 'Браузер не поддерживает работу без сети.';
+    if (!window.isSecureContext) return msg('offline.needSecure');
+    if (!('serviceWorker' in navigator)) return msg('offline.noWorker');
     if (!('caches' in window) || !('locks' in navigator) || !crypto.subtle)
-      return 'Браузер не поддерживает установку без сети.';
+      return msg('offline.noInstall');
     return null;
+  }
+
+  /** Install order: the core (shared, then this language's narration), then everything else. */
+  private priority(id: string): number {
+    const core = this.core.indexOf(id);
+    return core >= 0 ? core : this.core.length;
+  }
+
+  /** Shared packs, and the narration packs of this device's language only. */
+  private wanted(id: string): boolean {
+    const own = packLocale(id);
+    return own === null || own === this.locale;
   }
 
   subscribe(listener: (status: OfflineStatus) => void): () => void {
@@ -92,10 +116,11 @@ export class Offline {
     return (await response.json()) as T;
   }
 
-  /** Is a case's media stored for offline play? (`case02-l1` → offline pack `case02`.) */
+  /** Is a case's media stored for offline play? (`case02-l1` → offline pack `case02`, and `en-case02` in English.) */
   isAvailableOffline(packId: string): boolean {
     const media = /^(case\d\d)-l[123]$/.exec(packId)?.[1] ?? packId;
-    return this.installed.has(media) || !this.packs.some((p) => p.id === media);
+    const stored = (id: string) => this.installed.has(id) || !this.packs.some((p) => p.id === id);
+    return stored(media) && (this.locale === 'ru' || stored(`${this.locale}-${media}`));
   }
 
   /** Are the core packs of this running build stored and the worker in charge? */
@@ -106,8 +131,9 @@ export class Offline {
       const index = await this.localIndex();
       this.installed.clear();
       if (index) {
-        this.packs = [...index.packs]
-          .sort((a, b) => priority(a.id) - priority(b.id))
+        this.packs = index.packs
+          .filter((p) => this.wanted(p.id))
+          .sort((a, b) => this.priority(a.id) - this.priority(b.id))
           .map(({ id, bytes }) => ({ id, bytes }));
         for (const p of index.packs)
           if (stored.some((i) => i.id === p.id && i.revision === p.revision))
@@ -116,10 +142,16 @@ export class Offline {
         // Offline the index is not reachable (it is not part of any pack): trust stored packs.
         for (const p of stored) this.installed.add(p.id);
       }
+      // This language's narration is part of the core when the build has it.
+      const core = this.core.filter(
+        (id) => !packLocale(id) || index?.packs.some((p) => p.id === id),
+      );
       const ok =
-        CORE_PACKS.every((id) => this.installed.has(id)) &&
+        core.every((id) => this.installed.has(id)) &&
         (index !== null || navigator.serviceWorker.controller !== null);
-      const complete = index ? index.packs.every((p) => this.installed.has(p.id)) : true;
+      const complete = index
+        ? index.packs.filter((p) => this.wanted(p.id)).every((p) => this.installed.has(p.id))
+        : true;
       this.set(
         ok
           ? {
@@ -210,7 +242,9 @@ export class Offline {
     try {
       const index = await this.fetchJson<OfflineIndex>('offline/index.json');
       const update = index.buildId === this.buildId ? 'none' : 'installed-next-launch';
-      const ordered = [...index.packs].sort((a, b) => priority(a.id) - priority(b.id));
+      const ordered = index.packs
+        .filter((p) => this.wanted(p.id))
+        .sort((a, b) => this.priority(a.id) - this.priority(b.id));
       const stored = await store.list();
       const has = (ref: { id: string; revision: string }) =>
         stored.some((i) => i.id === ref.id && i.revision === ref.revision);
@@ -225,7 +259,7 @@ export class Offline {
       };
       let done = 0;
       for (const ref of ordered) {
-        const core = priority(ref.id) < CORE_PACKS.length;
+        const core = this.priority(ref.id) < this.core.length;
         if (registered)
           this.set({
             state: 'ready',
@@ -243,7 +277,7 @@ export class Offline {
         if (update === 'none') this.installed.add(ref.id);
         done++;
         const next = ordered[done];
-        if (!core || !next || priority(next.id) >= CORE_PACKS.length) await register();
+        if (!core || !next || this.priority(next.id) >= this.core.length) await register();
       }
       await register();
       this.set({ state: 'ready', buildId: index.buildId, update, background: null });

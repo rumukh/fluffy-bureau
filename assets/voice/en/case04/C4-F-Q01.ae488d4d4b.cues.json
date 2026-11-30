@@ -1,0 +1,58 @@
+{
+ "metadata": {
+  "soundFile": "C4-F-Q01.ae488d4d4b.mp3",
+  "duration": 1.437
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.2,
+   "value": "B"
+  },
+  {
+   "start": 0.2,
+   "end": 0.27,
+   "value": "C"
+  },
+  {
+   "start": 0.27,
+   "end": 0.35,
+   "value": "A"
+  },
+  {
+   "start": 0.35,
+   "end": 0.58,
+   "value": "C"
+  },
+  {
+   "start": 0.58,
+   "end": 0.66,
+   "value": "A"
+  },
+  {
+   "start": 0.66,
+   "end": 0.88,
+   "value": "H"
+  },
+  {
+   "start": 0.88,
+   "end": 0.95,
+   "value": "C"
+  },
+  {
+   "start": 0.95,
+   "end": 1.37,
+   "value": "B"
+  },
+  {
+   "start": 1.37,
+   "end": 1.41,
+   "value": "X"
+  }
+ ]
+}

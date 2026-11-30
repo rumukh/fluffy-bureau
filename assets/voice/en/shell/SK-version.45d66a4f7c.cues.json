@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "SK-version.45d66a4f7c.mp3",
+  "duration": 0.601
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.08,
+   "value": "X"
+  },
+  {
+   "start": 0.08,
+   "end": 0.22,
+   "value": "B"
+  },
+  {
+   "start": 0.22,
+   "end": 0.29,
+   "value": "E"
+  },
+  {
+   "start": 0.29,
+   "end": 0.5,
+   "value": "B"
+  },
+  {
+   "start": 0.5,
+   "end": 0.57,
+   "value": "X"
+  }
+ ]
+}

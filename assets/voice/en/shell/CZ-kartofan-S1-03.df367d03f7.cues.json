@@ -1,0 +1,103 @@
+{
+ "metadata": {
+  "soundFile": "CZ-kartofan-S1-03.df367d03f7.mp3",
+  "duration": 3.788
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.17,
+   "value": "F"
+  },
+  {
+   "start": 0.17,
+   "end": 0.38,
+   "value": "C"
+  },
+  {
+   "start": 0.38,
+   "end": 0.88,
+   "value": "B"
+  },
+  {
+   "start": 0.88,
+   "end": 0.98,
+   "value": "D"
+  },
+  {
+   "start": 0.98,
+   "end": 1.22,
+   "value": "A"
+  },
+  {
+   "start": 1.22,
+   "end": 1.32,
+   "value": "H"
+  },
+  {
+   "start": 1.32,
+   "end": 1.39,
+   "value": "C"
+  },
+  {
+   "start": 1.39,
+   "end": 1.67,
+   "value": "B"
+  },
+  {
+   "start": 1.67,
+   "end": 2.09,
+   "value": "F"
+  },
+  {
+   "start": 2.09,
+   "end": 2.2,
+   "value": "A"
+  },
+  {
+   "start": 2.2,
+   "end": 2.42,
+   "value": "B"
+  },
+  {
+   "start": 2.42,
+   "end": 2.54,
+   "value": "X"
+  },
+  {
+   "start": 2.54,
+   "end": 2.78,
+   "value": "B"
+  },
+  {
+   "start": 2.78,
+   "end": 2.99,
+   "value": "C"
+  },
+  {
+   "start": 2.99,
+   "end": 3.06,
+   "value": "G"
+  },
+  {
+   "start": 3.06,
+   "end": 3.48,
+   "value": "C"
+  },
+  {
+   "start": 3.48,
+   "end": 3.69,
+   "value": "B"
+  },
+  {
+   "start": 3.69,
+   "end": 3.74,
+   "value": "X"
+  }
+ ]
+}

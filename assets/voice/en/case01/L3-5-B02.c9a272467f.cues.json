@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "L3-5-B02.c9a272467f.mp3",
+  "duration": 0.758
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.21,
+   "value": "C"
+  },
+  {
+   "start": 0.21,
+   "end": 0.7,
+   "value": "B"
+  },
+  {
+   "start": 0.7,
+   "end": 0.72,
+   "value": "X"
+  }
+ ]
+}

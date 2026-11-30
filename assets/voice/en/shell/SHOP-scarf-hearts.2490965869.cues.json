@@ -1,0 +1,48 @@
+{
+ "metadata": {
+  "soundFile": "SHOP-scarf-hearts.2490965869.mp3",
+  "duration": 1.489
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.05,
+   "value": "X"
+  },
+  {
+   "start": 0.05,
+   "end": 0.36,
+   "value": "C"
+  },
+  {
+   "start": 0.36,
+   "end": 0.43,
+   "value": "B"
+  },
+  {
+   "start": 0.43,
+   "end": 0.81,
+   "value": "X"
+  },
+  {
+   "start": 0.81,
+   "end": 0.93,
+   "value": "B"
+  },
+  {
+   "start": 0.93,
+   "end": 1.05,
+   "value": "A"
+  },
+  {
+   "start": 1.05,
+   "end": 1.42,
+   "value": "F"
+  },
+  {
+   "start": 1.42,
+   "end": 1.46,
+   "value": "X"
+  }
+ ]
+}

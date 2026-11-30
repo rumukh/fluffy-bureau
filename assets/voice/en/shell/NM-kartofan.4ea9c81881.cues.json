@@ -1,0 +1,53 @@
+{
+ "metadata": {
+  "soundFile": "NM-kartofan.4ea9c81881.mp3",
+  "duration": 1.463
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.09,
+   "value": "X"
+  },
+  {
+   "start": 0.09,
+   "end": 0.31,
+   "value": "B"
+  },
+  {
+   "start": 0.31,
+   "end": 0.38,
+   "value": "H"
+  },
+  {
+   "start": 0.38,
+   "end": 0.45,
+   "value": "C"
+  },
+  {
+   "start": 0.45,
+   "end": 0.8,
+   "value": "B"
+  },
+  {
+   "start": 0.8,
+   "end": 0.92,
+   "value": "A"
+  },
+  {
+   "start": 0.92,
+   "end": 1.07,
+   "value": "E"
+  },
+  {
+   "start": 1.07,
+   "end": 1.35,
+   "value": "F"
+  },
+  {
+   "start": 1.35,
+   "end": 1.43,
+   "value": "X"
+  }
+ ]
+}

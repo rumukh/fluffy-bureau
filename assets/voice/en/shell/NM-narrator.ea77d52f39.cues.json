@@ -1,0 +1,33 @@
+{
+ "metadata": {
+  "soundFile": "NM-narrator.ea77d52f39.mp3",
+  "duration": 0.705
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.07,
+   "value": "X"
+  },
+  {
+   "start": 0.07,
+   "end": 0.26,
+   "value": "C"
+  },
+  {
+   "start": 0.26,
+   "end": 0.4,
+   "value": "B"
+  },
+  {
+   "start": 0.4,
+   "end": 0.61,
+   "value": "E"
+  },
+  {
+   "start": 0.61,
+   "end": 0.67,
+   "value": "X"
+  }
+ ]
+}

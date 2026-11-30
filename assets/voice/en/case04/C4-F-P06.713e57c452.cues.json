@@ -1,0 +1,28 @@
+{
+ "metadata": {
+  "soundFile": "C4-F-P06.713e57c452.mp3",
+  "duration": 0.627
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.04,
+   "value": "X"
+  },
+  {
+   "start": 0.04,
+   "end": 0.33,
+   "value": "B"
+  },
+  {
+   "start": 0.33,
+   "end": 0.54,
+   "value": "E"
+  },
+  {
+   "start": 0.54,
+   "end": 0.58,
+   "value": "X"
+  }
+ ]
+}

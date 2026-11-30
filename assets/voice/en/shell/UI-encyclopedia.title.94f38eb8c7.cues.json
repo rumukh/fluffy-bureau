@@ -1,0 +1,88 @@
+{
+ "metadata": {
+  "soundFile": "UI-encyclopedia.title.94f38eb8c7.mp3",
+  "duration": 2.194
+ },
+ "mouthCues": [
+  {
+   "start": 0.0,
+   "end": 0.03,
+   "value": "X"
+  },
+  {
+   "start": 0.03,
+   "end": 0.22,
+   "value": "B"
+  },
+  {
+   "start": 0.22,
+   "end": 0.36,
+   "value": "C"
+  },
+  {
+   "start": 0.36,
+   "end": 0.43,
+   "value": "B"
+  },
+  {
+   "start": 0.43,
+   "end": 0.51,
+   "value": "A"
+  },
+  {
+   "start": 0.51,
+   "end": 0.89,
+   "value": "B"
+  },
+  {
+   "start": 0.89,
+   "end": 1.1,
+   "value": "C"
+  },
+  {
+   "start": 1.1,
+   "end": 1.24,
+   "value": "G"
+  },
+  {
+   "start": 1.24,
+   "end": 1.31,
+   "value": "H"
+  },
+  {
+   "start": 1.31,
+   "end": 1.38,
+   "value": "C"
+  },
+  {
+   "start": 1.38,
+   "end": 1.45,
+   "value": "G"
+  },
+  {
+   "start": 1.45,
+   "end": 1.52,
+   "value": "B"
+  },
+  {
+   "start": 1.52,
+   "end": 1.59,
+   "value": "C"
+  },
+  {
+   "start": 1.59,
+   "end": 1.73,
+   "value": "D"
+  },
+  {
+   "start": 1.73,
+   "end": 2.08,
+   "value": "B"
+  },
+  {
+   "start": 2.08,
+   "end": 2.15,
+   "value": "X"
+  }
+ ]
+}
