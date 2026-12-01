@@ -1,9 +1,13 @@
-# GitHub Pages release (T30): only on a version tag (v0.1.0 = Stage 1, v0.2.0 = Stage 2, …) or a
-# manual run — never on ordinary pushes. Unlisted site (Q43): noindex meta on the page.
+# GitHub Pages deployment: every push to master, every version tag (v0.1.0 = Stage 1,
+# v0.2.0 = Stage 2, …) and manual runs. T30 first published only on version tags; on 2026-12-01
+# the owner changed that so the site always matches master. Only released packs (PACK_IDS) are
+# built, so unfinished cases still never reach the site. Unlisted site (Q43): noindex meta on
+# the page.
 name: Pages release
 
 on:
   push:
+    branches: [master]
     tags: ['v*']
   workflow_dispatch:
 

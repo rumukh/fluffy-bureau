@@ -74,8 +74,8 @@ conflicts: rebase/merge, then rerun `npm install` (never hand-edit the lockfile)
 ## Releases (T30)
 
 The site https://rumukh.github.io/fluffy-bureau/ is published by `.github/workflows/pages.yml`
-**only** for a pushed `v*` tag (v0.1.0 = Stage 1, v0.2.0 = Stage 2, …) or a manual
-`workflow_dispatch` run, never for ordinary pushes. The workflow validates content, runs the unit
+for every push to `master`, for a pushed `v*` tag (v0.1.0 = Stage 1, v0.2.0 = Stage 2, …) and for
+a manual `workflow_dispatch` run. The workflow validates content, runs the unit
 tests and scenario traces, builds with `--base /fluffy-bureau/` and deploys through
 `upload-pages-artifact` and `deploy-pages` (one deployment at a time). Only released packs
 (`PACK_IDS`) are built. Every PR's CI also boots the Pages build under the sub-path
@@ -86,5 +86,6 @@ The site is unlisted (Q43): `<meta name="robots" content="noindex, nofollow, noa
 does the work. The bundled `robots.txt` disallows everything, but crawlers only read it at the domain
 root (`rumukh.github.io/robots.txt`, not ours), so it is a courtesy, not a guarantee.
 
-Before tagging, locally: `npm run verify`, then `npm run build:pages && npm run test:e2e:pages`, and
-`npm run preview -- --base /fluffy-bureau/` for a look at http://127.0.0.1:4320/fluffy-bureau/.
+Before merging to `master` or tagging, locally: `npm run verify`, then
+`npm run build:pages && npm run test:e2e:pages`, and `npm run preview -- --base /fluffy-bureau/`
+for a look at http://127.0.0.1:4320/fluffy-bureau/.
